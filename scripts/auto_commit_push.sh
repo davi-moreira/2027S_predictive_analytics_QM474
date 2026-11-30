@@ -9,10 +9,20 @@
 #    interpreted as structured hook JSON.
 #  - Push failures (offline, auth, non-fast-forward) are reported but never
 #    block the session.
+#  - PAUSE SWITCH (added 2026-11-30): while the gitignored file
+#    _adm/AUTO_COMMIT_PAUSED exists, the script does nothing. Pause with
+#    `touch _adm/AUTO_COMMIT_PAUSED`; resume with `rm _adm/AUTO_COMMIT_PAUSED`.
+#    The script is read on every Stop, so the switch applies at once to every
+#    running session (editing the hook in .claude/settings.json would not).
 
 set -uo pipefail
 
 cd "${CLAUDE_PROJECT_DIR:-.}" || exit 0
+
+if [ -f "_adm/AUTO_COMMIT_PAUSED" ]; then
+  echo "auto_commit_push: paused (_adm/AUTO_COMMIT_PAUSED exists); nothing committed" >&2
+  exit 0
+fi
 
 # Only act inside a git repo.
 git rev-parse --is-inside-work-tree >/dev/null 2>&1 || exit 0

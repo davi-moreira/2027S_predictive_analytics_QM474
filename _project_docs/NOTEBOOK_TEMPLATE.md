@@ -90,6 +90,11 @@ Apply the **Narrative Polish Pattern** (see `claude.md`):
 - Prefer narrative prose over bullet lists for "Reading the output" cells.
 - Anticipate confusion with inline `"A question that often comes up here"` Q&A blocks.
 - Bridge each section to the next with a one-sentence transition.
+- Where a decision rests on judgment rather than a rule (a margin, a threshold or cost, a guardrail tolerance, a primary metric, outlier handling, an unresolved or margin-sensitive result, a removal, a forecasting switch), add a **judgment-call block** (doctrine Amendment 3, E4):
+
+```markdown
+> **A judgment call here:** *<the situation, one line>* <one paragraph to the student: what the rule settles and what it leaves open; the realistic options; the call and why in the stakeholder's terms (cost of each error, who bears it, reversibility, switching cost, burden of proof); what evidence would change it; a citation where research supports a piece of it>.
+```
 
 ---
 
@@ -185,17 +190,54 @@ After the solution is stripped, the student notebook shows: prompt → Gemini gu
 
 ---
 
+## 6b. Participation Submission Cell (Markdown) — canonical text, identical in every notebook
+
+```markdown
+## N. Participation Assignment Submission Instructions
+
+### To submit this notebook
+
+1. **Complete every PAUSE-AND-DO exercise:** fill in each `# YOUR SOLUTION CODE HERE` cell and each "YOUR FINDINGS HERE" cell.
+2. **Run all cells:** `Runtime → Run all`, and check that every cell runs without an error.
+3. **Download the notebook:** `File → Download → Download .ipynb`.
+4. **Upload the `.ipynb` file** to this notebook's participation assignment on Brightspace by 11:59 PM ET on the day the notebook is taught.
+
+### Before you submit, check
+
+- [ ] Every PAUSE-AND-DO cell is filled in
+- [ ] The notebook runs from top to bottom and its outputs are visible
+- [ ] You are uploading the `.ipynb` file itself, not a link, a PDF or a screenshot
+- [ ] You can explain every line of code you wrote
+
+### Next step
+
+Take this notebook's **quiz** on Brightspace.
+
+---
+```
+
+Notebook-specific checks may be added as extra checklist lines; the four steps stay word for word (they mirror the Brightspace instruction PDF `participation_pause_and_do`).
+
+---
+
 ## 7. Bibliography (Markdown)
 
 ```markdown
 ## N+1. Bibliography
 
-- James, G., Witten, D., Hastie, T., & Tibshirani, R. (2023). *An Introduction to Statistical Learning with Python* (ISLP). Springer.
-- [Other relevant citations]
+**Scientific references**
+
+- James, G., Witten, D., Hastie, T., Tibshirani, R., & Taylor, J. (2023). *An introduction to statistical learning: With applications in Python*. Springer. https://doi.org/10.1007/978-3-031-38747-0 — <what it supports here; chapter>
+- [Every source cited in the text, copied verbatim from `_project_docs/REFERENCES.md`, alphabetical]
+
+**Software and learning resources**
+
 - scikit-learn User Guide: [Relevant section](URL)
 
 ---
 ```
+
+Copy every scientific entry verbatim from `_project_docs/REFERENCES.md` (the verified library) and cite it author–year in the text where the claim is made. Software documentation and tutorials go only under "Software and learning resources". Course decisions (splits, fold count, margins, the four outcomes, deployment bars) are stated as course decisions, not attributed to a paper.
 
 ---
 
@@ -227,5 +269,5 @@ Thank you!
 | Data split | 60/20/20 in nb01–nb07 (and nb08's motivation); 80/20 from nb09 (nb16 and the 2027S nb18 temporal) |
 | CV folds | 5 everywhere: outer, inner, grid search (nested = 5 × 5) |
 | Figure size | `plt.rcParams['figure.figsize'] = (10, 6)` |
-| Display precision | `pd.set_option('display.precision', 3)` |
+| Display precision | `pd.set_option('display.precision', 3)` in nb00–nb03; `4` from nb04 on |
 | Money in markdown | Always escape: `\$50,000` (unescaped `$` triggers LaTeX in Colab) |

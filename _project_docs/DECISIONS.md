@@ -434,3 +434,36 @@ table, and the iClicker setup guide `_adm/_brightspace/2027S/ICLICKER_ATTENDANCE
 `peer_evaluation.md`; M09 rule → syllabus, M09, conference and overview PDFs, announcements; meeting
 presentations → the M00, M04, M07 and M13 PDFs (M04 opens Feb 8, M13 Mar 8), the overview and the syllabus.
 No separate rationale was recorded with these decisions.
+
+---
+
+## Decision 20: Judgment Calls, Edge-Case Rules, Verified References and the Spring Poster Rubric (2026-12-01)
+
+**Decision (Davi, 2026-12-01).** After the full review of all 18 notebooks (2026-11-30), Davi approved every
+recommendation and asked that "in the case of edge cases where judgment is important and no specific rule can judge",
+the material give "all the rationale behind the decision" in the voice of undergraduate business students.
+
+1. **Judgment-call blocks** (doctrine Amendment 3, E4; CLAUDE.md narrative element 6; NOTEBOOK_TEMPLATE §4). A
+   decision no rule can make — a margin, a threshold or cost, a guardrail tolerance, a primary metric, outlier
+   handling, an unresolved or margin-sensitive result, a removal, a forecasting switch, the deep-learning decision —
+   is stated in a `> **A judgment call here:**` block: what the rule settles and leaves open, the options, the call
+   and why in the stakeholder's terms, what would change it, with a citation where research supports a piece.
+2. **Edge-case rules** (doctrine Amendment 3, E1–E3): labelled ± fold-SD bands on tuning curves are allowed as
+   *spread*; removals keep what you run unless the reduced model wins by a worthwhile amount or is practically
+   equivalent and saves a stated cost; temporal comparisons (nb16, nb18) declare a margin band in the loss's units and
+   a written switching rule, with no corrected interval.
+3. **Verified references.** `_project_docs/REFERENCES.md` is the library of record (every entry checked on Crossref
+   or the publisher record). Every notebook ends with a Bibliography copied verbatim from it — scientific references
+   separate from software/learning resources — and cites author–year where claims are made. Course decisions are never
+   attributed to a paper.
+4. **Display precision** 3 in nb00–nb03, 4 from nb04 on (CLAUDE.md style table; the notebooks already did this).
+5. **One participation-submission cell** in every notebook (NOTEBOOK_TEMPLATE §6b), matching the Brightspace PDF
+   `participation_pause_and_do`: download the `.ipynb` and upload it; Brightspace pages say the same.
+6. **Spring 2027 poster rubric** `_final_project/2027S/rubric/Predictive_Analytics_Poster_Rubric_2027S.{docx,xlsx,pdf,md}`:
+   derived from Fall 2026 with only criterion 5 (fold scores, mean and SD; five folds; no per-model interval),
+   criterion 6 (`compare_paired`, margin band, four outcomes, ladder, four-point champion statement, judgment calls
+   stated) and the M09 note changed. Points and the other criteria are unchanged.
+
+**Rationale:** a rule that silently stops working at its edges teaches students to guess; naming the judgment and its
+reasons is what a stakeholder would ask for, and it keeps the course honest about which parts are decisions and
+which are results.

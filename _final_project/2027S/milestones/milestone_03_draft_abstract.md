@@ -30,7 +30,7 @@ Write two things.
    - your key findings or expected contributions;
    - the broader implications for business practice or for the field.
 
-Remember the real-data rule: the project must use data collected or observed from an actual real-world process. Synthetic, simulated, artificially generated and AI-generated datasets are not eligible, and neither is the synthetic Bank Churn data of the Course Case Competition.
+Remember the real-data rule: the project must use data collected or observed from an actual real-world process. Synthetic, simulated, artificially generated and AI-generated datasets are not eligible, and the Course Case Competition's S&P 500 forecasting task cannot double as your Final Project.
 
 This is a *draft*, written before your models exist. Your final numbers come in Milestones 06 and 08, so state preliminary or expected findings now; you will sharpen them for the poster.
 

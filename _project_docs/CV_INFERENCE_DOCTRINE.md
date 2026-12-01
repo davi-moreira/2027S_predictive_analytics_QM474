@@ -23,6 +23,15 @@ authored to fit that notebook's voice, but the *claims* below are fixed.
 > See "Amendment 2" and "Data roles after nb08" below. Any material that still
 > computes or plots a per-model CV interval is pre-amendment.
 
+> **Amendment 3 (adopted 2026-12-01, Davi's request) — edge cases and judgment
+> calls.** Four clarifications where the rule alone does not decide: fold-SD
+> bands on tuning curves (allowed as *spread*, never as an interval); removal
+> comparisons (default: keep what you run; drop only on a worthwhile gain, or on
+> practical equivalence plus a stated saving); temporal comparisons in nb16/nb18
+> (declared margin band and switching rule, no corrected interval); and the
+> **judgment-call block**, the course's format for every decision a rule cannot
+> make. See "Amendment 3" below.
+
 ## What was wrong
 
 **W1 — "Student's *t* is the conservative choice because the folds are correlated."**
@@ -393,6 +402,53 @@ applies. Either decision, once made, goes into nb14 cell 10 and Exercise 1–2.
 `half_w`, "95% interval", "approximate 95", "descriptive interval", "CI band",
 "error bar", "CV-CI", "dot plot ranks", "top two", "runner-up question",
 "tie-breaker", "fit time" used as a vote.
+
+## Amendment 3 — 2026-12-01: edge cases and judgment calls
+
+Adopted at Davi's request on 2026-12-01 ("in the case of edge cases where judgment is important and no specific
+rule can judge, provide … all the rationale behind the decision", in the voice of undergraduate business students).
+The four outcomes, `compare_paired`, the margin band, the ladder, the champion statement and the test-set ceremony
+are unchanged.
+
+**E1 — Tuning curves.** A curve of CV means across a hyperparameter (tree depth, α, learning rate) may draw a band or
+bars of ± one fold SD, labelled *"spread across folds (not a confidence interval)"*. The band describes how much the
+score moves from fold to fold; it never decides anything. The decision is still the nominee (best cell) against the
+default with `compare_paired` (D3). C1's "no error bars around one model's score" forbids intervals presented as
+inference, not a labelled spread on a tuning curve.
+
+**E2 — Removal comparisons.** When the question is whether to *remove* something the current model uses (a feature,
+a data source, a preprocessing step), the full model stays in slot B as the current champion and the reduced model is
+the challenger in slot A. The declared default is **keep what you run**. The reduced model replaces it if (i) it is
+better by a worthwhile amount, or (ii) the two are practically equivalent **and** removal saves a stated cost
+(collecting or buying the data, latency, privacy exposure, maintenance) — the parsimony policy applied to the simpler
+model, which here sits in slot A. "Unresolved" keeps the full model. "B is better by a worthwhile amount" keeps it
+and tells you the removed item carries signal.
+
+**E3 — Temporal comparisons (nb16, nb18).** Rolling-origin losses are serially dependent and the origins overlap in
+their training windows, so `compare_paired`'s k-fold correction does not apply and the course computes no interval
+there. Each forecasting comparison instead declares, before scoring: the incumbent (the random walk or the naive
+forecast), a margin band in the loss's own units (small / base / large), and a written switching rule — switch only
+if the mean gain over all origins exceeds the base margin **and** the gain is not confined to one stretch of the
+window (state the check, e.g. the challenger is ahead in most non-overlapping blocks of origins, including the most
+recent one). Everything else is described, not decided; a Diebold–Mariano test (Diebold & Mariano, 1995; Harvey et
+al., 1997) may appear only as a labelled "going further".
+
+**E4 — Judgment calls.** Some decisions no rule can make: choosing a margin, an operating threshold, a guardrail
+tolerance, a primary metric; keeping, capping or dropping out-of-range rows; whether a gain is worth its operational
+cost; when deep learning is worth trying. The material never dresses such a call as a rule, and never presents a rule
+as a judgment. It states the call in a **judgment-call block**, grep-findable and parallel to the Q&A block:
+
+```markdown
+> **A judgment call here:** *<the situation, one line>* <one paragraph in the stakeholder's terms: what the course's
+> rule settles and what it leaves open; the realistic options; the call we make and why — the cost of each kind of
+> error, who bears it, whether the decision can be reversed, the switching cost, where the burden of proof sits;
+> the evidence that would change the call; a citation where research supports a piece of the reasoning>.
+```
+
+Voice: written to the student ("you"), concrete (named stakeholder, dollars, patients, days), no hedging fog — the
+block ends with a decision and its reason. Typical places: margin declarations, threshold and cost choices, guardrail
+tolerances, primary-metric choices, outlier handling, unresolved outcomes, margin-sensitive champions, removal
+decisions, forecasting switches, the deep-learning decision, poster choices.
 
 ## Data roles after nb08 (D11, D12 — 2026-10-27)
 

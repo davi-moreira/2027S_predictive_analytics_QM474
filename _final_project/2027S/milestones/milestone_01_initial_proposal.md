@@ -23,7 +23,7 @@ Write a proposal of one to two pages with five parts, each under its own heading
 
 1. **Prediction goal.** One clear sentence naming the outcome you will predict. For example: *"Predict the likelihood of a customer churning within the next six months based on their transaction history and engagement metrics."*
 2. **Motivation and significance.** Why this goal matters: the business problem or industry trend behind it, and what accurate predictions would change.
-3. **Data overview.** Your project must use **real data**: observations of actual people, organizations, transactions, markets, public records, surveys, experiments, devices, or other real processes. Synthetic, simulated, artificially generated and AI-generated datasets are not eligible, and neither is the synthetic Bank Churn data of the Course Case Competition. Give all of the following:
+3. **Data overview.** Your project must use **real data**: observations of actual people, organizations, transactions, markets, public records, surveys, experiments, devices, or other real processes. Synthetic, simulated, artificially generated and AI-generated datasets are not eligible, and the Course Case Competition's S&P 500 forecasting task cannot double as your Final Project. Give all of the following:
    - a direct link to the dataset and the name of its original provider or collector;
    - what one row represents, and when and how the data were collected;
    - the response you will predict and the predictors you expect to use;

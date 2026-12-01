@@ -40,6 +40,7 @@ The same **18-notebook arc (nb00–nb09, nb11–nb14, nb16–nb19; nb10, nb15 an
 | `scripts/audit_cv_first.py` | Run before every commit in nb09–nb19 |
 | `scripts/voice_check_guides.py` | Run before every video-guide edit |
 | `scripts/audit_answer_length.py` | Run before importing ANY quiz/exam CSV to Brightspace (MC answer-length cue gate) |
+| `_project_docs/REFERENCES.md` | Citing anything — the verified reference library of record (APA 7, every entry checked on Crossref/publisher records). Copy entries verbatim; add a source only after verifying it the same way |
 | `_midterm_exam/2026F/README.md` | Working on the paper midterm — 15 x 4 banks (authoring spec `STYLE_GUIDE_15x4.md`), CSVs, LaTeX sources, build script, PDFs, release gates; the Sep 25 sitting is archived in `archive/administered_2026-09-25/` |
 | `scripts/_distractor_rewrite_instructions.md` | Authoring/rewriting MC distractors — the full length-parity spec |
 
@@ -81,7 +82,7 @@ Hits in wrapper prose (lines not starting with `>`) are fine — only blockquote
 
 Every student-notebook markdown cell follows the nb08 narrative style. This is the course's voice. **Coverage is partial:** the pattern is applied from **nb08 onward** (nb08, nb09, nb11-nb14, nb16-nb19 each carry 7-17 Q&A blocks). **nb00-nb07 carry none yet** and are the outstanding backlog — check with `grep -c 'A question that often comes up' notebooks/nbNN_*_student.ipynb` before assuming a notebook is polished.
 
-**Five structural elements every student notebook has:**
+**Six structural elements every student notebook has:**
 
 1. **Business-case "Why This Matters" cell** with a named stakeholder (HomeValue CFO, MedScreen chief medical officer, TechCorp People Analytics lead). The stakeholder's concern is phrased as a direct quote. This cell opens the analytical work and motivates every section below.
 2. **Narrative prose over bullet lists** — "Reading the output" cells are paragraphs, not terse enumerations. A bullet list is a fallback when the structure is genuinely list-like (a rubric, a checklist); flowing prose is the default.
@@ -94,6 +95,13 @@ Every student-notebook markdown cell follows the nb08 narrative style. This is t
    Four required elements: (1) `>` blockquote prefix; (2) `**A question that often comes up here:**` (or `at this point:`) as a bolded opener ending in a colon; (3) italicized question in double quotes: `*"..."*`; (4) answer body as one flowing paragraph in the same blockquote. If the answer needs to enumerate options, fold them inline as `(1) ..., (2) ..., or (3) ...` rather than breaking out a numbered list — the single-paragraph shape is part of the convention. To retrofit older inline-paragraph Q&As to this format, run `python scripts/qa_format_to_nb09.py <notebook>` — it is idempotent.
 4. **Section bridges** that explicitly name the transition: *"Section 2 landed the regression estimate with a tight CI. Now apply the identical four steps to the classification problem."* Never jump between sections without a one-sentence bridge.
 5. **Warm wrap-ups with next-notebook bridges** — the "Wrap-Up" cell ends with a paragraph naming the next notebook and what it builds on today's work. Often carries one closing Q&A.
+6. **Judgment-call blocks** (added 2026-12-01, doctrine Amendment 3 E4) wherever a decision rests on judgment rather than a rule — a margin, a threshold or cost, a guardrail tolerance, a primary metric, outlier handling, an unresolved outcome, a margin-sensitive champion, a removal, a forecasting switch, the deep-learning decision. Same shape as a Q&A block, grep-findable opener:
+
+   ```markdown
+   > **A judgment call here:** *<the situation, one line>* <one paragraph to the student: what the rule settles and what it leaves open; the realistic options; the call and why in the stakeholder's terms (cost of each error, who bears it, reversibility, switching cost, burden of proof); what evidence would change it; a citation where research supports a piece of it>.
+   ```
+
+   Never dress a judgment call as a rule, or a rule as a judgment. The block ends with a decision and its reason.
 
 **When polishing is warranted:**
 - Any new markdown cell longer than ~150 words in a student notebook.
@@ -159,6 +167,7 @@ The script runs two checks and must print `RESULT: PASS`: (1) the test-set lock 
 - **Probability quality and calibration:** cross-validated Brier (`cross_val_score(..., scoring='neg_brier_score')`, or `brier_score_loss` on `cross_val_predict(..., method='predict_proba')`); calibrate with `CalibratedClassifierCV(base, cv=5)` and evaluate the calibrated pipeline by 5-fold CV on `X_train`.
 - **Threshold choice:** from `cross_val_predict(..., method='predict_proba')` probabilities on `X_train`.
 - **Prediction intervals:** CV+ on the five folds of `X_train` (Barber et al., 2021) — no reserved calibration rows.
+- **Edge cases (doctrine Amendment 3):** tuning curves may show a ± fold-SD band labelled *spread (not a confidence interval)*; a **removal** (reduced model in slot A) keeps what you run unless the reduced model wins by a worthwhile amount or is practically equivalent *and* saves a stated cost; **temporal** comparisons (nb16, nb18) declare a margin band in the loss's units and a written switching rule, with no corrected interval.
 
 ---
 
@@ -322,7 +331,7 @@ These values are referenced by tooling and student expectations — do not chang
 | Data split | 60 / 20 / 20 in nb01–nb07 (and nb08's motivation); 80 / 20 from nb09 (nb16 and the 2027S nb18 temporal) |
 | CV folds | 5 everywhere: outer, inner, grid search (nested = 5 × 5) |
 | Figure size | `plt.rcParams['figure.figsize'] = (10, 6)` |
-| Display precision | `pd.set_option('display.precision', 3)` |
+| Display precision | `pd.set_option('display.precision', 3)` in nb00–nb03; `4` from nb04 on (paired gains and margins need four decimals) |
 | Money in markdown cells | Always escape: `\$50,000` (unescaped `$` triggers LaTeX in Colab) |
 | Tildes in markdown cells | Always escape: `\~341 patients`, `(\~0.52)` (unescaped `~` is interpreted as strikethrough or as a non-breaking space by Pandoc/Quarto and rots the rendered output) |
 | Emoji vocabulary | `✓` success, `⚠️` warning, `📝` exercise, `💡` insight |
@@ -379,6 +388,7 @@ Before ending any session that touched course content:
 - [ ] **Voice-check grep run** on any modified student notebook (`grep -iE '\bstudents?\b|\bthe instructor\b|on camera|speaking prompt' notebooks/nbNN_*_student.ipynb` returns zero non-`Student's t` hits). If video guides changed: `python scripts/voice_check_guides.py` is clean.
 - [ ] **CV-first audit run** if any nb09–nb19 evaluation code changed: `python scripts/audit_cv_first.py` prints `RESULT: PASS` — the test-set lock shows only the `[authorized]` nb14 cells 30 + 34 (one per spine), and the data-roles check (one 80/20 split, 5 folds, no validation set) is clean.
 - [ ] **Answer-length audit run** if any quiz/exam CSV was created or edited: `python scripts/audit_answer_length.py --file <csv>` returns PASS for every touched bank.
+- [ ] **References from the library:** every Bibliography entry is copied verbatim from `_project_docs/REFERENCES.md` (scientific references separate from software/learning resources), and new claims carry author–year citations; course decisions are never attributed to a paper.
 - [ ] **Narrative polish applied** if any new or rewritten student markdown cells landed: named stakeholder in Why-This-Matters, narrative prose over bullet lists in Reading-the-output, at least one `"A question that often comes up here"` Q&A, warm wrap-up with bridge to the next notebook.
 - [ ] **`quarto render` run** if ANY content changed (`.qmd`, notebooks, images), AND `docs/` committed.
 - [ ] **Instructor-repo sync run** (`bash _adm/_instructor_page/scripts/sync_instructor_repo.sh`) if any instructor notebook, video guide, quiz bank, midterm file, or `instructor.qmd` changed.

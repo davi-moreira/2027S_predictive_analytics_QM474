@@ -110,3 +110,11 @@ sessions (decisions, file ownership, rules): `_adm/2027S_setup_2026-11-24/COORDI
   `_midterm_exam/2026F/_rewrite/2027S_REVISION_2026-11-24.md`.
 - **Instructor repo synced** (`c971511` in the private companion): 20 notebooks, 23 Brightspace pages, 21 guides,
   142 quiz CSVs, 14 midterm cases.
+
+## 2026-11-30 — Friday Written Check-ins and the week-1 survey
+
+All files are in the gitignored `_adm/` folders; nothing in the public course site changed.
+
+- **Check-in booklets (FW1–FW4)** revised against published multiple-choice item-writing guidelines: one clearly best answer, balanced option lengths, no absolute words. `build_fw_sheets.py` enforces the rules, and every booklet still fits two pages.
+- **`draft_fw_feedback.py`** drafts each student's 3–5 feedback lines from the results file and an editable catalog. No AI reads student answers.
+- **Students Profile Survey:** it now ends with two short, ungraded puzzles about numbers and reasoning, about fifteen minutes in all. The class results help plan the first weeks.

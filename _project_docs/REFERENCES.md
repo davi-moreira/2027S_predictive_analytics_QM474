@@ -42,6 +42,12 @@ deployment bars, the competition's scoring) are stated as **course decisions**, 
 - Street, W. N., Wolberg, W. H., & Mangasarian, O. L. (1993). Nuclear feature extraction for breast tumor diagnosis. In *Biomedical Image Processing and Biomedical Visualization* (Proc. SPIE Vol. 1905, pp. 861–870). https://doi.org/10.1117/12.148698 — source of the Wisconsin diagnostic breast-cancer data (MedScreen case).
 - Mangasarian, O. L., Street, W. N., & Wolberg, W. H. (1995). Breast cancer diagnosis and prognosis via linear programming. *Operations Research, 43*(4), 570–577. https://doi.org/10.1287/opre.43.4.570
 
+## Learning, understanding and judgment with AI
+- Agrawal, A., Gans, J. S., & Goldfarb, A. (2019). Exploring the impact of artificial intelligence: Prediction versus judgment. *Information Economics and Policy, 47*, 1–6. https://doi.org/10.1016/j.infoecopol.2019.05.001 — as prediction gets cheaper, judgment becomes more valuable.
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. https://doi.org/10.1073/pnas.2422633122 — unrestricted AI access raised practice scores but lowered scores once access was removed.
+- Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: A failure to disagree. *American Psychologist, 64*(6), 515–526. https://doi.org/10.1037/a0016755 — confident intuition is trustworthy only where regular, valid feedback exists.
+- Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. *Cognitive Science, 26*(5), 521–562. https://doi.org/10.1207/s15516709cog2605_1 — people overrate how well they can explain how things work.
+
 ## Exploratory analysis and graphics
 - Tukey, J. W. (1977). *Exploratory data analysis*. Addison-Wesley.
 - Anscombe, F. J. (1973). Graphs in statistical analysis. *The American Statistician, 27*(1), 17–21. https://doi.org/10.1080/00031305.1973.10478966

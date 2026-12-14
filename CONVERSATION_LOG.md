@@ -144,3 +144,43 @@ The nb19 video work found three reading cells that claimed more than the run pri
 - **Cell 78 (zero-shot routing):** three tickets are routed right and the password ticket is a defensible call. The pricing question goes to Billing (0.43), with Sales third (0.21). The cell now says so and asks for a check-a-sample step.
 
 The video guide was updated. The voice check is clean and the CV-first audit passes. Video part 02c gets one re-voiced line and a new avatar render; 04c and 04d keep their narration, and only their screens are redrawn. The nb19 Brightspace page needed no change: nb17 really does come after nb19 in Spring 2027.
+
+## 2026-12-13 — Concept animations: nb01 and nb08 pilot (video-pilot session)
+
+Davi dropped the Gemini Notebook (Topic AI) videos on 2026-12-08 and asked for creative, animated concept videos made by
+Claude Fable 5.2, piloted on nb01 and nb08, in three versions (his ElevenLabs voice, a free local voice, no narration).
+
+- The 53 Topic AI slots were removed from all 18 Brightspace page sources (gitignored), and `check_pages.py` now rejects a
+  leftover one. The nine Gemini files stay in the course `videos/` folder, unlinked.
+- The harness lives in `_adm/_videos_2027S/concept_animations/`: a time-driven HTML/SVG kit rendered frame by frame in
+  headless Chrome, a script checker (course video rules + CV doctrine wording), a local Chatterbox voice cloned from the
+  ElevenLabs narration, and a Whisper check.
+- Six Fable agents wrote and animated 18 concepts (nb01 11, nb08 7). Every script was fact-checked against the executed
+  notebooks (`FACTCHECK.md`). One line was reworded after the check because "one fifty thousand dollar miss" was heard as
+  \$150,000.
+- Each animation sits directly above the notebook part that teaches the same idea. Both pages were rebuilt with every slot
+  embedded. Nothing has been uploaded to Brightspace yet.
+- A course-wide budget is in `BUDGET.md`: about \$4.68 of Fable per animation at API rates, and about 110 animations left.
+  The ElevenLabs Pro plan and the Ultra plan cover it at no extra cash, paced by the weekly Fable allowance. The avatar
+  version needs one HeyGen month.
+
+## 2026-12-13 — Concept videos: avatar, captions, speed, and the first notebook links (video-pilot session)
+
+Davi asked for concept videos for every notebook after nb00: planned and made by Fable in one session per notebook, in his
+ElevenLabs voice, with closed captions and a speed control, his HeyGen avatar composited bottom right on a green screen,
+and linked from the notebooks.
+
+- **Sessions:** nb02–nb07, nb09 and nb11–nb13 each have a Fable session that plans its notebook's videos and produces
+  them. All ten stopped at the weekly-usage pause (Fable 48% on Dec 13) and resume after the Dec 20 reset. nb14 and
+  nb16–nb19 are not started yet.
+- **Avatar:** HeyGen renders Davi's avatar on a chroma-key green backdrop from the narration audio, several videos per render
+  (`avatar_batch.py`). Each video is cut out of the render by audio cross-correlation, keyed, and overlaid at 31% of the frame
+  height in the bottom-right corner. The video keeps its own audio and captions.
+- **Hosting and player:** the videos live on a separate public site, `davi-moreira/qm474-concept-videos` (GitHub Pages).
+  Each has a player page with captions on by default, a CC toggle, speeds 0.75×–2× (remembered), a transcript and prev/next
+  links (`publish_media.py`).
+- **Notebook links:** a thumbnail and a one-line link are appended under the matching section heading, inside
+  `concept-video` markers, instructor notebook first. No cells are added (`embed_notebooks.py`). nb01 now carries 11 videos
+  and nb08 carries 7. The nb08 c04 link sits after the MedScreen results because the video covers both cases.
+- **Known gaps:** the nb01 and nb08 pilot animations were made before the avatar corner was reserved, so the avatar covers
+  a few corner labels. Every later notebook keeps that corner empty.

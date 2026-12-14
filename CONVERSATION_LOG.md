@@ -184,3 +184,15 @@ and linked from the notebooks.
   and nb08 carries 7. The nb08 c04 link sits after the MedScreen results because the video covers both cases.
 - **Known gaps:** the nb01 and nb08 pilot animations were made before the avatar corner was reserved, so the avatar covers
   a few corner labels. Every later notebook keeps that corner empty.
+
+## 2026-12-13 (evening) — Concept videos linked in nb02–nb07, nb09 and nb11–nb13 (video-pilot session)
+
+- **Avatar renders:** the 41 videos the notebook sessions finished before the usage pause went to HeyGen in seven
+  batches (about 85 minutes of avatar, Standard model). Each batch was composited, checked for sync (audio correlation
+  0.81–0.95 at the chosen start), and its contact sheet was looked at.
+- **Published and linked:** nb02 (7 videos), nb03 (6), nb04 (6), nb05 (4), nb06 (4), nb07 (4), nb09 (4), nb11 (2),
+  nb12 (2) and nb13 (2), plus nb01 (11) and nb08 (7) from earlier: 59 videos on the media site.
+- **Embed fix:** when two videos with different anchors fall in the same cell (nb02 c06/c07, nb03 c01/c02), they now
+  share one block. Before the fix, the second block replaced the first.
+- **Left for after the Dec 20 reset:** the remaining planned concepts in each of those notebooks, and nb14 and
+  nb16–nb19 (not started). The same pipeline (`avatar_batch.py`, `publish_media.py`, `embed_notebooks.py`) adds them.

@@ -196,3 +196,19 @@ and linked from the notebooks.
   share one block. Before the fix, the second block replaced the first.
 - **Left for after the Dec 20 reset:** the remaining planned concepts in each of those notebooks, and nb14 and
   nb16–nb19 (not started). The same pipeline (`avatar_batch.py`, `publish_media.py`, `embed_notebooks.py`) adds them.
+
+## 2026-12-14 — Concept videos: slower pace, smaller avatar, inline centred in the notebooks (video-pilot session)
+
+Davi reviewed the 59 published concept videos and asked for changes to every video, made and future:
+- **Slower pace with pauses between steps** ("as if I was not breathing"; longer is fine, nothing cut). The animation
+  renderer now leaves 0.45 s between sentences and 1.6 s between beats (was 0.25 and 0.7). All 59 videos were
+  re-rendered from their existing narration (no new voice credits): 113 -> 121 minutes in total (+7%).
+- **Smaller avatar** in the bottom-right (25% of the frame height, was 31%). The HeyGen renders were re-timed rather
+  than redone: each sentence keeps its own frames, only the silences between sentences are stretched; a
+  motion-vs-voice check shows the lip-sync unchanged (42 of 59 videos identical, the rest within a frame or two).
+- **Videos play inside the notebooks, centred**, instead of a thumbnail opening a new tab. Colab strips a video's
+  caption track and poster, so (Davi's choice) captions are now burned into the picture and the silent first second
+  carries a title card. The speed is in the player's own menu; the line under each video links its transcript.
+- Media site re-published (277 MB, was 346); notebooks nb01–nb09 and nb11–nb13 re-embedded (changes confined to the
+  video blocks; voice grep clean; audit_cv_first PASS). The production brief, the length checker and the shared
+  notes tell the notebook sessions to keep these settings for the videos still to come.

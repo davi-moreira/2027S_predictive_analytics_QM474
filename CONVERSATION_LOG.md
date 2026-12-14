@@ -213,22 +213,23 @@ Davi reviewed the 59 published concept videos and asked for changes to every vid
   video blocks; voice grep clean; audit_cv_first PASS). The production brief, the length checker and the shared
   notes tell the notebook sessions to keep these settings for the videos still to come.
 
-## 2026-12-14 (afternoon) — Concept videos resumed: 32 more published, stopped at the weekly usage line (video-pilot session)
+## 2026-12-14 (afternoon) — Concept videos resumed: 34 more published, stopped at the weekly usage line (video-pilot session)
 
 Davi asked to resume production "until we achieve 50% of the weekly usage". The ten notebook sessions resumed at
 8% (Fable) / 20% (all models) and each started nothing new once either weekly meter passed 40%, leaving room for the
 avatar and publishing work; production stopped at Fable 42% / all models 40%. With the avatar work done the meters read
-Fable 45% / all models 43%, so one last round of two concepts (nb07 c09, nb12 c06) ran before stopping for the week.
-- **Made today (Dec 14 pacing, burned-in captions):** 32 videos — nb02 c08–c09, nb03 c07–c09, nb04 c07,
-  nb05 c05–c08, nb06 c05–c08, nb07 c05–c09, nb09 c05–c09, nb11 c03–c04, nb12 c03–c06, nb13 c03–c04.
-- **Avatar:** eight HeyGen batches (r1–r8, about 80 minutes, Avatar 6 Standard at 1080p), each composited and its
+Fable 45% / all models 43%, so two last rounds of two concepts each ran (nb07 c09 + nb12 c06, then nb11 c05 + nb13 c05);
+weekly Fable reached 50% as the last one finished, and production stopped for the week.
+- **Made today (Dec 14 pacing, burned-in captions):** 34 videos — nb02 c08–c09, nb03 c07–c09, nb04 c07,
+  nb05 c05–c08, nb06 c05–c08, nb07 c05–c09, nb09 c05–c09, nb11 c03–c05, nb12 c03–c06, nb13 c03–c05.
+- **Avatar:** nine HeyGen batches (r1–r9, about 85 minutes, Avatar 6 Standard at 1080p), each composited and its
   contact sheet checked. HeyGen's UI changed: Delivery now defaults to Avatar 6 Pro (switch to Standard every time),
   and downloads go Review → Continue → Finalize → Download. Chrome allows one automatic download per tab, so each
   batch is downloaded from its own fresh tab.
-- **Published:** media site at 91 videos; notebooks re-embedded (voice grep clean; audit_cv_first PASS).
+- **Published:** media site at 93 videos; notebooks re-embedded (voice grep clean; audit_cv_first PASS).
   Complete: nb01 (11), nb02 (9), nb03 (9), nb04 (7), nb05 (8), nb06 (8), nb07 (9), nb08 (7), nb09 (9).
-  Partial: nb11 4 of 9, nb12 6 of 9, nb13 4 of 8.
-- **Left for after the Dec 20 reset (12 planned):** nb11 c05–c09; nb12 c07–c09; nb13 c05–c08 — plans and
+  Partial: nb11 5 of 9, nb12 6 of 9, nb13 5 of 8.
+- **Left for after the Dec 20 reset (10 planned):** nb11 c06–c09; nb12 c07–c09; nb13 c06–c08 — plans and
   briefs are in each `concept_animations/nbNN/`. nb14 and nb16–nb19 not started.
 - **Listen-checks** (Whisper mismatches judged mishearings, not yet heard by ear) are listed in
   `concept_animations/ORCHESTRATION.md`; the ones worth an ear: nb12 c04 "only the trees that never saw it predict it",

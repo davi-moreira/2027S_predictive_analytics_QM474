@@ -235,3 +235,26 @@ weekly Fable reached 50% as the last one finished, and production stopped for th
   `concept_animations/ORCHESTRATION.md`; the ones worth an ear: nb12 c04 "only the trees that never saw it predict it",
   nb11 c04 "That mix reads 0.468", nb13 c04 "chief financial officer" and "tuned model", nb05 c07 closing line,
   nb07 c09 "the share of cancers caught" (Whisper heard "the sheriff cancer's court").
+
+## 2026-12-20 — Concept videos resumed after the weekly reset: 18 more published, narration stopped at the ElevenLabs cap (video-pilot session)
+
+Davi asked to "resume this task until it concludes" with Fable 5.2 in one session per notebook. The 50% pause was replaced
+by a safety stop at 85% of either weekly meter; it was never reached (Fable about 58%, all models about 33% at the end).
+Eight notebook sessions ran: nb11, nb12, nb13 (finishing) and nb14, nb16, nb17, nb18, nb19 (new).
+- **ElevenLabs key exhausted mid-afternoon** (0 of 400,000 left; nb11 c09 was refused). Every session stopped
+  narrating and, as instructed, built and fact-checked the **silent** version of every remaining concept instead. No
+  local voice was substituted. Narrating what is left needs about 44,000 credits; the cap raise is Davi's call.
+- **Avatar:** five HeyGen batches (r10–r14, about 46 minutes, Avatar 6 Standard). r11–r13 first stayed drafts because
+  their tabs closed before HeyGen showed a time estimate; re-submitted. Rule now: keep the tab open until "About N min".
+- **Published:** media site at 111 videos (557 MB). Notebooks re-embedded (voice grep clean; audit_cv_first PASS).
+  Complete now: nb01–nb09 and **nb12 (9)**. Partial: nb11 8 of 9, nb13 7 of 8, nb14 2 of 9, nb16 2 of 9,
+  nb17 2 of 12, nb18 2 of 10, nb19 2 of 11.
+- **Ready to narrate (silent build checked):** nb11 c09; nb13 c08 (partly narrated); nb14 c03–c09; nb16 c03–c09;
+  nb17 c03–c04 (partly) and c05–c12; nb18 c03–c10; nb19 c03–c11. Each session resumes from its `STATUS.md`.
+- **Notebook wording seen in passing (not changed):** nb16 §10 md cell 44 says "Both conditions fail, at every
+  margin", but at the small margin Drift's 0.097 clears condition 1; nb13's §5 heading vs its printed "practically
+  equivalent" (from Dec 14).
+- **Listen-checks** added to `concept_animations/ORCHESTRATION.md` (nb11 c06–c08 "MedScreen", nb14 c02 "the strip",
+  nb16 c01–c02, nb17 c01, nb19 c01–c02).
+- **Watch:** the media repo is about 880 MB on GitHub; the published site should end near 0.9 GB, under the 1 GB
+  Pages limit.

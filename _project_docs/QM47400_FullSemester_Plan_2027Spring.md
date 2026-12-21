@@ -44,7 +44,7 @@ Competition 20% (peer evaluation 20% of it) · Final Project 35% (peer evaluatio
 - Honors: JMHC scholarly-project proposals due **Feb 1** (spring rule), so **H1 is due Sun Jan 24** with a check-in the
   week of Jan 25 (Davi, 2026-12-21); Daniels coordinator decisions on the 4th
   Friday, **Fri Feb 5**; the student H-grade-mode / Daniels form deadline for Spring 2027 is **not published yet**
-  (Spring 2026 was Mon Jan 26) — `[[PENDING honors-intake: check the Daniels Honors Contract page in early January]]`.
+  (Spring 2026 was Mon Jan 26) — `Mon Jan 25, 2027 (Daniels page, verified 2026-12-21)`.
 - PTS (accommodated midterm): students book 7 days ahead (**by Fri Feb 5**); instructor materials by noon
   **Thu Feb 11**; see `~/.claude/reference/purdue_testing_services_fall2026.md` (re-check the spring rules).
 

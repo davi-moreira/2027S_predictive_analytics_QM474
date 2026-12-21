@@ -282,3 +282,4 @@ and asked to "continue with Fable until it finishes", waiting for the Dec 27 res
 - **Script notes (not changed):** nb17 c09 paraphrases the margin rule; nb17 c10 shows about 5 s of empty placeholder
   slots; nb17 c11's bad-caption example says "ROC-AUC" over an R² chart (it is the notebook's own example); nb17 c10 has
   a card edge that grazes the avatar corner for 0.4 s at 1:46.
+- **2026-12-21:** Davi listened to the flagged lines (nb17 c11–c12, nb18 c04, c05, c10, nb19 c09–c10) and judged all of them good. No re-narration needed; the concept-video work is closed.

@@ -94,7 +94,7 @@ editor: visual
 | 15 | Fri Apr 23 | Poster-to-Product — Stages 4–5, Test: truth, then users (Round 03 Sprint Reviews Thu Apr 22 – Fri Apr 23) | — | Poster-to-Product: G3 Test Report (team) — due Sun Apr 25<br>Poster-to-Product: I4 Tell the Story (DataCamp course) — due Sun Apr 25<br>Extra Credit: DataCamp — due Fri Apr 23 |
 | 16 | Mon Apr 26 | Poster-to-Product — Stage 6, Launch Day: Launch Package due tonight | — | Poster-to-Product: team product — G4 Launch Package (one per team) — due Mon Apr 26 |
 | 16 | Wed Apr 28 | **Poster-to-Product Demo Day I** (half the teams present) | — | Poster-to-Product: individual live dashboard link — I5 Go Live — due Wed Apr 28 |
-| 16 | Fri Apr 30 | **Poster-to-Product Demo Day II** + course wrap — Reflection Survey, final peer evaluation, competition results | — | Peer Evaluation 2 (final): Final Project, Course Case Competition and Poster-to-Product — due Fri Apr 30<br>Extra Credit: Issues in Course Materials (claim upload; reports count only until Fri Apr 23) — due Fri Apr 30<br>Extra Credit: Final Course Evaluation — Individual Credit — due Fri Apr 30 |
+| 16 | Fri Apr 30 | **Poster-to-Product Demo Day II** + course wrap — Reflection Survey, final peer evaluation, competition results | — | Peer Evaluation 2 (final): Final Project, Course Case Competition and Poster-to-Product — due Fri Apr 30<br>Extra Credit: Issues in Course Materials — due Fri Apr 30<br>Extra Credit: Final Course Evaluation — Individual Credit — due Fri Apr 30 |
 :::
 
 ::: below-table
@@ -178,7 +178,7 @@ Everything is due at **11:59 PM Eastern** on Brightspace unless it says *in clas
 - **Apr 30**: Peer Evaluation 2 (final): Final Project, Course Case Competition and Poster-to-Product — Due.
 - **Apr 30**: Poster-to-Product: G5 Demo Day presentation (team; your Demo Day, Apr 28 or Apr 30) — Due.
 - **Apr 30**: Poster-to-Product: I6 Audience Reviews (both Demo Days) — Due.
-- **Apr 30**: Extra Credit: Issues in Course Materials (claim upload; reports count only until Fri Apr 23) — Due.
+- **Apr 30**: Extra Credit: Issues in Course Materials — Due.
 - **Apr 30**: Extra Credit: Final Course Evaluation — Individual Credit — Due.
 - **Apr 30**: Poster-to-Product Demo Day II (in class), then the Reflection Survey and the final peer evaluation.
 

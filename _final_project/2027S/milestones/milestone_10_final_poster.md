@@ -37,6 +37,6 @@ With the poster rubric (100 points): prediction goal 5, dataset overview 8, expl
 
 - Open the exported PDF before you upload it, and check that every chart and label survived the export.
 - Check the file name: `NN.pdf`, nothing else. The print run depends on it.
-- Use your Round 02 meeting with Professor Moreira (March 29 to April 3) to check the poster before you submit.
+- Use your Round 02 meeting with Professor Moreira (March 29 to April 2) to check the poster before you submit.
 
 *The Final Project Overview PDF has every date, the meeting rounds, and how the project is graded.*

@@ -43,7 +43,7 @@ Everything is due at 11:59 PM Eastern unless noted. Each item has its own PDF wi
 | M02 | Expanded project outline | Mon Feb 8 | Sun Feb 14 | 50 points |
 | M03 | Project draft abstract | Mon Feb 15 | Sun Feb 21 | 30 points |
 | M04 | Round 01 meetings: presentations and confirmation | Mon Feb 8 | Sun Feb 28 | completion (presentation required) |
-| M05 | Apply to the conference (OURConnect) | Thu Feb 18 | Sun Feb 28 | completion |
+| M05 | Apply to the conference (OURConnect) | Thu Feb 18 | Sun Feb 28 | 100 points (rubric on the title and abstract; a revision by Fri Mar 5 can raise it by up to 20%) |
 | M06 | Simple model and evaluation | Thu Feb 18 | Sun Mar 7 | 100 points |
 | M07 | Round 02 meeting requests | Thu Feb 18 | Sun Mar 7 | completion |
 | Peer evaluation 1 | Midpoint: rate your teammates (individual) | Mon Mar 1 | Sun Mar 7 | completion (formative) |
@@ -66,7 +66,7 @@ In each of two rounds your group asks for a meeting with the TA and one with Pro
 | Round | Ask for the meetings | TA meeting | Meeting with Professor Moreira | Confirm |
 |------|----------|-------------|-----------|----------|
 | Round 01 | M00, due Sun Feb 7 | Mon Feb 8 to Sun Feb 21 | Mon Feb 22 to Sun Feb 28 | M04, due Sun Feb 28 |
-| Round 02 | M07, due Sun Mar 7 | Mon Mar 8 to Sun Mar 14, or Mon Mar 22 to Sun Mar 28 | Mon Mar 29 to Sat Apr 3 | M13, due Sun Apr 11 |
+| Round 02 | M07, due Sun Mar 7 | Mon Mar 8 to Sun Mar 14, or Mon Mar 22 to Sun Mar 28 | Mon Mar 29 to Fri Apr 2 | M13, due Sun Apr 11 |
 
 ## How your models are evaluated
 

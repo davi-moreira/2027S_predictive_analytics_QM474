@@ -22,7 +22,7 @@ Your second round of meetings comes when your models are taking shape and the po
 Send two emails, one to the TA and one to Professor Moreira, asking for a meeting:
 
 - the **TA meeting** takes place between Monday, March 8 and Sunday, March 14, or between Monday, March 22 and Sunday, March 28 (there are no meetings during spring break, March 15 to March 20);
-- the **meeting with Professor Moreira** takes place between Monday, March 29 and Saturday, April 3.
+- the **meeting with Professor Moreira** takes place between Monday, March 29 and Friday, April 2.
 
 Each email offers several concrete dates and times, names your course section, and copies every group member. At least one member attends each meeting, and it does not have to be the same person both times.
 

@@ -27,6 +27,10 @@ How the calendar was built (plan: _project_docs/QM47400_FullSemester_Plan_2027Sp
     Fri Mar 26 — Good Friday, NYSE closed — live scoring Mar 29 – Apr 23). Two peer evaluations: a
     formative midpoint (Sun Mar 7) and the graded final (Fri Apr 30). Attendance (iClicker) is 5%,
     Quizzes 11%. M04/M13 require the team's meeting presentation; no M09 draft = no conference.
+  * Davi, 2026-12-21: M05 is graded with a rubric (title and abstract), and a revision emailed by the end of
+    class Fri Mar 5 can raise the grade by up to 20%, as in Fall; the Poster-to-Product kickoff (Fri Apr 16)
+    meets online; honors H1 is due Sun Jan 24 (check-in the week of Jan 25), before the Feb 1 Honors College
+    proposal deadline. Announcements sign "Prof. Moreira".
 Usage:  python3 scripts/build_2027S_calendar.py
 """
 from __future__ import annotations
@@ -85,7 +89,8 @@ SESSIONS = [
     (D(2027, 4, 12), GW, None, "group"),
     (D(2027, 4, 13), "**Spring Undergraduate Research Conference — Poster Presentation (all students present)**", None, "conf"),
     (D(2027, 4, 14), "*No class — time to rest and catch up on other coursework*", None, "none"),
-    (D(2027, 4, 16), "Poster-to-Product kickoff — Stage 1, Map: one decision-maker, one decision", None, "p2p"),
+    (D(2027, 4, 16), "*Online session — no in-person meeting.* Poster-to-Product kickoff — Stage 1, Map: one decision-maker, "
+                     "one decision (link on Brightspace)", None, "virtual"),
     (D(2027, 4, 19), "Poster-to-Product — Stage 2, Sketch & Decide; lock the evidence (export cell)", None, "p2p"),
     (D(2027, 4, 21), "Poster-to-Product — Stage 3, Prototype: build version 1 with AI (bring a laptop)", None, "p2p"),
     (D(2027, 4, 23), "Poster-to-Product — Stages 4–5, Test: truth, then users (Round 03 Sprint Reviews Thu Apr 22 – Fri Apr 23)", None, "p2p"),
@@ -139,7 +144,8 @@ MS = [  # (code, title, opens, due, grading)
     ("M02", "Expanded Project Outline", D(2027, 2, 8), D(2027, 2, 14), "50 pts"),
     ("M03", "Project Draft Abstract", D(2027, 2, 15), D(2027, 2, 21), "30 pts"),
     ("M04", "Instructor and TAs Meetings — Round 01 Presentation + Confirmation", D(2027, 2, 8), D(2027, 2, 28), "completion (presentation required)"),
-    ("M05", "Applying to the Conference (OURConnect abstract deadline Mon Mar 1)", D(2027, 2, 18), D(2027, 2, 28), "completion"),
+    ("M05", "Applying to the Conference (OURConnect abstract deadline Mon Mar 1)", D(2027, 2, 18), D(2027, 2, 28),
+     "100 pts (rubric on the title and abstract; a revision emailed by the end of class Fri Mar 5 can raise the grade by up to 20%)"),
     ("M06", "Simple Model and Performance Evaluation", D(2027, 2, 18), D(2027, 3, 7), "100 pts"),
     ("M07", "Instructor and TAs Meetings — Round 02 Schedule", D(2027, 2, 18), D(2027, 3, 7), "completion"),
     ("M08", "More Complex Models and Performance Evaluation", D(2027, 2, 18), D(2027, 3, 14), "100 pts"),
@@ -179,6 +185,7 @@ add("Extra Credit", "Extra Credit: Final Course Evaluation — Individual Credit
 
 KEY = [  # dated facts that are not gradebook items: (date, text)
     (D(2027, 1, 18), "No class — Martin Luther King Jr. Day."),
+    (D(2027, 1, 24), "Honors contract: H1 honors question memo due (11:59 PM); check-in with Professor Moreira the week of Jan 25."),
     (D(2027, 2, 1), "Honors: John Martinson Honors College scholarly-project proposals due (spring deadline)."),
     (D(2027, 2, 5), "Midterm accommodations: book your Purdue Testing Services seat by today (7 days ahead)."),
     (D(2027, 3, 3), "Course Case Competition (S&P 500 forecasting, Kaggle, teams) opens in class with nb18."),
@@ -192,6 +199,7 @@ KEY = [  # dated facts that are not gradebook items: (date, text)
     (D(2027, 3, 22), "Conference: final abstract edits close in OURConnect."),
     (D(2027, 4, 14), "No class — time to rest and catch up on other coursework."),
     (D(2027, 4, 14), "Poster-to-Product opens at 8:00 AM (Stage 0, on your own): sign in to the Purdue AI tools and make a first build."),
+    (D(2027, 4, 16), "Poster-to-Product kickoff — online session, no in-person meeting (link on Brightspace)."),
     (D(2027, 4, 22), "Poster-to-Product: Round 03 Sprint Reviews with your TA (Thu Apr 22 – Fri Apr 23)."),
     (D(2027, 4, 27), "Poster-to-Product: the Showcase Gallery opens at noon (Brightspace)."),
     (D(2027, 4, 28), "Poster-to-Product Demo Day I (in class)."),
@@ -293,7 +301,7 @@ def write_announcement():
     for d, t in dated_list():
         body.append(f"- {SHORT(d)}: {t.replace('`', '')}")
     body += ["", "Please monitor the course Brightspace page carefully and use the course checklist to stay current "
-             "with all required activities.", "", "Please let me know if you have any questions.", "", "All the best,", "Davi", ""]
+             "with all required activities.", "", "Please let me know if you have any questions.", "", "All the best,", "Prof. Moreira", ""]
     (out / "upcoming_deadlines_and_key_dates.md").write_text("\n".join(body))
 
 

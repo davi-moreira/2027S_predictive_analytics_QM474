@@ -41,7 +41,8 @@ Competition 20% (peer evaluation 20% of it) · Final Project 35% (peer evaluatio
   final exams May 3–8 (no final exam in this course).
 - Spring Undergraduate Research Conference **Apr 12–16, 2027**; **posters Tue Apr 13**. OURConnect: abstracts due
   **Mon Mar 1, 11:59 PM**; final abstract edits close **Mon Mar 22**; **mentor approval (Davi) by Wed Mar 24**.
-- Honors: JMHC scholarly-project proposals due **Feb 1** (spring rule); Daniels coordinator decisions on the 4th
+- Honors: JMHC scholarly-project proposals due **Feb 1** (spring rule), so **H1 is due Sun Jan 24** with a check-in the
+  week of Jan 25 (Davi, 2026-12-21); Daniels coordinator decisions on the 4th
   Friday, **Fri Feb 5**; the student H-grade-mode / Daniels form deadline for Spring 2027 is **not published yet**
   (Spring 2026 was Mon Jan 26) — `[[PENDING honors-intake: check the Daniels Honors Contract page in early January]]`.
 - PTS (accommodated midterm): students book 7 days ahead (**by Fri Feb 5**); instructor materials by noon
@@ -72,7 +73,7 @@ Tuesday, a Wednesday's on Sunday; everything at 11:59 PM Eastern.
 | 10 (Mar 15) | *spring break* | *spring break* | *spring break* |
 | 11 (Mar 22) | nb17 | group work | group work |
 | 12–13 (Mar 29 – Apr 9) | group work | group work | group work |
-| 14 (Apr 12) | group work · **Tue Apr 13 conference** | *no class (rest)* · P2P opens (Stage 0, on your own) | P2P kickoff |
+| 14 (Apr 12) | group work · **Tue Apr 13 conference** | *no class (rest)* · P2P opens (Stage 0, on your own) | P2P kickoff (*online*) |
 | 15 (Apr 19) | P2P | P2P | P2P |
 | 16 (Apr 26) | P2P Launch Day | **Demo Day I** | **Demo Day II** + course wrap |
 
@@ -82,7 +83,7 @@ review Apr 11 · conference Tue Apr 13 · peer evaluation Fri Apr 30. Case compe
 forecasting, opens Wed Mar 3, team setup Sun Mar 7, final forecast + code Fri Mar 26, live scoring Mar 29 – Apr 23,
 standings Sun Apr 25. Peer evaluations: midpoint (formative) Sun Mar 7, final Fri Apr 30. Poster-to-Product: Launch Package Mon Apr 26, Demo Days Wed Apr 28 and Fri Apr 30, individual
 dashboard link Wed Apr 28. Meeting rounds: Round 01 — TA Feb 8–21, instructor Feb 22–28; Round 02 — TA Mar 8–14
-and Mar 22–28, instructor Mar 29 – Apr 3.
+and Mar 22–28, instructor Mon Mar 29 – Fri Apr 2 (Davi, 2026-12-21).
 
 ## 3. What changes from Fall, and where
 
@@ -119,7 +120,7 @@ competition-data).
 | 8 | Official syllabus docx for Spring | Davi (Word) — tracker #4 |
 | 9 | Notebook rollout (review plan batches), quizzes, midterm banks, guides, Brightspace pages | **done 2026-11-24** with the review plan's defaults for the open decisions (§7); quiz banks of record `_quizzes/2027S/`; Colab "Run all" and Davi's confirmation of the defaults remain — tracker #3 |
 | 10 | **Spring poster rubric** (`_final_project/2027S/rubric/`): the only rubric is Fall's, which still carries the per-model 95% interval and "k = 5/10" (criterion 5), notebook 08's three-outcome rule and the Fall transition note (criterion 6), "M09 due Nov 1", and "no test-set opening required" — all contradict the Spring PDFs | **next** — tracker #2 |
-| 11 | Where groups open their test set: the M08 PDF makes it the last step of M08, after the champion is named; M10 is the alternative | Davi to confirm — tracker #1 |
+| 11 | Where groups open their test set: the M08 PDF makes it the last step of M08, after the champion is named; M10 is the alternative | **decided 2026-12-21: at M08** (as the M08 PDF says; no milestone change) |
 
 The tracker (`davi-moreira/2027S_predictive_analytics_QM474-tasks`) also holds the term-launch tasks that have no row
 here: room and times #6, TA team #7, Brightspace #8, announcements #9, competition #10, midterm logistics #11,
@@ -127,16 +128,24 @@ honors dates #12, P2P funding #13, OURConnect approvals #14 and lecture briefing
 
 ## 6. Questions for Davi raised while building (2026-10-27)
 
-Tracked as tracker #1, with two more: the test-set step (work-list item 11) and the P2P professional review panel
-(`[[PENDING p2p-review]]`).
+Tracked as tracker #1, with two more: the test-set step (work-list item 11, decided 2026-12-21: at M08) and the P2P
+professional review panel (`p2p-review`, item 7 below). Davi answered on 2026-12-21; each answer is under its question.
 
 From the announcement conversion (`_announcements/2027S/README.md` has the full table and suggested send dates):
 1. **Signature.** The drafts end "All the best, Davi" (as the Fall deadlines announcement does); some posted Fall messages were signed "Prof. Moreira". Which one?
+   **Decided 2026-12-21:** "All the best," then "Prof. Moreira" (Fall's form), in every Spring draft and in the deadlines announcement the calendar script writes.
 2. **M05 grading.** The deadline sheet says *completion* (as Fall's milestone reference did), but Fall actually graded M05 with a rubric and a 20% revision window. Keep the rubric + revision for Spring?
+   **Decided 2026-12-21:** rubric + revision, as Fall did. The title and abstract are graded with a rubric (100 points) against the feedback from the Round 01 meeting, M03 and email; a revision emailed with the OURConnect ID by the end of class Fri Mar 5 can raise the grade by up to 20% (Fall's rule: at most 20% of the original grade, never lower); groups also update OURConnect before edits close Mon Mar 22. The deadline sheet, the M05 PDF, the overview and the M05 announcement carry it.
 3. **Round 02 instructor meetings.** The plan says Mar 29 – Apr 3 (Fall reference: Nov 2–7); a posted Fall announcement said "through Nov 13", whose Spring equivalent is Fri Apr 9. Which end date?
+   **Decided 2026-12-21:** Mon Mar 29 – **Fri Apr 2**, before the final poster is due (Sun Apr 4).
 4. **Online sessions.** Fall ran some sessions online. Do Fri Mar 12 (before spring break) and Fri Apr 16 (P2P kickoff) meet online?
+   **Decided:** Wed Mar 10 and Fri Mar 12 are virtual work sessions (2026-11-24); **2026-12-21:** the P2P kickoff, Fri Apr 16, meets online, as in Fall 2026 (calendar kind `virtual`).
 5. **P2P study reflections.** Fall's pre-conference and kickoff reflections were items of the P2P research study; they are not in the Spring sheet. Does the study run again?
-6. **Honors order.** The JMHC spring proposal deadline (Mon Feb 1) comes before H1 (Sun Feb 7); the syllabus now asks for an H1 draft first (`[[PENDING honors-jmhc]]`).
+   *Not answered on 2026-12-21; still open (`p2p-research` in the P2P plan).*
+6. **Honors order.** The JMHC spring proposal deadline (Mon Feb 1) comes before H1 (Sun Feb 7); the syllabus now asks for an H1 draft first.
+   **Decided 2026-12-21:** the honors work starts fast. H1 is due **Sun Jan 24, 11:59 PM ET** (no longer with M01), Davi reads it with the student at a check-in in the week of Jan 25, and the student files the JMHC proposal by Mon Feb 1. H2 and H3 are unchanged.
+7. **P2P professional review panel** (`p2p-review`). Does a volunteer panel judge the products, and what is the Launch Award?
+   **Decided 2026-12-21:** as in Fall 2026. Invited industry professionals and alumni review the teams' work from home with the judging rubric; launch packages are frozen Mon Apr 26 at night, and the review runs Tue Apr 27 – Fri Apr 30. The Launch Award: every member of the top three teams in each section earns **3 percentage points** of extra credit on the final course grade (down from 5; Davi wants to be conservative with extra credit), ranked by the reviewers' mean judging-rubric total on product reviews.
 
 ## 7. Decisions of 2026-11-24 (Davi) and the setup they started
 

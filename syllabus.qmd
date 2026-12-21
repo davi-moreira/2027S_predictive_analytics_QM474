@@ -132,7 +132,7 @@ In groups, students will complete a practical predictive analytics project culmi
 
 ### Poster-to-Product (5%)
 
-After the conference, groups spend the last two weeks of the term (Wednesday, April 14 – Friday, April 30) working like a product team in a **Launch Sprint** (map, sketch, decide, prototype, test, launch, demo day). Each group turns its validated model into **an interactive product built with AI at a link anyone can open**, a one-page executive brief and a three-minute video, and presents it at one of two in-class **Demo Days** (April 28 and 30). Groups build with the AI tools Purdue provides at no cost, signed in with your Purdue account (Google Antigravity and Microsoft 365 Copilot Chat). Poster-to-Product is worth 100 points: individual milestones 30 (setup and a first build, three short courses, your own live link, Demo Day audience reviews), team milestones 50 (Sprint Blueprint, the Round 03 Sprint Review meeting with its team presentation, Test Report, Launch Package, Demo Day) and peer evaluation 20. [[PENDING p2p-review: the review panel and the Launch Award rule]]
+After the conference, groups spend the last two weeks of the term (Wednesday, April 14 – Friday, April 30) working like a product team in a **Launch Sprint** (map, sketch, decide, prototype, test, launch, demo day). Each group turns its validated model into **an interactive product built with AI at a link anyone can open**, a one-page executive brief and a three-minute video, and presents it at one of two in-class **Demo Days** (April 28 and 30). Groups build with the AI tools Purdue provides at no cost, signed in with your Purdue account (Google Antigravity and Microsoft 365 Copilot Chat). Poster-to-Product is worth 100 points: individual milestones 30 (setup and a first build, three short courses, your own live link, Demo Day audience reviews), team milestones 50 (Sprint Blueprint, the Round 03 Sprint Review meeting with its team presentation, Test Report, Launch Package, Demo Day) and peer evaluation 20. Once the Launch Packages are in (Monday, April 26), invited industry professionals and alumni review the products from home with the judging rubric, Tuesday, April 27 – Friday, April 30. Every member of the top three teams in each section, ranked by the reviewers' average judging-rubric score, earns **3 percentage points of extra credit** on the final course grade (the **Launch Award**). The reviewers' scores decide only the award, never your grade.
 
 ### Grade Challenges
 
@@ -172,11 +172,11 @@ Send me an email or stop by office hours **during the first week of classes**. E
 
 | \# | Honors deliverable | Rides along with | Due |
 |-----------|--------------------------|-----------|-----------|
-| **H1** | **Honors question memo** — about two pages naming the specific question you will own inside your team's project, why it matters to the stakeholder, three to five sources you are building on, and how you plan to answer it. | Milestone 01 — Initial Project Proposal | Check the course Brightspace page |
+| **H1** | **Honors question memo** — about two pages naming the specific question you will own inside your team's project, why it matters to the stakeholder, three to five sources you are building on, and how you plan to answer it. | Ahead of Milestone 01; it feeds your Honors College scholarly-project proposal (Monday, February 1) | **Sunday, January 24, 2027, 11:59 p.m.** |
 | **H2** | **Honors analysis** — one modeling extension beyond what your team does, submitted as a Colab notebook plus a three-page results memo. Evaluate it with the course's cross-validation protocol and compare it to your team's baseline on identical folds. | Milestone 08 — More Complex Models | Check the course Brightspace page |
 | **H3** | **Honors section and conference walkthrough** — one clearly labeled section on your team's poster carrying your extension, if it is not an honors group. | Milestone 10 — Final Poster, and the conference | Check the course Brightspace page |
 
-We also meet one-on-one three times for about fifteen minutes, late February, late March, and once after the conference. Book them through the procedure your team already uses for its instructor and TA meetings.
+We read your H1 memo together at a check-in in the week of January 25. After that, we meet one-on-one three times for about fifteen minutes, late February, late March, and once after the conference. Book them through the procedure your team already uses for its instructor and TA meetings.
 
 ### How it is graded
 
@@ -208,7 +208,7 @@ Every Honors College student completes a scholarly project, original work that c
 -   **Public presentation.** The Undergraduate Research Conference is your public venue.
 -   **Faculty mentor.** I already serve as faculty mentor for the final project, and I am happy to confirm as your scholarly-project mentor.
 
-Two things stay on your side: submit the proposal through the Honors College portal by the spring deadline of **Monday, February 1, 2027**, and file the completion verification through the same portal afterward. That deadline comes before your H1 memo is due, so draft H1 first and bring it to a check-in in the last week of January, when we can read it together; approval is the Honors College's decision, not mine. [[PENDING honors-jmhc: confirm the Feb 1 order with Davi]] Details: <https://honors.purdue.edu/research/scholarly-project.php>{target="_blank"}.
+Two things stay on your side: submit the proposal through the Honors College portal by the spring deadline of **Monday, February 1, 2027**, and file the completion verification through the same portal afterward. That deadline comes early, so the honors work starts fast: your H1 memo is due **Sunday, January 24, 2027, at 11:59 p.m.**, we read it together at a check-in in the week of January 25, and you file the proposal by February 1. Approval is the Honors College's decision, not mine. Details: <https://honors.purdue.edu/research/scholarly-project.php>{target="_blank"}.
 
 ## Course Policies and Additional Details
 

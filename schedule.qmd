@@ -88,7 +88,7 @@ editor: visual
 | 14 | Mon Apr 12 | Group Work: Final Project | — |  |
 | 14 | **Tue Apr 13** | **Spring Undergraduate Research Conference — Poster Presentation (all students present)** | — | **POSTER PRESENTATION** |
 | 14 | Wed Apr 14 | *No class — time to rest and catch up on other coursework* | — |  |
-| 14 | Fri Apr 16 | Poster-to-Product kickoff — Stage 1, Map: one decision-maker, one decision | — | Poster-to-Product: I1 Get Your Keys (Purdue AI tools + first build) — due Sun Apr 18<br>Poster-to-Product: G2 Round 03 Scheduling (team; the booking email) — due Sun Apr 18 |
+| 14 | Fri Apr 16 | *Online session — no in-person meeting.* Poster-to-Product kickoff — Stage 1, Map: one decision-maker, one decision (link on Brightspace) | — | **VIRTUAL**<br>Poster-to-Product: I1 Get Your Keys (Purdue AI tools + first build) — due Sun Apr 18<br>Poster-to-Product: G2 Round 03 Scheduling (team; the booking email) — due Sun Apr 18 |
 | 15 | Mon Apr 19 | Poster-to-Product — Stage 2, Sketch & Decide; lock the evidence (export cell) | — | Poster-to-Product: G1 Sprint Blueprint (team) — due Tue Apr 20<br>Poster-to-Product: I2 Team Up with AI (Anthropic Academy course) — due Tue Apr 20 |
 | 15 | Wed Apr 21 | Poster-to-Product — Stage 3, Prototype: build version 1 with AI (bring a laptop) | — | Poster-to-Product: I3 Design for Decisions (DataCamp course) — due Wed Apr 21<br>Poster-to-Product: G2 Sprint Review, Round 03 meeting (team; slides due 11:59 PM the day before your slot, Thu Apr 22 – Fri Apr 23) — due Thu Apr 22 |
 | 15 | Fri Apr 23 | Poster-to-Product — Stages 4–5, Test: truth, then users (Round 03 Sprint Reviews Thu Apr 22 – Fri Apr 23) | — | Poster-to-Product: G3 Test Report (team) — due Sun Apr 25<br>Poster-to-Product: I4 Tell the Story (DataCamp course) — due Sun Apr 25<br>Extra Credit: Issues in Course Materials — due Fri Apr 23<br>Extra Credit: DataCamp — due Fri Apr 23 |
@@ -110,6 +110,7 @@ Everything is due at **11:59 PM Eastern** on Brightspace unless it says *in clas
 - **Jan 17**: Participation: Students Profile Survey — Due.
 - **Jan 18**: No class — Martin Luther King Jr. Day.
 - **Jan 24**: Quiz NB03: Regression Metrics and Baseline Models — Due.
+- **Jan 24**: Honors contract: H1 honors question memo due (11:59 PM); check-in with Professor Moreira the week of Jan 25.
 - **Jan 26**: Quiz NB04: Feature Engineering and Model Diagnostics — Due.
 - **Jan 31**: Quiz NB05: Regularization (Ridge & Lasso) — Due.
 - **Feb 1**: Honors: John Martinson Honors College scholarly-project proposals due (spring deadline).
@@ -156,6 +157,7 @@ Everything is due at **11:59 PM Eastern** on Brightspace unless it says *in clas
 - **Apr 13**: Final Project: Conference Poster Presentation — Spring Undergraduate Research Conference (required).
 - **Apr 14**: No class — time to rest and catch up on other coursework.
 - **Apr 14**: Poster-to-Product opens at 8:00 AM (Stage 0, on your own): sign in to the Purdue AI tools and make a first build.
+- **Apr 16**: Poster-to-Product kickoff — online session, no in-person meeting (link on Brightspace).
 - **Apr 18**: Poster-to-Product: I1 Get Your Keys (Purdue AI tools + first build) — Due.
 - **Apr 18**: Poster-to-Product: G2 Round 03 Scheduling (team; the booking email) — Due.
 - **Apr 20**: Poster-to-Product: G1 Sprint Blueprint (team) — Due.

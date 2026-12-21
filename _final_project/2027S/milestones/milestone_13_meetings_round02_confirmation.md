@@ -22,7 +22,7 @@ This milestone closes the loop you opened in Milestone 07. There your group emai
 Your two Round 02 meetings were:
 
 - the **TA meeting**, between Monday, March 8 and Sunday, March 14, or between Monday, March 22 and Sunday, March 28;
-- the **meeting with Professor Moreira**, between Monday, March 29 and Saturday, April 3.
+- the **meeting with Professor Moreira**, between Monday, March 29 and Friday, April 2.
 
 These meetings focus on your predictive models, your modeling strategy and your poster. **Every member attends at least one of the two meetings and presents part of the deck**; it does not have to be the same people both times.
 

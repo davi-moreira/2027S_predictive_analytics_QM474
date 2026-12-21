@@ -8,9 +8,9 @@ box:
   - label: Opens
     value: "Thursday, February 18, 2027"
   - label: Submit
-    value: "One PDF per group, uploaded by one member: `NN_conference_application.pdf`, proof that your group applied"
+    value: "One PDF per group, uploaded by one member: `NN_conference_application.pdf`, proof that your group applied, showing the title and abstract you submitted"
   - label: Grading
-    value: "Completion"
+    value: "100 points, with a rubric on your title and abstract. A revision emailed by the end of class on Friday, March 5, 2027 can raise the grade by up to 20%"
 ---
 
 ## What this milestone is for
@@ -38,11 +38,13 @@ After you apply, you can still edit your abstract until **Monday, March 22**, wh
 
 ## What to submit
 
-One member uploads `NN_conference_application.pdf` for the whole group: a screenshot of the confirmation page or of the confirmation email, saved as a PDF.
+One member uploads `NN_conference_application.pdf` for the whole group: a screenshot of the confirmation page or of the confirmation email, saved as a PDF. The PDF must also show the title and abstract you submitted; if the confirmation does not show them, add them to the PDF as text.
 
 ## How it is graded
 
-This milestone is graded for completion: one PDF, by the deadline, that shows your group's application was submitted.
+Professor Moreira grades your submitted title and abstract with a rubric, out of 100 points. The rubric checks that they use the feedback your group received: in your Round 01 meeting with Professor Moreira, on Milestone 03, and by email. The reasons for any deductions come as feedback on the M05 assignment in Brightspace.
+
+You can then win back part of what you lost. Email Professor Moreira (`dcordeir@purdue.edu`) your revised title and abstract, with your OURConnect application ID, by the end of class on Friday, March 5. The revision is scored with the same rubric and can raise your M05 grade by up to 20% of the grade you received; it never lowers it. Update the abstract in OURConnect as well, before final edits close on Monday, March 22.
 
 ## Tips
 

@@ -74,8 +74,8 @@ D = dt.date
 PLAN_DATES = {
     # Meeting Round 01: TA Feb 8–21, instructor Feb 22–28.
     D(2027, 2, 8), D(2027, 2, 21), D(2027, 2, 22), D(2027, 2, 28),
-    # Meeting Round 02: TA Mar 8–14 and Mar 22–28, instructor Mar 29 – Apr 3.
-    D(2027, 3, 8), D(2027, 3, 14), D(2027, 3, 22), D(2027, 3, 28), D(2027, 3, 29), D(2027, 4, 3),
+    # Meeting Round 02: TA Mar 8–14 and Mar 22–28, instructor Mar 29 – Fri Apr 2 (Davi, 2026-12-21).
+    D(2027, 3, 8), D(2027, 3, 14), D(2027, 3, 22), D(2027, 3, 28), D(2027, 3, 29), D(2027, 4, 2),
     # Spring break ends Sat Mar 20; OURConnect mentor approval Wed Mar 24.
     D(2027, 3, 20), D(2027, 3, 24),
 }

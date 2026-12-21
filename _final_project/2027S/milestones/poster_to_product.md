@@ -6,7 +6,7 @@ box:
   - label: Due
     value: "**Team Launch Package: Monday, April 26, 2027, 11:59 PM ET.** **Your own live link: Wednesday, April 28, 2027, 11:59 PM ET.** Smaller milestones fall between them (below)"
   - label: Opens
-    value: "Wednesday, April 14, 2027, on your own (setup); kickoff in class Friday, April 16, 2027"
+    value: "Wednesday, April 14, 2027, on your own (setup); kickoff online Friday, April 16, 2027 (link on Brightspace)"
   - label: Submit
     value: "Eleven short milestones on Brightspace: six individual (I1–I6) and five team (G1–G5). Each has its own instructions and rubric in the Poster-to-Product module"
   - label: Grading
@@ -26,7 +26,7 @@ The sprint follows the design sprint that product teams use: **Map, Sketch, Deci
 ## What to do, session by session
 
 1. **Wednesday, April 14 to Friday, April 16, on your own: Onboard.** Sign in to both AI tools, make a first small build with the practice data, and agree on roles. Your Product Owner creates the team folder, "Team NN – Poster to Product", in Purdue OneDrive and shares it with the team. **I1 Get Your Keys** is due Sunday, April 18.
-2. **Friday, April 16 (Session 1, kickoff): Map.** Choose one decision-maker and one decision, three risks, and the three questions your product must answer in 60 seconds. By Sunday, April 18, your Product Owner emails your section's TA to book your Round 03 Sprint Review.
+2. **Friday, April 16 (Session 1, kickoff, online; the link is on Brightspace): Map.** Choose one decision-maker and one decision, three risks, and the three questions your product must answer in 60 seconds. By Sunday, April 18, your Product Owner emails your section's TA to book your Round 03 Sprint Review.
 3. **Monday, April 19 (Session 2): Sketch and Decide.** Sketch eight ideas each, vote, and turn the winner into a storyboard. The Data Steward runs the export cell (on Brightspace) at the end of your final notebook and checks that the cross-validated mean it prints matches your poster. **G1 Sprint Blueprint** and **I2** are due Tuesday, April 20.
 4. **Wednesday, April 21 (Session 3): Prototype.** Bring a laptop. The Build Lead drives the AI build tool, everyone reviews, and the team builds version one, using only your own numbers, at a link anyone can open. **I3** is due that night.
 5. **Thursday, April 22 or Friday, April 23: Round 03 Sprint Review with your TA (20 minutes, on Teams).** Like every meeting round this term, it opens with a presentation your team prepares, here 10 minutes, and every member presents a part: your decision and what the conference taught you, your evidence, a live demo of the prototype, what you checked and learned, and your team. Your slides, the prototype link and your AI check log are due at 11:59 PM the day before the meeting. You leave with three action items.
@@ -48,7 +48,7 @@ Poster-to-Product is 5% of the course grade, scored out of 100 points:
 - **50, team milestones:** G1 Sprint Blueprint 5, G2 Sprint Review 10, G3 Test Report 5, G4 Launch Package 15 and G5 Demo Day 15, graded by Professor Moreira and the TAs. The Launch Package is scored with the four criteria of the judging rubric (decision usefulness, clarity and ease of use, evidence and honesty, communication) plus the launch requirements. On Demo Day, Professor Moreira scores your presentation (10 points) and your classmates' reviews count for 5.
 - **20, peer evaluation** of your sprint team, in the final peer evaluation.
 
-**The Launch Award.** Every member of the top three teams in each section earns 5 percentage points of extra credit on the final course grade. [[PENDING p2p-review: volunteer industry professionals and alumni review the products with the judging rubric and decide the award; if no review panel runs this term, Professor Moreira's Demo Day score decides it]]
+**The Launch Award.** Your Launch Package is frozen after Monday night, April 26. From Tuesday, April 27 to Friday, April 30, invited industry professionals and alumni review the teams' products from home with the judging rubric. Every member of the top three teams in each section, ranked by the reviewers' average judging-rubric total, earns 3 percentage points of extra credit on the final course grade. The reviewers' scores decide only the award, never your grade.
 
 ## Rules and tips
 

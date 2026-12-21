@@ -258,3 +258,27 @@ Eight notebook sessions ran: nb11, nb12, nb13 (finishing) and nb14, nb16, nb17, 
   nb16 c01–c02, nb17 c01, nb19 c01–c02).
 - **Watch:** the media repo is about 880 MB on GitHub; the published site should end near 0.9 GB, under the 1 GB
   Pages limit.
+
+## 2026-12-20 (evening) — Concept videos complete: 154 videos with Davi's voice and avatar in all 17 notebooks (video-pilot session)
+
+Davi raised the ElevenLabs key cap from 400,000 to 450,000 (done in Chrome at his request; the plan had room, so no charge)
+and asked to "continue with Fable until it finishes", waiting for the Dec 27 reset only if Fable ran out. It did not.
+- **Narration finished** in every notebook. The last nine concepts (nb17 c09–c12, nb18 c09–c10, nb19 c09–c11) were
+  narrated by fresh narration-only Fable agents, one at a time (about half the tokens of resuming a maker). nb14 and nb16
+  were finished earlier in the evening by their Opus orchestrators. Every final passed `check_concept`, with the avatar
+  corner clear. Weekly usage at the end: Fable 89%, all models 54%.
+- **Avatar:** ten HeyGen batches (r15–r24, Avatar 6 Standard). All composited with clip lag 0, and every contact sheet was checked.
+  r20 first stayed a draft (console: "The draft is being updated. Reload before trying again."); reloading the
+  project and generating again fixed it.
+- **Published:** media site `davi-moreira/qm474-concept-videos` at **154 videos, 799 MB** (under the 1 GB Pages limit).
+  Notebooks embedded (voice grep clean; `audit_cv_first` PASS). Complete: **nb01–nb09, nb11–nb14, nb16–nb19** (nb00 not
+  planned). Per notebook: 11, 9, 9, 7, 8, 8, 9, 7, 9 · 9, 9, 8, 9 · 9, 12, 10, 11.
+- **Listen-checks for Davi** (transcriber mismatches, none heard by ear yet; full list in
+  `_adm/_videos_2027S/concept_animations/ORCHESTRATION.md` and each `nbNN/STATUS.md`). The most likely real slips:
+  nb19 c10 at 2:01 "zero-shot" (heard "Zerum shot" even alone); nb17 c11 "text styles", "axis", "gain"; nb17 c12 "link";
+  nb18 c04 1:28 "share", c05 0:58 "gain", c10 0:31 "scorers apply"; nb19 c09 0:47 "add a risk"; nb13 c04 "chief
+  financial officer". A single-sentence redo needs its entry in `out/_ttscache/` cleared first (otherwise the old take
+  comes back at 0 credits).
+- **Script notes (not changed):** nb17 c09 paraphrases the margin rule; nb17 c10 shows about 5 s of empty placeholder
+  slots; nb17 c11's bad-caption example says "ROC-AUC" over an R² chart (it is the notebook's own example); nb17 c10 has
+  a card edge that grazes the avatar corner for 0.4 s at 1:46.

@@ -179,7 +179,7 @@ add("Poster-to-Product", "Poster-to-Product: individual live dashboard link — 
 add("Poster-to-Product", "Poster-to-Product: G5 Demo Day presentation (team; your Demo Day, Apr 28 or Apr 30)", D(2027, 4, 28), D(2027, 4, 30), "in class", "15 of 100 P2P points")
 add("Poster-to-Product", "Poster-to-Product: I6 Audience Reviews (both Demo Days)", D(2027, 4, 28), D(2027, 4, 30), "in class", "5 of 100 P2P points")
 add("Extra Credit", "Extra Credit: Mid-term Course Evaluation — Individual Credit", D(2027, 2, 15), D(2027, 2, 19), T, "extra credit")
-add("Extra Credit", "Extra Credit: Issues in Course Materials", D(2027, 1, 11), D(2027, 4, 23), T, "extra credit")
+add("Extra Credit", "Extra Credit: Issues in Course Materials (claim upload; reports count only until Fri Apr 23)", D(2027, 1, 11), D(2027, 4, 30), T, "extra credit")
 add("Extra Credit", "Extra Credit: DataCamp", D(2027, 1, 11), D(2027, 4, 23), T, "extra credit")
 add("Extra Credit", "Extra Credit: Final Course Evaluation — Individual Credit", D(2027, 4, 19), D(2027, 4, 30), T, "extra credit")
 

@@ -283,3 +283,15 @@ and asked to "continue with Fable until it finishes", waiting for the Dec 27 res
   slots; nb17 c11's bad-caption example says "ROC-AUC" over an R² chart (it is the notebook's own example); nb17 c10 has
   a card edge that grazes the avatar corner for 0.4 s at 1:46.
 - **2026-12-21:** Davi listened to the flagged lines (nb17 c11–c12, nb18 c04, c05, c10, nb19 c09–c10) and judged all of them good. No re-narration needed; the concept-video work is closed.
+
+## 2026-12-21 — Spring 2027 setup questions answered (tracker #1 closed)
+
+Davi answered the open setup questions; applied in 490d48a and rendered in 858f1ba.
+- Announcements are signed "All the best, / Prof. Moreira".
+- M05 (conference application) is graded on 100 points with a rubric on the title and abstract. A revision emailed by the end of class Fri Mar 5 can raise the grade by up to 20% (never lowers it), as in Fall.
+- Round 02 meetings with Professor Moreira run Mon Mar 29 – Fri Apr 2.
+- The P2P kickoff Fri Apr 16 meets online, as in Fall (the third virtual day, after Mar 10 and Mar 12).
+- Honors: H1 is due Sun Jan 24 with a check-in the week of Jan 25, so students can file the JMHC scholarly-project proposal by Mon Feb 1.
+- P2P professional review panel runs as in Fall (Tue Apr 27 – Fri Apr 30). The Launch Award drops to 3 percentage points for the top three teams per section. Davi wants extra credit kept conservative from now on.
+- Groups open the test set at M08.
+- A rule for the course-material-issues extra credit (report within 7 days, 1% cap, no credit after Fri Apr 23) is proposed on tracker #4 and waits for Davi's OK before it goes into the Word syllabus.

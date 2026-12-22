@@ -25,8 +25,8 @@ How the calendar was built (plan: _project_docs/QM47400_FullSemester_Plan_2027Sp
     to Wed Mar 3, nb19 to Mon Mar 8; Wed Mar 10 and Fri Mar 12 are virtual work sessions. The Course
     Case Competition becomes a group S&P 500 forecasting competition (opens Mar 3, final forecast + code
     Fri Mar 26 — Good Friday, NYSE closed — live scoring Mar 29 – Apr 23). Two peer evaluations: a
-    formative midpoint (Sun Mar 7) and the graded final (Fri Apr 30). Attendance (iClicker) is 5%,
-    Quizzes 11%. M04/M13 require the team's meeting presentation; no M09 draft = no conference.
+    formative midpoint (Sun Mar 7) and the graded final (Fri Apr 30). Attendance (iClicker) is 3%,
+    Quizzes 7%. M04/M13 require the team's meeting presentation; no M09 draft = no conference.
   * Davi, 2026-12-21: M05 is graded with a rubric (title and abstract), and a revision emailed by the end of
     class Fri Mar 5 can raise the grade by up to 20%, as in Fall; the Poster-to-Product kickoff (Fri Apr 16)
     meets online; honors H1 is due Sun Jan 24 (check-in the week of Jan 25), before the Feb 1 Honors College
@@ -164,7 +164,7 @@ add("Peer Evaluation", "Peer Evaluation 2 (final): Final Project, Course Case Co
 add("Attendance", "Attendance — iClicker check-in at every in-person class meeting (synced to Brightspace)", D(2027, 1, 11), D(2027, 4, 30), "in class", "5%")
 add("Midterm", "Midterm Exam — in class, on paper, closed book, no AI tools; covers NB00–NB09", D(2027, 2, 12), D(2027, 2, 12), "in class", "20%")
 add("Course Case Competition", "Course Case Competition (S&P 500 forecasting): live forecast, method notebook and forecast memo (Brightspace)", D(2027, 3, 3), D(2027, 3, 26), T, "20%: live forecast 15 · method notebook 45 · memo 20 · peer evaluation 20")
-# Poster-to-Product (5%, 100 points), Spring 2027 Launch Journey (p2p-spring session, 2026-11-24). All open Wed Apr 14, 8:00 AM.
+# Poster-to-Product (15%, 100 points), Spring 2027 Launch Journey (p2p-spring session, 2026-11-24). All open Wed Apr 14, 8:00 AM.
 P2P_OPEN = D(2027, 4, 14)
 add("Poster-to-Product", "Poster-to-Product: I1 Get Your Keys (Purdue AI tools + first build)", P2P_OPEN, D(2027, 4, 18), T, "5 of 100 P2P points")
 add("Poster-to-Product", "Poster-to-Product: G2 Round 03 Scheduling (team; the booking email)", P2P_OPEN, D(2027, 4, 18), T, "ungraded (missing: −5 of 40 on G2)")

@@ -8,7 +8,7 @@ box:
   - label: Poster
     value: "Final poster (Milestone 10) due **Sunday, April 4, 2027, 11:59 PM ET**, nine days before the conference"
   - label: Weight
-    value: "35% of the course grade. Poster-to-Product, after the conference, is a separate 5%"
+    value: "35% of the course grade. Poster-to-Product, after the conference, is a separate 15%"
   - label: Groups
     value: "Groups of four, randomly assigned. One member uploads each group file, named with your group number (`NN`)"
 ---
@@ -55,8 +55,8 @@ Everything is due at 11:59 PM Eastern unless noted. Each item has its own PDF wi
 | M13 | Round 02 meetings: presentations and confirmation | Mon Mar 8 | Sun Apr 11 | completion (presentation required) |
 | Peer review | Review five other groups' posters | Sun Apr 4 | Sun Apr 11 | 10% of the project |
 | Conference | Present your poster (required; in person) | Tue Apr 13 | Tue Apr 13 | 20% of the project |
-| P2P product | Poster-to-Product: team product (G4 Launch Package) | Wed Apr 14 | Mon Apr 26 | part of P2P's 5% |
-| P2P live link | Poster-to-Product: your live link (I5 Go Live) | Wed Apr 14 | Wed Apr 28 | part of P2P's 5% |
+| P2P product | Poster-to-Product: team product (G4 Launch Package) | Wed Apr 14 | Mon Apr 26 | part of P2P's 15% |
+| P2P live link | Poster-to-Product: your live link (I5 Go Live) | Wed Apr 14 | Wed Apr 28 | part of P2P's 15% |
 | Peer evaluation 2 | Final: rate your teammates (individual) | Mon Apr 26 | Fri Apr 30 | 20% of the project |
 
 ## The meeting cycle

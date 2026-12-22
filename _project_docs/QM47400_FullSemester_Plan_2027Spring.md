@@ -26,13 +26,13 @@ own repo until Dec 11, 2026.
 |---|---|
 | Meetings | Same as Fall: **Monday / Wednesday / Friday**, sections 001 + 002, WTHR 114 (correct room/time on Brightspace if they change). Mondays and Wednesdays carry the notebooks; Fridays are group-work days. |
 | Conference | **Required:** every student presents at the **Spring Undergraduate Research Conference poster session, Tue Apr 13, 2027**. |
-| Poster-to-Product | **Kept** at 5%, **Wed Apr 14 – Fri Apr 30** (two weeks, seven sessions), on Purdue's no-cost AI tools (Google Antigravity + Microsoft 365 Copilot Chat); no paid seats by default (2026-11-24). Plan of record: `_adm/_qm474_poster_product/2027S/P2P_PLAN_2027S.md`. |
+| Poster-to-Product | **Kept**, 15% since 2026-12-22, **Wed Apr 14 – Fri Apr 30** (two weeks, seven sessions), on Purdue's no-cost AI tools (Google Antigravity + Microsoft 365 Copilot Chat); no paid seats by default (2026-11-24). Plan of record: `_adm/_qm474_poster_product/2027S/P2P_PLAN_2027S.md`. |
 | Open review decisions (task #56) | **Left as visible placeholders** until Davi decides. Every affected spot carries `[[PENDING <id>: …]]` (greppable). |
 | Already adopted, applied here | D1 (δ band), D5 (MedScreen AUC primary), D8 (role of uncertainty), **D11 (five folds everywhere)**, **D12 (after nb08, one 80/20 split, all work on `X_train`)**, Amendment 1 (`compare_paired`, four outcomes). |
 | Milestone instructions | **PDFs** (as in HONR 464), one per milestone, in simple narrative and plain wording — not long Brightspace pages. Brightspace carries the PDF as an attachment and **nothing in the assignment body** (Davi, 2026-11-24); external forms are link attachments. |
 
-Weights (changed 2026-11-24, §7): **Attendance 5%** · Participation 4% · **Quizzes 11%** · Midterm 20% · Course Case
-Competition 20% (peer evaluation 20% of it) · Final Project 35% (peer evaluation 20% of it) · Poster-to-Product 5%.
+Weights (changed 2026-12-22, Decision 21): **Attendance 3%** · Participation 5% · **Quizzes 7%** · Midterm 20% · Course Case
+Competition 15% (peer evaluation 20% of it) · Final Project 35% (peer evaluation 20% of it) · Poster-to-Product 15%.
 (Fall, Decision 13: Attendance 1%, Quizzes 15%.)
 
 ## 2. Calendar (Purdue Registrar, verified 2026-10-27)

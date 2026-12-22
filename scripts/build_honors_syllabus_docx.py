@@ -233,13 +233,13 @@ def build():
          "course grade. Every other assessment is unchanged.", space_after=6)
     table(doc,
           ["Assessment", "Standard", "Honors"],
-          [["Attendance", "1%", "1%"],
-           ["Participation", "4%", "4%"],
-           ["Quizzes", "15%", "15%"],
+          [["Attendance", "3%", "3%"],
+           ["Participation", "5%", "5%"],
+           ["Quizzes", "7%", "7%"],
            ["Midterm Exam", "20%", "20%"],
-           ["Course Case Competition (Kaggle)", "20%", "20%"],
+           ["Course Case Competition (Kaggle)", "15%", "15%"],
            ["Final Project", "35%", "25%"],
-           ["Poster-to-Product", "5%", "5%"],
+           ["Poster-to-Product", "15%", "15%"],
            ["**Honors Research Extension**", "-", "**10%**"],
            ["**Total**", "**100%**", "**100%**"]],
           widths=[4.0, 1.5, 1.5])

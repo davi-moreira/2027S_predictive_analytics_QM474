@@ -2,7 +2,7 @@
 
 ## About the Course Case Competition
 
-The Course Case Competition is a **team competition**. Your group — the same Brightspace group as your Final Project team — forecasts the **S&P 500** over the coming course weeks. You submit a **range**, not a single number: five quantiles of the index's return for the next trading day and for each of the next four weeks. A **practice round runs on Kaggle** on past weeks; the **live round** is the real market from **Monday, March 29 to Friday, April 23, 2027**. Check the course syllabus for the weight of the competition in your course grade (20%).
+The Course Case Competition is a **team competition**. Your group — the same Brightspace group as your Final Project team — forecasts the **S&P 500** over the coming course weeks. You submit a **range**, not a single number: five quantiles of the index's return for the next trading day and for each of the next four weeks. A **practice round runs on Kaggle** on past weeks; the **live round** is the real market from **Monday, March 29 to Friday, April 23, 2027**. Check the course syllabus for the weight of the competition in your course grade (15%).
 
 The workflow is taught in **nb16** (walk-forward validation, the random walk, volatility) and **nb18** (quantile forecasts, the scoring rule, the backtest, the submission file). Start from nb18: your competition notebook is nb18 adapted to your own model.
 

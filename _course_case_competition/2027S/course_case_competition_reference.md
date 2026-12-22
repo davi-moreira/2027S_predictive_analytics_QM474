@@ -3,7 +3,7 @@
 **Course:** QM47400 — Predictive Analytics · **Term:** Spring 2027 (sections 001 and 002, one shared competition)
 **Instructor:** Professor Davi Moreira
 **Competition title:** Spring 2027 QM47400 Case Competition — S&P 500 Forecast
-**Weight:** 20% of the course grade; peer evaluation is 20% of the competition.
+**Weight:** 15% of the course grade; peer evaluation is 20% of the competition.
 
 > **This file is the canonical reference for the Spring 2027 competition.** The syllabus, the schedule
 > (`scripts/build_2027S_calendar.py`), the Brightspace assignment text, nb16, nb18 and the student

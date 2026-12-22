@@ -298,3 +298,12 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **2026-12-21 (later):** Davi approved the issues extra-credit rule and asked Claude to update the Word syllabus. The docx (`_syllabus/2027S/`, gitignored) is now the Spring 2027 syllabus: every item of the change list plus the new rule; the Oct 27 file is backed up in `_backup/`. Three highlighted placeholders remain (office hours, Kaggle link, honors request-form deadline). The issues extra-credit Brightspace claim is now due Fri Apr 30 (reports count until Apr 23).
 - **2026-12-21 (later):** Course-evaluation extra credit set to 0.25% per evaluation (mid-term and final), 0.5% in total (Davi). It is in the Word syllabus and the Brightspace drafts (`ec-values` resolved); the issues extra-credit draft PDF now carries the approved rule.
 - **2026-12-21 (evening): course setup push.** Davi confirmed every Nov 24 rollout default as built (#18). Closed #2 (Spring poster rubric revised: Amendment 2, compare_paired, test set at M08), #3, #5 (Spring Instructor tab, encrypted, mirror synced), #6 (class search: Section 001 MWF 10:30–11:20, Section 002 MWF 9:30–10:20, WTHR 114, swapped from Fall), #12 (honors request form closes Mon Jan 25, 2027), #17 and #18. The TA request (to Amy Kingma) and the iClicker questions (to Innovative Learning) are in Davi's Outlook Drafts, unsent (#7, #16).
+
+---
+
+## 2026-12-22 — Spring 2027 weights, attendance rule and Brightspace build
+
+- **Decision 21 (Davi):** Attendance 3 (all or nothing at 85%), Participation 5, Quizzes 7, Midterm 20, Course Case Competition 15, Final Project 35, Poster-to-Product 15. Attendance corrections by email before class or the same day; extra credit as a share of the final grade (evaluations 0.25% each, issues 0.1% each up to 1%). Syllabus, README, plan, competition and P2P materials updated.
+- **Brightspace:** gradebook, empty project groups, 47 assignments with PDFs, 18 quizzes and the content modules built in the Spring shell. Everything is hidden and the course is inactive.
+- **Dates:** the Brightspace course start stays Jan 6 (Davi); first class Mon Jan 11, per Purdue's academic calendar.
+- **Next:** items waiting on inputs are listed on tracker issue #8.

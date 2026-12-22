@@ -10,7 +10,7 @@ box:
   - label: Submit
     value: "Eleven short milestones on Brightspace: six individual (I1–I6) and five team (G1–G5). Each has its own instructions and rubric in the Poster-to-Product module"
   - label: Grading
-    value: "5% of the course grade, 100 points: individual milestones 30, team milestones 50, peer evaluation 20"
+    value: "15% of the course grade, 100 points: individual milestones 30, team milestones 50, peer evaluation 20"
 ---
 
 ## What this milestone is for
@@ -42,7 +42,7 @@ The sprint follows the design sprint that product teams use: **Map, Sketch, Deci
 
 ## How it is graded
 
-Poster-to-Product is 5% of the course grade, scored out of 100 points:
+Poster-to-Product is 15% of the course grade, scored out of 100 points:
 
 - **30, individual milestones:** I1 to I6, 5 points each, graded by the TAs.
 - **50, team milestones:** G1 Sprint Blueprint 5, G2 Sprint Review 10, G3 Test Report 5, G4 Launch Package 15 and G5 Demo Day 15, graded by Professor Moreira and the TAs. The Launch Package is scored with the four criteria of the judging rubric (decision usefulness, clarity and ease of use, evidence and honesty, communication) plus the launch requirements. On Demo Day, Professor Moreira scores your presentation (10 points) and your classmates' reviews count for 5.

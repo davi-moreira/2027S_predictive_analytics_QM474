@@ -104,13 +104,13 @@ All notebooks run in Google Colab with one-click access and follow a standardize
 
 | Assessment Component | Weight |
 |---------------------|--------|
-| Attendance (iClicker, location-verified) | 5% |
-| Participation | 4% |
-| Quizzes | 11% |
+| Attendance (iClicker, location-verified) | 3% |
+| Participation | 5% |
+| Quizzes | 7% |
 | Midterm Exam (in class, Fri Feb 12) | 20% |
-| Kaggle Case Competition (S&P 500 forecasting, teams) | 20% |
+| Kaggle Case Competition (S&P 500 forecasting, teams) | 15% |
 | Final Project (Research Poster) | 35% |
-| Poster-to-Product | 5% |
+| Poster-to-Product | 15% |
 
 ### Project Milestones (groups of four randomly assigned members)
 

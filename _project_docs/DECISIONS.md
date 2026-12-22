@@ -467,3 +467,21 @@ the material give "all the rationale behind the decision" in the voice of underg
 **Rationale:** a rule that silently stops working at its edges teaches students to guess; naming the judgment and its
 reasons is what a stakeholder would ask for, and it keeps the course honest about which parts are decisions and
 which are results.
+
+---
+
+## Decision 21: Spring 2027 Weights, Attendance Rule and Extra Credit (2026-12-22)
+
+**Decision (Davi, 2026-12-22).** Supersedes the weights in Decision 19, item 1.
+
+1. **Weights.** Attendance 3% · Participation 5% · Quizzes 7% · Midterm Exam 20% · Course Case Competition 15% ·
+   Final Project 35% · Poster-to-Product 15%. The splits inside each component are unchanged. The 25 Participation
+   items count equally.
+2. **Attendance is all or nothing.** A rate of 85% or more of the in-person meetings, rounded to the nearest whole
+   percent, earns the full 3%; a lower rate earns zero.
+3. **How it is taken.** iClicker with GPS check-in (500-foot radius), during class time only; a check-in after the
+   window closes is an absence.
+4. **Corrections.** By email before class, or on the same day when the check-in failed. After that day, only with
+   official documentation.
+5. **Extra credit, as a percentage of the final course grade.** Course evaluations 0.25% each (0.5% in total);
+   confirmed issues in the course materials 0.1% each (1% in total).

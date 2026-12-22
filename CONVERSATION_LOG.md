@@ -327,3 +327,5 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **nb19** ran in full for the first time (FashionMNIST and the local language models); outputs match the text. The hosted-LLM cell skipped itself (no key set), so the paid-API path is untested.
 - **Last digits:** tree, forest and boosting scores differ between machines in the third or fourth decimal; the printed verdicts do not. nb12–nb14 now say so.
 - **Left:** nb18's code is being revised for the three competitions; run the new version in Colab after it is published.
+
+- **2026-12-22 (evening), tracker #19 closed:** with the three-competition update published (c704cf8, 8d7d721), the new nb18 and the Competition 1 and 2 starter notebooks ran in Colab with 0 errors (20 s, 13 s, about 20 s). Davi decided to keep nb12 at 19 minutes.

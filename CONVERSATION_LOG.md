@@ -307,3 +307,13 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **Brightspace:** gradebook, empty project groups, 47 assignments with PDFs, 18 quizzes and the content modules built in the Spring shell. Everything is hidden and the course is inactive.
 - **Dates:** the Brightspace course start stays Jan 6 (Davi); first class Mon Jan 11, per Purdue's academic calendar.
 - **Next:** items waiting on inputs are listed on tracker issue #8.
+
+---
+
+## 2026-12-22 — Colab run-all of all 18 student notebooks (tracker #19)
+
+- **Result:** 18/18 published notebooks ran top to bottom on free Colab with 0 errors. Times per notebook, and how each was run, are in `notebooks/COMPLETION_STATUS.md`. nb14, nb16, nb17 and nb18 were run with nbclient on a Colab machine; the other 14 with Run all from the GitHub link.
+- **nb12 and nb13 made faster** (31 → 19 minutes and 13 → 9 minutes) with the same folds, grids and printed scores (`warm_start` forests, `staged_*` scoring, fits reused between sections). Cell 2 of each asks for Run all on opening, and Exercise 2 states its computing time (about 6 and 4 minutes).
+- **nb19** ran in full for the first time (FashionMNIST and the local language models); outputs match the text. The hosted-LLM cell skipped itself (no key set), so the paid-API path is untested.
+- **Last digits:** tree, forest and boosting scores differ between machines in the third or fourth decimal; the printed verdicts do not. nb12–nb14 now say so.
+- **Left:** nb18's code is being revised for the three competitions; run the new version in Colab after it is published.

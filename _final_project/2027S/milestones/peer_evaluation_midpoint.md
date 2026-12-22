@@ -8,7 +8,7 @@ box:
   - label: Opens
     value: "Monday, March 1, 2027"
   - label: Submit
-    value: "The midpoint peer evaluation form on Brightspace, individually (no file)"
+    value: "The form linked on this assignment, individually, signed in with your Purdue login (no file)"
   - label: Grading
     value: "Completion (formative): it counts for submitting, not for the ratings you receive"
 ---
@@ -21,7 +21,17 @@ This midpoint evaluation does not affect anyone's grade beyond completion. The f
 
 ## What to do
 
-Open the form on Brightspace and evaluate **every other member of your group** on the same five dimensions as the final evaluation — commitment, technical contribution, communication, dependability, and fair share of the work — each from 1 (far below expectations) to 5 (far above), with 3 as the normal rating for a teammate who does their share.
+Open the form from the link attached to this assignment. Have each teammate's full name and Purdue email ready (your group page on Brightspace shows them). Evaluate **every other member of your group** on the same five dimensions as the final evaluation, each from **1** (far below expectations) to **5** (far above), with **3** as the normal rating for a teammate who does their share.
+
+What the numbers look like in practice:
+
+| Dimension | 1 looks like | 3 looks like | 5 looks like |
+|---|---|---|---|
+| Commitment | Missed most meetings or messages | Came prepared and stayed involved | Also kept the team moving when it got hard |
+| Technical contribution | Little usable work, or work others had to redo | Did a fair part of the analysis, code or writing, and it was usable | Work that clearly raised the quality of the result, and explained it to the team |
+| Communication | Hard to reach; problems came as surprises | Answered within the agreed time and raised problems early | Also made sure everyone understood decisions and next steps |
+| Dependability | Often late, or did not deliver | Delivered what was promised, on time | Also helped others deliver on time |
+| Fair share of the work | Did much less than a fair part | Did a fair part | Did more than a fair part without taking over others' tasks |
 
 For each teammate, write **one specific strength** and **one specific thing they could do differently from now on**. Then answer two questions about the group as a whole:
 

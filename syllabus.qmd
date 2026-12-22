@@ -62,9 +62,29 @@ By the conclusion of this course, students will be able to:
 
 **Brightspace:** The Course Brightspace Page <https://purdue.brightspace.com/> should be checked on a regular basis for announcements and course material.
 
+## How Class Works: A Lab, Not a Lecture
+
+Class time is for working, not for listening to a lecture. Every notebook session follows the same three steps.
+
+1.  **Before class:** watch the notebook's lecture videos and submit its quiz by **11:59 PM the night before**. Each quiz opens about a week earlier.
+2.  **In class:** we walk through the main ideas quickly, you ask your questions, and your team works on the exercises and on the open competition while your instructor and the TAs go from team to team. Bring a laptop.
+3.  **After class:** submit the notebook's PAUSE-AND-DO exercises by 11:59 PM that day.
+
+Group-work sessions are for the final project and the open competition. If you have not watched the videos, you cannot use the class time well, and your team will feel it.
+
 ## Assessments
 
-As part of a university-wide initiative, the Business School has adopted an **Official Grading Policy** that caps the overall class GPA at 3.3. Final letter grades are determined by curving final percentages, subject to any extra-credit exceptions discussed in this syllabus. While you will see your final percentage in Brightspace, individual grade thresholds will not be disclosed before official submissions.
+### Grading Policy
+
+This course follows the Daniels School of Business policy on **Undergraduate Grading (Policy 20-3), effective January 1, 2027**, exactly as approved.
+
+-   **What your grade means.** Your letter grade reflects your demonstrated achievement of the learning outcomes stated in this syllabus.
+-   **Expected class average.** The School expects a mean GPA of 3.0 in its core courses and **3.3 in all other undergraduate courses**. QM 47400 is not one of the core courses, so 3.3 applies here. In the words of the policy, "there is no forced curve, and the grade distribution is flexible."
+-   **Letter grades.** Your final percentage is the weighted average of the table below plus any extra credit described in this syllabus, and it sets your letter: **A (90–100), B (80–89), C (70–79), D (60–69), F (below 60)**. Plus and minus grades fall inside these ranges. Your grade will **not be curved down** below this scale to reach a target average.
+-   **Rigor comes from the work itself.** The policy asks for assessments demanding enough to show real differences in performance. That is why the competitions are graded by your team's position in the ranking, and why scores are not adjusted at the end.
+-   **Graded feedback.** You receive graded feedback at least twice during the semester: once by Week 9 and again at least one week before final exams begin. Your running grade is on Brightspace.
+
+### Assessment Weights
 
 | **Assessment**                    | **Weight** |
 |-----------------------------------|-----------:|
@@ -72,7 +92,7 @@ As part of a university-wide initiative, the Business School has adopted an **Of
 | Participation                     |         5% |
 | Quizzes                           |         7% |
 | Midterm Exam                      |        20% |
-| Course Case Competition (Kaggle)  |        15% |
+| Course Case Competitions (Kaggle, three at 5% each) | 15% |
 | Final Project                     |        35% |
 | Poster-to-Product                 |        15% |
 
@@ -80,7 +100,7 @@ As part of a university-wide initiative, the Business School has adopted an **Of
 
 Attendance is essential for success in this course. If you do not attend class regularly, you are unlikely to succeed. According to the [University regulations](https://catalog.purdue.edu/content.php?catoid=15&navoid=18634#classes){target="_blank"}, "Scheduled courses allow students to avoid conflicts and reflect the University's expectation that students should be present for every meeting of a class/laboratory for which they are registered." A minimum attendance rate of **85%** is required to meet the expectations of this course.
 
-**How attendance is taken.** Attendance is recorded with **iClicker** at every in-person class meeting — lectures, group-work sessions and Poster-to-Product sessions — and synced to the Brightspace gradebook. Virtual work sessions, no-class days and the conference are not counted (the conference is graded inside the Final Project).
+**How attendance is taken.** Attendance is recorded with **iClicker** at every in-person class meeting — lab sessions, group-work sessions and Poster-to-Product sessions — and synced to the Brightspace gradebook. Virtual work sessions, no-class days and the conference are not counted (the conference is graded inside the Final Project).
 
 -   **Set it up in the first week.** Join the course's iClicker section through the link on Brightspace, sign in with your Purdue Career Account, and allow the iClicker app to use your device's location while it is in use (precise location on iPhone, high-accuracy mode on Android). Check in from the phone or laptop you bring to class.
 -   **Check-in is location-verified and time-limited.** I open attendance at an unannounced moment during class, not always at the start, and close it a few minutes later. A check-in counts only during class time, from inside the classroom's location range and only while the window is open. On some days I also ask a short in-class iClicker question; on those days, attendance counts only if you check in *and* answer it during class.
@@ -95,7 +115,7 @@ You are required to complete participation activities (e.g., surveys, instructor
 
 ### Quizzes (7%)
 
-Short quizzes based on lecture and notebook content promote consistent engagement with the course material. Quizzes contribute to the final course grade with no quiz dropped. Due dates are clearly outlined on Brightspace and aligned with the course schedule. Quizzes are designed to reinforce understanding and ensure steady progress through the curriculum.
+Each notebook with a quiz has one short quiz on its videos and content. **The quiz is due before class: 11:59 PM the night before the class that works on that notebook.** It opens about a week earlier, so you can work ahead. No quiz is dropped. The dates are on Brightspace and in the course schedule. The quiz makes sure you arrive ready to use the class time.
 
 ### Midterm Exam (20%)
 
@@ -109,20 +129,46 @@ The exam is a **business case**: you take the role of the manager responsible fo
 
 Only under exceptional circumstances, when legitimate and verifiable reasons are provided, will make-ups be given. "Exceptional circumstances" means a death in the family, a serious personal medical emergency, participation in a conflicting NCAA athletic event, or as otherwise required by University policies. *Except for emergencies, requests for a makeup must be made by email with supporting documentation no later than 7 days before the scheduled exam.*
 
-### Course Case Competition — Kaggle (15%)
+### Course Case Competitions — Kaggle (15%: three competitions, 5% each)
 
-The Course Case Competition is a **group forecasting competition on the S&P 500**. Teams are the Final Project groups (Kaggle team name `Group NN`). Each team submits a **range** for the index: five quantiles (10%, 25%, 50%, 75%, 90%) of its cumulative return over the next trading day and each of the next four weeks, made from the close of **Thursday, March 25, 2027** and scored on the real market from **Monday, March 29 to Friday, April 23**. Forecasts are scored with the scaled pinball loss against a random-walk benchmark. A **practice round on Kaggle** (March 3 – March 25, ungraded leaderboard) rehearses the method on past weeks. The workflow is taught in notebooks 16 and 18; the competition opens in class on **Wednesday, March 3**, and the Kaggle team setup is due **Sunday, March 7**.
+Your team competes three times on Kaggle, once for each kind of prediction problem in the course. Teams are the Final Project groups, both sections compete on the same leaderboard, and your Kaggle team name is always `Group NN` (for example, `Group 03`). The Kaggle team setup is due **Sunday, January 31**.
 
-**Deliverables (Brightspace, Friday, March 26, 11:59 PM ET):** the live forecast (`NN_live_forecast.csv`), the reproducible Colab notebook (`NN_competition_code.ipynb`) with a weekly walk-forward backtest against the random walk, and a one- to two-page forecast memo (`NN_forecast_memo.pdf`). Final standings are posted on **Sunday, April 25**.
+| Competition | You predict | Opens | Final submission (11:59 PM ET) | Weight |
+|-------------|-------------|-------|--------------------------------|-------:|
+| **1. Regression** | a number | Mon, January 25 | **Fri, February 19** | 5% |
+| **2. Classification** | a yes/no outcome | Mon, February 15 | **Fri, March 5** | 5% |
+| **3. S&P 500 Forecast** | the range of the index over the next four weeks | Wed, March 3 | **Fri, March 26** | 5% |
 
-**Grading (of the competition):** live forecast 15% (10% for a valid, on-time forecast reproduced by your notebook; 5% by rank), walk-forward method notebook 45%, forecast memo 20%, peer evaluation 20% (from the final peer evaluation). Because a single month of the market is mostly luck, the grade rewards a reproducible method and an honest comparison with the random walk far more than rank. Penalties: −10 points for files not named `NN_…`; −10 points for a Kaggle team name other than `Group NN`. Full rules are in the competition instructions on Brightspace. You download market data yourself and must not redistribute it.
+**One submission per competition.** During a competition your team can upload up to five practice entries a day to see where you stand. Before the deadline you select **one** final entry, and only that one is ranked. On Brightspace your team makes one submission: the notebook that produced the final entry, and the entry itself. In Competition 3 the Kaggle leaderboard is a practice round on past weeks, and your one submission is the live forecast: five quantiles of the S&P 500 return at five horizons, made from the close of Thursday, March 25 and scored on the real market from March 29 to April 23.
+
+**How each competition is graded (100 points).**
+
+| Part | Competitions 1 and 2 | Competition 3 |
+|------|---------------------:|--------------:|
+| Your team's position in the final ranking | 70 | 40 |
+| Notebook | 10 | 40 |
+| Peer evaluation (final peer evaluation, individual) | 20 | 20 |
+
+**Your position decides the ranking points, even when scores are close.** First place earns all the ranking points, last place earns half of them, and every position in between is worth the same step:
+
+> ranking points = maximum points × [0.5 + 0.5 × (N − position) / (N − 1)], where N is the number of ranked teams.
+
+For example, with 26 teams and 70 points, first place earns 70, tenth place 57.4, and last place 35.
+
+-   The ranking uses the full-precision score on the private data. Only an exact tie shares a position. There is no adjustment for scores that are almost the same.
+-   In Competitions 1 and 2, a team that does not beat the published benchmark earns half of the ranking points, whatever its position.
+-   A team with no valid final submission by the deadline earns no ranking points.
+-   Your notebook must reproduce your final entry from a fresh **Run all** in Colab. If it does not, the ranking points are lost.
+-   Files not named as instructed: −10 points. Kaggle team name other than `Group NN` at the deadline: −10 points.
+
+Competition 3 gives fewer points to the ranking because one month of the stock market has a lot of luck in it. There, more of the grade is in your method: a walk-forward backtest, an honest comparison with the random walk, and calibrated ranges. You download the market data yourself and must not redistribute it. Full instructions for each competition are on Brightspace.
 
 ### Final Project (35%)
 
 In groups, students will complete a practical predictive analytics project culminating in a poster presentation at the Undergraduate Research Conference. This edition presents at the **Spring Undergraduate Research Conference poster session on Tuesday, April 13, 2027 — required for every student**. Each milestone's instructions come as a short PDF on the course Brightspace page. A comprehensive set of project guidelines will be provided, and the assessment structure will adhere to the following criteria:
 
 1.  **Milestone Deliverables (30%):** Students will submit incremental project components on specific due dates. These deliverables allow for early feedback and ensure steady progress throughout the semester. Grades will reflect each milestone's clarity, completeness, and timely submission.
-2.  **Peer Evaluation (20%):** To encourage accountability and productive teamwork, students will evaluate their peers' contributions twice. The **midpoint peer evaluation** (Sunday, March 7) is formative: it counts for completion only, and its purpose is to catch problems early — I meet with any team whose evaluations raise a concern, while there is still time to fix it. The **final peer evaluation** (Friday, April 30) carries this 20% (and the 20% peer-evaluation share of the Course Case Competition). These assessments help ensure balanced participation and measure collaborative effectiveness.
+2.  **Peer Evaluation (20%):** To encourage accountability and productive teamwork, students will evaluate their peers' contributions twice. The **midpoint peer evaluation** (Sunday, March 7) is formative: it counts for completion only, and its purpose is to catch problems early — I meet with any team whose evaluations raise a concern, while there is still time to fix it. The **final peer evaluation** (Friday, April 30) carries this 20%, and also the 20% peer-evaluation share of each Course Case Competition and of Poster-to-Product. These assessments help ensure balanced participation and measure collaborative effectiveness.
 3.  **Peer Review (10%):** Each group will review and provide constructive feedback on other teams' posters. This process encourages engagement, enhances critical analysis skills, and promotes a culture of constructive critique.
 4.  **Poster Presentation at the Purdue Undergraduate Research Conference (20%):** A poster template and assessment rubric will be shared, and you are encouraged to review previous award-winning student posters for inspiration. Your final posters must be submitted by the due date indicated in the syllabus, after which they will be printed and distributed during a dedicated Poster Presentation Preparation class. Additional details on the conference can be found at <https://www.purdue.edu/undergrad-research/conferences/index.php>{target="_blank"}. As the event may not coincide with our regular class time, please communicate with your other course instructors in advance regarding potential scheduling conflicts. If any issues arise, please let me know. We will not hold our usual class immediately following the Poster Presentation, allowing you time to rest and catch up on other coursework. Consult the course schedule for further details.
 5.  **Instructor/TA Evaluation (20%):** After the Undergraduate Research Conference your instructor and the TA will evaluate your final submission based on a rubric that will be shared.
@@ -189,13 +235,13 @@ Your honors work replaces ten points of group weight rather than adding to your 
 | Participation | 5% | 5% |
 | Quizzes | 7% | 7% |
 | Midterm Exam | 20% | 20% |
-| Course Case Competition (Kaggle) | 15% | 15% |
+| Course Case Competitions (Kaggle, 3 × 5%) | 15% | 15% |
 | Final Project | 35% | 25% |
 | Poster-to-Product | 15% | 15% |
 | **Honors Research Extension** (H1 2% · H2 5% · H3 3%) | — | **10%** |
 | **Total** | **100%** | **100%** |
 
-Everything else is unchanged: same class, same team, same competition, same exam, same rubrics. Your teammates are not affected by this.
+Everything else is unchanged: same class, same team, same competitions, same exam, same rubrics. Your teammates are not affected by this.
 
 Your Honors section is graded exclusively as part of your Honors Research Extension. It is not evaluated under the group poster rubric and therefore cannot raise or lower your team's poster grade.
 

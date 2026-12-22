@@ -31,6 +31,11 @@ How the calendar was built (plan: _project_docs/QM47400_FullSemester_Plan_2027Sp
     class Fri Mar 5 can raise the grade by up to 20%, as in Fall; the Poster-to-Product kickoff (Fri Apr 16)
     meets online; honors H1 is due Sun Jan 24 (check-in the week of Jan 25), before the Feb 1 Honors College
     proposal deadline. Announcements sign "Prof. Moreira".
+  * Davi, 2026-12-22 (Decision 22): three Kaggle competitions, 5% of the course grade each (Regression Jan 25 –
+    Feb 19, Classification Feb 15 – Mar 5, S&P 500 Forecast Mar 3 – Mar 26), one submission per competition.
+    Class meetings run as a lab: the videos are watched and the notebook's quiz is submitted BEFORE class
+    (quiz due 11:59 PM the night before the class; it opens a week before, never before Jan 6). This replaces
+    Fall's quiz rule above. The Kaggle team setup moves to Sun Jan 31.
 Usage:  python3 scripts/build_2027S_calendar.py
 """
 from __future__ import annotations
@@ -44,7 +49,7 @@ D = dt.date
 T = "11:59 PM"
 
 NOTEBOOKS = {  # number -> (file stem, schedule topic, quiz title)
-    "nb00": ("nb00_launchpad_course_setup", "Course launch + Launchpad (setup, Colab, Gemini, AI policy, case competition preview, Poster-to-Product preview)", None),
+    "nb00": ("nb00_launchpad_course_setup", "Course launch + Launchpad (setup, Colab, Gemini, AI policy, case competitions preview, Poster-to-Product preview)", None),
     "nb01": ("nb01_eda_splits", "Predictive analytics fundamentals, EDA, and data splitting", "Predictive Analytics Fundamentals, EDA, and Data Splitting"),
     "nb02": ("nb02_preprocessing_pipelines", "Data setup and preprocessing pipelines", "Data Preprocessing Pipelines"),
     "nb03": ("nb03_regression_metrics_baselines", "Regression metrics and baseline modeling", "Regression Metrics and Baseline Models"),
@@ -65,9 +70,43 @@ NOTEBOOKS = {  # number -> (file stem, schedule topic, quiz title)
 }
 
 GW = "Group Work: Final Project"
-GWC = "Group Work: Final Project/Competition"
-VIRTUAL = ("*Virtual work session — no in-person meeting.* Teams work on the Course Case Competition and the "
+VIRTUAL = ("*Virtual work session — no in-person meeting.* Teams work on Competition 3 and the "
            "Final Project; the instructor and TAs are online during class time (link on Brightspace).")
+COURSE_OPENS = D(2027, 1, 6)               # Brightspace opens; no quiz opens earlier
+# The three Kaggle competitions (Decision 22): 5% of the course grade each, one submission per competition.
+# (number, short name, opens, due, what is submitted on Brightspace)
+COMPETITIONS = [
+    (1, "Regression", D(2027, 1, 25), D(2027, 2, 19), "final submission: notebook and submission file"),
+    (2, "Classification", D(2027, 2, 15), D(2027, 3, 5), "final submission: notebook and submission file"),
+    (3, "S&P 500 Forecast", D(2027, 3, 3), D(2027, 3, 26), "live forecast and method notebook"),
+]
+COMP_GRADING = {1: "5%: rank 70 · notebook 10 · peer evaluation 20", 2: "5%: rank 70 · notebook 10 · peer evaluation 20",
+                3: "5%: rank 40 · method notebook 40 · peer evaluation 20"}
+
+
+def open_competitions(d):
+    return [n for n, _, o, due, _ in COMPETITIONS if o <= d <= due]
+
+
+def group_work(d):
+    """Group-work topic: names the competitions open that day."""
+    open_ = open_competitions(d)
+    if not open_:
+        return GW
+    return f"Group Work: Final Project / Competition{'s' if len(open_) > 1 else ''} {' and '.join(map(str, open_))}"
+
+
+def lab_line(d):
+    """What a lecture-notebook class meeting looks like (lab format, Decision 22)."""
+    open_ = open_competitions(d)
+    if d == D(2027, 1, 11):
+        return ""
+    if not open_:
+        return "<br>*Lab: quick walk-through, your questions, exercises in teams.*"
+    return (f"<br>*Lab: quick walk-through, your questions, team time on Competition{'s' if len(open_) > 1 else ''} "
+            f"{' and '.join(map(str, open_))}.*")
+
+
 # (date, topic, notebook or None, kind)   kind: lecture | group | virtual | none | exam | conf | p2p | wrap
 SESSIONS = [
     (D(2027, 1, 11), None, "nb00", "lecture"), (D(2027, 1, 13), None, "nb01", "lecture"), (D(2027, 1, 15), None, "nb02", "lecture"),
@@ -78,12 +117,12 @@ SESSIONS = [
     (D(2027, 2, 8), None, "nb08", "lecture"), (D(2027, 2, 10), None, "nb09", "lecture"), (D(2027, 2, 12), "**MIDTERM EXAM — in class, on paper.**", None, "exam"),
     (D(2027, 2, 15), None, "nb11", "lecture"), (D(2027, 2, 17), None, "nb12", "lecture"), (D(2027, 2, 19), GW, None, "group"),
     (D(2027, 2, 22), None, "nb13", "lecture"), (D(2027, 2, 24), None, "nb14", "lecture"), (D(2027, 2, 26), GW, None, "group"),
-    (D(2027, 3, 1), None, "nb16", "lecture"), (D(2027, 3, 3), None, "nb18", "lecture"), (D(2027, 3, 5), GWC, None, "group"),
+    (D(2027, 3, 1), None, "nb16", "lecture"), (D(2027, 3, 3), None, "nb18", "lecture"), (D(2027, 3, 5), GW, None, "group"),
     (D(2027, 3, 8), None, "nb19", "lecture"), (D(2027, 3, 10), VIRTUAL, None, "virtual"), (D(2027, 3, 12), VIRTUAL, None, "virtual"),
     (D(2027, 3, 15), "*No class — Spring Break (Mar 15–20)*", None, "none"), (D(2027, 3, 17), "*No class — Spring Break (Mar 15–20)*", None, "none"),
     (D(2027, 3, 19), "*No class — Spring Break (Mar 15–20)*", None, "none"),
-    (D(2027, 3, 22), None, "nb17", "lecture"), (D(2027, 3, 24), GWC, None, "group"),
-    (D(2027, 3, 26), "Group Work: Final Project/Competition — **competition live forecast, method notebook and memo due tonight** (NYSE closed, Good Friday)", None, "group"),
+    (D(2027, 3, 22), None, "nb17", "lecture"), (D(2027, 3, 24), GW, None, "group"),
+    (D(2027, 3, 26), "Group Work: Final Project / Competition 3 — **live forecast and method notebook due tonight** (NYSE closed, Good Friday)", None, "group"),
     (D(2027, 3, 29), GW, None, "group"), (D(2027, 3, 31), GW, None, "group"), (D(2027, 4, 2), GW, None, "group"),
     (D(2027, 4, 5), GW, None, "group"), (D(2027, 4, 7), GW, None, "group"), (D(2027, 4, 9), GW, None, "group"),
     (D(2027, 4, 12), GW, None, "group"),
@@ -106,14 +145,15 @@ def week(d):
 
 
 def quiz_due(d, nb):
-    """Fall 2026 rule: Monday notebook -> Tuesday; Wednesday or Friday notebook -> Sunday; nb01 -> next day."""
-    if nb == "nb01":
-        return d + dt.timedelta(days=1)
-    if nb == "nb17":                       # last notebook: the Sunday of its week, with M09
-        return d + dt.timedelta(days=6 - d.weekday())
-    if d.weekday() == 0:
-        return d + dt.timedelta(days=1)
-    return d + dt.timedelta(days=6 - d.weekday())
+    """Lab format (Decision 22): 11:59 PM the night before the class that works on the notebook."""
+    return d - dt.timedelta(days=1)
+
+
+def quiz_opens(d, nb):
+    """A week before the class, never before the course opens; nb17 opens the Monday before spring break."""
+    if nb == "nb17":
+        return D(2027, 3, 8)
+    return max(COURSE_OPENS, d - dt.timedelta(days=7))
 
 
 # (category, title, opens, due, time, grading, notes)
@@ -129,12 +169,12 @@ for d, topic, nb, kind in SESSIONS:
         add("Participation", f'{nb.upper()} "Pause and Do Exercises"', d, d, T, "completion")
         q = NOTEBOOKS[nb][2]
         if q:
-            add("Quiz", f"Quiz {nb.upper()}: {q}", d, quiz_due(d, nb), T, "quiz")
+            add("Quiz", f"Quiz {nb.upper()}: {q}", quiz_opens(d, nb), quiz_due(d, nb), T, "quiz")
 
 add("Participation", "Final Project and Course Competition [Group Check-in]", D(2027, 1, 13), D(2027, 1, 15), T, "completion")
 add("Participation", "Syllabus Quiz", D(2027, 1, 11), D(2027, 1, 17), T, "completion")
 add("Participation", "Students Profile Survey", D(2027, 1, 11), D(2027, 1, 17), T, "completion")
-add("Participation", "Course Case Competition: Kaggle Team Setup (`Group NN`)", D(2027, 3, 3), D(2027, 3, 7), T, "completion")
+add("Participation", "Course Case Competitions: Kaggle Team Setup (`Group NN`)", D(2027, 1, 25), D(2027, 1, 31), T, "completion")
 add("Participation", "Midterm Feedback", D(2027, 2, 15), D(2027, 2, 17), T, "completion")
 add("Participation", "Reflection Survey", D(2027, 4, 26), D(2027, 4, 30), T, "completion")
 
@@ -160,10 +200,11 @@ for code, title, o, due, g in MS:
 add("Final Project", "Peer Review Submission", D(2027, 4, 4), D(2027, 4, 11), T, "10% of the project")
 add("Final Project", "Conference Poster Presentation — Spring Undergraduate Research Conference (required)", D(2027, 4, 13), D(2027, 4, 13), "in person", "20% of the project")
 add("Peer Evaluation", "Peer Evaluation 1 (midpoint, formative): Final Project team", D(2027, 3, 1), D(2027, 3, 7), T, "completion (formative)")
-add("Peer Evaluation", "Peer Evaluation 2 (final): Final Project, Course Case Competition and Poster-to-Product", D(2027, 4, 26), D(2027, 4, 30), T, "20% of each")
-add("Attendance", "Attendance — iClicker check-in at every in-person class meeting (synced to Brightspace)", D(2027, 1, 11), D(2027, 4, 30), "in class", "5%")
+add("Peer Evaluation", "Peer Evaluation 2 (final): Final Project, Course Case Competitions and Poster-to-Product", D(2027, 4, 26), D(2027, 4, 30), T, "20% of each")
+add("Attendance", "Attendance — iClicker check-in at every in-person class meeting (synced to Brightspace)", D(2027, 1, 11), D(2027, 4, 30), "in class", "3%, all or nothing at an 85% rate")
 add("Midterm", "Midterm Exam — in class, on paper, closed book, no AI tools; covers NB00–NB09", D(2027, 2, 12), D(2027, 2, 12), "in class", "20%")
-add("Course Case Competition", "Course Case Competition (S&P 500 forecasting): live forecast, method notebook and forecast memo (Brightspace)", D(2027, 3, 3), D(2027, 3, 26), T, "20%: live forecast 15 · method notebook 45 · memo 20 · peer evaluation 20")
+for n, name, o, due, what in COMPETITIONS:
+    add("Course Case Competition", f"Course Case Competition {n}: {name} — {what} (Brightspace)", o, due, T, COMP_GRADING[n])
 # Poster-to-Product (15%, 100 points), Spring 2027 Launch Journey (p2p-spring session, 2026-11-24). All open Wed Apr 14, 8:00 AM.
 P2P_OPEN = D(2027, 4, 14)
 add("Poster-to-Product", "Poster-to-Product: I1 Get Your Keys (Purdue AI tools + first build)", P2P_OPEN, D(2027, 4, 18), T, "5 of 100 P2P points")
@@ -188,12 +229,14 @@ KEY = [  # dated facts that are not gradebook items: (date, text)
     (D(2027, 1, 24), "Honors contract: H1 honors question memo due (11:59 PM); check-in with Professor Moreira the week of Jan 25."),
     (D(2027, 2, 1), "Honors: John Martinson Honors College scholarly-project proposals due (spring deadline)."),
     (D(2027, 2, 5), "Midterm accommodations: book your Purdue Testing Services seat by today (7 days ahead)."),
-    (D(2027, 3, 3), "Course Case Competition (S&P 500 forecasting, Kaggle, teams) opens in class with nb18."),
+    (D(2027, 1, 25), "Course Case Competition 1 (Regression, Kaggle, teams) opens."),
+    (D(2027, 2, 15), "Course Case Competition 2 (Classification, Kaggle, teams) opens."),
+    (D(2027, 3, 3), "Course Case Competition 3 (S&P 500 Forecast, Kaggle, teams) opens in class with nb18."),
     (D(2027, 3, 10), "Virtual work session — no in-person meeting (Mar 10 and Mar 12)."),
-    (D(2027, 3, 25), "Course Case Competition: the Kaggle practice round closes (11:59 PM); your live forecast uses data through today's close."),
-    (D(2027, 3, 29), "Course Case Competition: the live scoring window opens (trading days Mar 29 – Apr 23)."),
-    (D(2027, 4, 23), "Course Case Competition: the live scoring window closes at the market close."),
-    (D(2027, 4, 25), "Course Case Competition: final standings posted."),
+    (D(2027, 3, 25), "Course Case Competition 3: the Kaggle practice round closes (11:59 PM); your live forecast uses data through today's close."),
+    (D(2027, 3, 29), "Course Case Competition 3: the live scoring window opens (trading days Mar 29 – Apr 23)."),
+    (D(2027, 4, 23), "Course Case Competition 3: the live scoring window closes at the market close."),
+    (D(2027, 4, 25), "Course Case Competition 3: final standings posted."),
     (D(2027, 3, 1), "Conference: abstract submission deadline in OURConnect (11:59 PM)."),
     (D(2027, 3, 15), "No class — Spring Break (Mar 15–20)."),
     (D(2027, 3, 22), "Conference: final abstract edits close in OURConnect."),
@@ -219,7 +262,7 @@ def due_between(a, b):
     """Gradebook items due on day a up to (not including) day b, plus key dates in that span."""
     out = []
     for cat, title, o, due, time, g, n in ITEMS:
-        if a <= due < b and cat != "Participation" and time not in ("in class", "in person"):
+        if a <= due < b and cat not in ("Participation", "Quiz") and time not in ("in class", "in person"):
             out.append(f"{title} — due {FMT(due)}")
     return out
 
@@ -230,18 +273,22 @@ def schedule_rows():
     for i, (d, topic, nb, kind) in enumerate(SESSIONS):
         nxt = sess[i + 1][0]
         if nb:
-            stem, t, _ = NOTEBOOKS[nb]
-            topic_txt = t
+            stem, t, q = NOTEBOOKS[nb]
+            topic_txt = t + lab_line(d)
             nb_txt = f"**{nb}**<br>{colab(stem)}"
         else:
-            topic_txt, nb_txt = topic, "—"
+            topic_txt, nb_txt = (group_work(d) if topic == GW else topic), "—"
         notes = []
+        if nb and nb != "nb00":
+            notes.append(f"**Before class:** watch the {nb} videos" +
+                         (f" and submit Quiz {nb.upper()} by {FMT(quiz_due(d, nb))}, 11:59 PM" if q else ""))
         if kind == "exam":
             notes.append("**MIDTERM EXAM (20%)**")
         if kind == "conf":
             notes.append("**POSTER PRESENTATION**")
-        if d == D(2027, 3, 3):
-            notes.append("**COURSE CASE COMPETITION OPENS**")
+        for n, name, o, due, _ in COMPETITIONS:
+            if d == o:
+                notes.append(f"**COMPETITION {n} ({name.upper()}) OPENS**")
         if kind == "virtual":
             notes.append("**VIRTUAL**")
         notes += due_between(d, nxt)
@@ -273,7 +320,8 @@ def write_schedule():
     lines += schedule_rows()
     lines += [":::", "", "::: below-table", "", "## All deadlines", "",
               "Everything is due at **11:59 PM Eastern** on Brightspace unless it says *in class*. "
-              "Each notebook's PAUSE-AND-DO exercises (participation) are due on its lecture day.", ""]
+              "Class meetings run as a lab: before each class, watch that notebook's videos and submit its quiz by "
+              "11:59 PM the night before. Each notebook's PAUSE-AND-DO exercises (participation) are due on its class day.", ""]
     lines += [f"- **{SHORT(d)}**: {t}" for d, t in dated_list() if '"Pause and Do' not in t]
     lines += ["", (ROOT / "scripts" / "_schedule_2027S_refs.qmd").read_text().rstrip("\n"), "", ":::", ""]
     (ROOT / "schedule.qmd").write_text("\n".join(lines))
@@ -310,6 +358,6 @@ if __name__ == "__main__":
     assert all(TERM_START <= d <= D(2027, 5, 1) for d, *_ in SESSIONS)
     for cat, title, o, due, *_ in ITEMS:
         assert o <= due, title
-        assert not (D(2027, 3, 15) <= due <= D(2027, 3, 21)), f"{title} is due during spring break"
+        assert not (D(2027, 3, 15) <= due <= D(2027, 3, 20)), f"{title} is due during spring break"
     write_schedule(); write_deadlines(); write_announcement()
     print(f"{len(SESSIONS)} sessions, {len(ITEMS)} gradebook items, {len(KEY)} key dates written.")

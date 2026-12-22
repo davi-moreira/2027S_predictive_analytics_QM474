@@ -31,8 +31,8 @@ own repo until Dec 11, 2026.
 | Already adopted, applied here | D1 (δ band), D5 (MedScreen AUC primary), D8 (role of uncertainty), **D11 (five folds everywhere)**, **D12 (after nb08, one 80/20 split, all work on `X_train`)**, Amendment 1 (`compare_paired`, four outcomes). |
 | Milestone instructions | **PDFs** (as in HONR 464), one per milestone, in simple narrative and plain wording — not long Brightspace pages. Brightspace carries the PDF as an attachment and **nothing in the assignment body** (Davi, 2026-11-24); external forms are link attachments. |
 
-Weights (changed 2026-12-22, Decision 21): **Attendance 3%** · Participation 5% · **Quizzes 7%** · Midterm 20% · Course Case
-Competition 15% (peer evaluation 20% of it) · Final Project 35% (peer evaluation 20% of it) · Poster-to-Product 15%.
+Weights (changed 2026-12-22, Decisions 21 and 22): **Attendance 3%** · Participation 5% · **Quizzes 7%** · Midterm 20% · three
+Course Case Competitions, 5% each (peer evaluation 20% of each) · Final Project 35% (peer evaluation 20% of it) · Poster-to-Product 15%.
 (Fall, Decision 13: Attendance 1%, Quizzes 15%.)
 
 ## 2. Calendar (Purdue Registrar, verified 2026-10-27)
@@ -56,8 +56,8 @@ term, so the final poster (M10) is due **Sun Apr 4**, nine days before the confe
 **Single source of dates:** `scripts/build_2027S_calendar.py`. It writes `schedule.qmd`,
 `_final_project/2027S/deadlines_2027S.csv` / `.md` (for Brightspace entry) and
 `_announcements/2027S/upcoming_deadlines_and_key_dates.md`. Change a date there and re-run; never hand-edit those
-outputs. Fall's due-date rules are kept: PAUSE-AND-DO participation on the lecture day; a Monday notebook's quiz on
-Tuesday, a Wednesday's on Sunday; everything at 11:59 PM Eastern.
+outputs. PAUSE-AND-DO participation stays due on the class day. **Since 2026-12-22 (Decision 22) a notebook's quiz is due at 11:59 PM
+the night before its class**, because class meetings run as a lab; it opens a week before. Everything at 11:59 PM Eastern.
 
 | Week | Mon | Wed | Fri |
 |---|---|---|---|
@@ -173,3 +173,12 @@ Decision 16); M06/M08/M09 placeholders D4, D3/R1, R12, R7 resolved with the defa
 **Changes Davi still makes in the official Word syllabus** (the source of record): see
 `_syllabus/2027S/SYLLABUS_DOCX_CHANGES_2026-11-24.md`.
 
+## 8. Decisions of 2026-12-22 (Davi)
+
+| # | Decision | Where it lives |
+|---|---|---|
+| 1 | Weights, attendance rule, extra credit | Decision 21; syllabus, README, Brightspace gradebook |
+| 2 | **Three Kaggle competitions instead of one, 5% each:** Regression (Jan 25 – Feb 19), Classification (Feb 15 – Mar 5), S&P 500 Forecast (Mar 3 – Mar 26); one final submission per competition; rank-based grading in equal steps | Decision 22; `COMPETITIONS` in `scripts/build_2027S_calendar.py`; `_course_case_competition/2027S/` |
+| 3 | **Class is a lab:** videos and quiz before class (quiz due 11:59 PM the night before), quick walk-through, team time on the open competition | `quiz_due()` and `lab_line()` in the calendar script; syllabus section "How Class Works" |
+| 4 | **The new DSB grading policy (20-3, effective Jan 1, 2027), exactly as approved:** mean GPA 3.3 expected, standard letter scale, no curving down | Syllabus section "Grading Policy" |
+| 5 | Course surveys and peer evaluations run in Qualtrics | `_adm/_brightspace/2027S/qualtrics/`, `_participation/2027S/` |

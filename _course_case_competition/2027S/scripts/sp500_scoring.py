@@ -1,4 +1,4 @@
-"""Scoring rule of the Spring 2027 QM47400 Course Case Competition (S&P 500 forecast).
+"""Scoring rule of the Spring 2027 QM47400 Course Case Competition 3 (S&P 500 Forecast).
 
 This file is the single published definition of the competition metric. The same function is
 (1) pasted into the Kaggle custom-metric notebook of the practice round, (2) used by the host to
@@ -21,8 +21,7 @@ move. The score averages the row losses within each origin, then averages the or
 Benchmark. The random walk with one-year volatility: q_tau = z_tau * s_T * sqrt(h), where z_tau is
 the standard-normal quantile (median zero).
 """
-from __future__ import annotations
-
+# No `from __future__ import annotations` here: Kaggle reads the real types in the annotations of `score`.
 import numpy as np
 import pandas as pd
 

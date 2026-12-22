@@ -485,3 +485,28 @@ which are results.
    official documentation.
 5. **Extra credit, as a percentage of the final course grade.** Course evaluations 0.25% each (0.5% in total);
    confirmed issues in the course materials 0.1% each (1% in total).
+
+---
+
+## Decision 22: Three Kaggle Competitions, Class as a Lab, and the New DSB Grading Policy (2026-12-22)
+
+**Decision (Davi, 2026-12-22).** Supersedes the single competition and its grade split in Decisions 18 and 19. The S&P 500
+design of Decision 18 (quantiles, scaled pinball loss, random-walk benchmark, live round) stays as Competition 3.
+
+1. **Three competitions, 5% of the course grade each.** Competition 1, Regression: Mon Jan 25 – Fri Feb 19. Competition 2,
+   Classification: Mon Feb 15 – Fri Mar 5. Competition 3, S&P 500 Forecast: Wed Mar 3 – Fri Mar 26, live window
+   Mar 29 – Apr 23. Same teams as the Final Project, one shared leaderboard for both sections. Kaggle team setup Sun Jan 31.
+2. **One final submission per competition.** Practice entries on Kaggle are limited to five a day; the team selects exactly
+   one for the private ranking and uploads its notebook and file once on Brightspace.
+3. **Grade by position.** Competitions 1 and 2: rank 70, notebook 10, peer evaluation 20. Competition 3: rank 40, method
+   notebook 40, peer evaluation 20. Rank points = maximum × [0.5 + 0.5 × (N − rank) / (N − 1)]: equal steps however close
+   the scores are, full-precision scores, no curve and no bonus for near ties. Competition 3 carries fewer rank points
+   because one live month is mostly luck (evidence in `course_case_competition_reference.md`, section 4).
+4. **Original data for Competitions 1 and 2.** Synthetic business cases built for this course, said openly to the class, so
+   that the test answers cannot be found online. Generators and solution files stay out of this public repository.
+5. **Class is a lab.** Videos are watched and the quiz is submitted before class (11:59 PM the night before); class is a
+   quick walk-through, questions, and team time on the exercises and the open competition.
+6. **Grading policy.** The course follows the Daniels School policy on Undergraduate Grading (20-3, effective Jan 1, 2027)
+   exactly: expected mean GPA 3.3 for this course, no forced curve, letter grades on the standard scale with no curving
+   down, and graded feedback at least twice in the term. The Fall practice of curving final percentages ends.
+

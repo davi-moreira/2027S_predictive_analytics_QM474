@@ -20,7 +20,7 @@ This full-semester course enables students to navigate the entire predictive ana
 
 Topics include exploratory data analysis, train/validation/test splits, linear and logistic regression, classification metrics, cross-validation and model comparison, regularization, tree-based methods, random forests, gradient boosting, model selection with a locked test-set ceremony, interpretation, time-series forecasting, data communication, competition workflow, and a hands-on introduction to deep learning and large language models.
 
-The course centers on **one comprehensive capstone project** completed in **groups of four randomly assigned members**, plus a **team Kaggle competition forecasting the S&P 500** over the final weeks of the course. The project unfolds in two integrated stages:
+The course centers on **one comprehensive capstone project** completed in **groups of four randomly assigned members**, plus **three team Kaggle competitions** (regression, classification, and an S&P 500 forecast). The project unfolds in two integrated stages:
 
 1. **Research Poster** — milestones M00–M13, culminating in a **required presentation at the Spring 2027 Purdue Undergraduate Research Conference on Tuesday, April 13, 2027** (poster due Sun Apr 4).
 2. **Poster-to-Product** — a post-conference, two-week **Launch Sprint** (Apr 14 – Apr 30) that turns the validated model into an **interactive product built with AI** (at a public link), a one-page brief and a three-minute video, presented at two in-class **Demo Days (Wed Apr 28 and Fri Apr 30)**. Teams use Purdue's no-cost AI tools (Google Antigravity, Microsoft 365 Copilot Chat).
@@ -29,7 +29,7 @@ Master plan and single source of truth for sequencing: [`_project_docs/QM47400_F
 
 ## Course Structure
 
-The 18-notebook arc (nb00–nb09, nb11–nb14, nb16–nb19; nb10, nb15 and nb20 are retired) is paced across ~16 weeks, organized into four units. **Mondays and Wednesdays carry the course content; Fridays are studio sessions for the final-project poster and the Course Case Competition** — the single exception is Fri Jan 15, which carries nb02. Lecture content completes on **Mon Mar 22 (nb17)**; spring break is Mar 15–20. Week 8–9 carries time series (nb16, Mon Mar 1), the competition workflow (nb18, Wed Mar 3) and deep learning (nb19, Mon Mar 8); Wed Mar 10 and Fri Mar 12 are virtual work sessions.
+The 18-notebook arc (nb00–nb09, nb11–nb14, nb16–nb19; nb10, nb15 and nb20 are retired) is paced across ~16 weeks, organized into four units. **Class meetings run as a lab: videos and quiz before class, a quick walk-through, then team time. Mondays and Wednesdays carry the notebooks; Fridays are studio sessions for the final-project poster and the Course Case Competitions** — the single exception is Fri Jan 15, which carries nb02. Lecture content completes on **Mon Mar 22 (nb17)**; spring break is Mar 15–20. Week 8–9 carries time series (nb16, Mon Mar 1), the competition workflow (nb18, Wed Mar 3) and deep learning (nb19, Mon Mar 8); Wed Mar 10 and Fri Mar 12 are virtual work sessions.
 
 - **Unit 1 — Regression (nb00–nb05):** Colab/AI workflow, EDA, preprocessing pipelines, regression metrics, linear regression, Ridge/Lasso. *Supports M01 Initial Project Proposal (nb05).*
 - **Unit 2 — Classification (nb06–nb09):** Logistic regression, classification metrics, cross-validation, hyperparameter tuning + leakage detection. *Supports M06 Simple Model & Performance Evaluation.*
@@ -108,7 +108,7 @@ All notebooks run in Google Colab with one-click access and follow a standardize
 | Participation | 5% |
 | Quizzes | 7% |
 | Midterm Exam (in class, Fri Feb 12) | 20% |
-| Kaggle Case Competition (S&P 500 forecasting, teams) | 15% |
+| Kaggle Case Competitions (three, 5% each, teams) | 15% |
 | Final Project (Research Poster) | 35% |
 | Poster-to-Product | 15% |
 
@@ -139,10 +139,14 @@ Milestone deliverables are due **Sundays, 11:59 PM**; the final poster is due **
 
 **Poster-to-Product (Wed Apr 14 – Fri Apr 30):** interactive product + brief + video; Launch Package due Mon Apr 26, Demo Days Wed Apr 28 and Fri Apr 30, live link due Wed Apr 28. Instructions: [`_final_project/2027S/milestones/`](_final_project/2027S/milestones/).
 
-### Kaggle Case Competition
-- **Competition:** Spring 2027 QM47400 Case Competition — S&P 500 forecasting, teams = Final Project groups (`Group NN`) [[PENDING competition-data: Kaggle page]]
-- **Task:** Forecast the S&P 500 over the trading days of the live window; practice phase on a historical window first
-- **Opens:** Wed Mar 3, 2027 (in class, nb18) · **Team setup:** Sun Mar 7 · **Final forecast + code:** Fri Mar 26, 2027 at 11:59 PM · **Live scoring:** Mar 29 – Apr 23 · **Final standings:** Sun Apr 25
+### Kaggle Case Competitions
+Three team competitions, 5% of the course grade each. Teams = Final Project groups (`Group NN`), one final submission per competition, graded by the team's position in the ranking plus the notebook and the peer evaluation.
+
+| Competition | Opens | Final submission (11:59 PM ET) |
+|---|---|---|
+| **1. Regression** | Mon Jan 25 | Fri Feb 19 |
+| **2. Classification** | Mon Feb 15 | Fri Mar 5 |
+| **3. S&P 500 Forecast** | Wed Mar 3 (nb18) | Fri Mar 26; live scoring Mar 29 – Apr 23, final standings Sun Apr 25 |
 
 ## Getting Started
 
@@ -152,7 +156,7 @@ Milestone deliverables are due **Sundays, 11:59 PM**; the final poster is due **
 2. **Set Up Google Colab:** Ensure you have a Google account and can access [Google Colab](https://colab.research.google.com/)
 3. **Start with nb00:** Click the "Open in Colab" button for the Launchpad notebook and follow the setup instructions
 4. **Enable Gemini in Colab:** Follow in-notebook instructions to activate Google Gemini AI assistance
-5. **Each session:** review the day's micro-videos (Brightspace), open the notebook in Colab, complete the "pause-and-do" exercises, and submit the notebook + concept quiz on Brightspace
+5. **Each session:** before class, watch the notebook's micro-videos and submit its quiz (Brightspace, 11:59 PM the night before); in class, work on the exercises and the open competition with your team; after class, submit the notebook
 
 ### For Instructors
 

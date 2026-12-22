@@ -8,9 +8,9 @@ box:
   - label: Opens
     value: "Monday, April 26, 2027"
   - label: Submit
-    value: "The peer evaluation form on Brightspace, individually (no file). One submission covers the Final Project and the Course Case Competition"
+    value: "The form linked on this assignment, individually, signed in with your Purdue login (no file). One submission covers the Final Project, the three Course Case Competitions and Poster-to-Product"
   - label: Grading
-    value: "20% of your Final Project grade, 20% of your Course Case Competition grade, and 20% of your Poster-to-Product grade"
+    value: "20% of your Final Project grade, 20% of the grade of each Course Case Competition, and 20% of your Poster-to-Product grade"
 ---
 
 ## What this milestone is for
@@ -21,11 +21,11 @@ Peer *evaluation* is not peer *review*. Peer review (due Sunday, April 11) was y
 
 ## What to do
 
-Open the form on Brightspace and evaluate **every other member of your group**. There is no self-evaluation. For each teammate, give five ratings from 1 to 5 and two short comments.
+Open the form from the link attached to this assignment and evaluate **every other member of your group**. Have each teammate's full name and Purdue email ready (your group page on Brightspace shows them). There is no self-evaluation. For each teammate, write two short comments, then give five ratings from 1 to 5 for **each of the three pieces of work**: the Final Project, the Course Case Competitions, and Poster-to-Product.
 
 | Dimension | What it measures |
 |---|---|
-| Commitment | Showed up, engaged with the work, and stayed involved through the whole project, not only at deadlines. |
+| Commitment | Showed up, engaged with the work, and stayed involved through the project, the competitions and the sprint, not only at deadlines. |
 | Technical contribution | Contributed real substance to the analysis: data work, modeling, evaluation, or the technical writing that depends on them. |
 | Communication | Replied within the group's agreed time, kept others informed, and raised problems early rather than silently. |
 | Dependability | Delivered what they committed to, by when they committed to it. |
@@ -33,15 +33,35 @@ Open the form on Brightspace and evaluate **every other member of your group**. 
 
 The scale is **1** far below expectations, **2** below, **3** met expectations, **4** above, **5** far above. A 3 is the normal, healthy rating for a teammate who did their share. Keep 1 and 5 for cases you can point to a specific reason for.
 
-Then, for each teammate, write **one specific strength** (something concrete they did well) and **one specific area for improvement** (something concrete they could do differently). "Great teammate" and "did nothing" are both unusable. Specific comments protect both you and the person you rate.
+What the numbers look like in practice:
+
+| Dimension | 1 looks like | 3 looks like | 5 looks like |
+|---|---|---|---|
+| Commitment | Missed most meetings or messages | Came prepared and stayed involved | Also kept the team moving when it got hard |
+| Technical contribution | Little usable work, or work others had to redo | Did a fair part of the analysis, code or writing, and it was usable | Work that clearly raised the quality of the result, and explained it to the team |
+| Communication | Hard to reach; problems came as surprises | Answered within the agreed time and raised problems early | Also made sure everyone understood decisions and next steps |
+| Dependability | Often late, or did not deliver | Delivered what was promised, on time | Also helped others deliver on time |
+| Fair share of the work | Did much less than a fair part | Did a fair part | Did more than a fair part without taking over others' tasks |
+
+The two comments are **one specific strength** (something concrete they did well) and **one specific area for improvement** (something concrete they could do differently). "Great teammate" and "did nothing" are both unusable. Specific comments protect both you and the person you rate.
 
 ## What to submit
 
-Your completed form, individually, by the deadline. It covers your Final Project group and your Course Case Competition team; the Poster-to-Product share is assessed with the same questions for your sprint team.
+Your completed form, individually, by the deadline. One form covers all three pieces of work.
 
 ## How it is graded
 
-Your peer-evaluation score is computed **for you**, from the average of the ratings your teammates give you, with light moderation by Professor Moreira where ratings look strategically inflated or deflated. Two members of the same group can therefore receive different scores. If you do not submit, **your own** peer-evaluation score goes down, not your teammates'.
+Your score is computed **for you**, separately for each of the three pieces of work, from the ratings your teammates give you:
+
+> **Score = 100 × your average rating ÷ your team's average rating, never above 100.** When the team's average is below 3, the division uses 3.
+
+An example with a team average of 4.4: a member rated 4.4 or higher gets 100, a member rated 4.0 gets 91, and a member rated 3.3 gets 75. Because the score compares you with your own team, giving everyone a 5 does not raise anyone's score. It only hides who carried the work.
+
+Three more rules:
+
+- **If you do not submit, your own three scores each go down by 20 points.** Your teammates' scores do not change.
+- **Ratings need reasons.** Professor Moreira reads the comments next to the numbers, and may set aside a rating that the comments do not support, such as a row of 1s with no example.
+- **Two members of the same group can receive different scores.** That is the purpose of this evaluation.
 
 Your ratings are confidential: only Professor Moreira and the TA see individual evaluations. Aggregated feedback may be returned to the team.
 

@@ -308,6 +308,16 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **Dates:** the Brightspace course start stays Jan 6 (Davi); first class Mon Jan 11, per Purdue's academic calendar.
 - **Next:** items waiting on inputs are listed on tracker issue #8.
 
+## 2026-12-22 (later) — three competitions, class as a lab, new DSB grading policy (Decision 22)
+
+- **Competitions (Davi):** three Kaggle team competitions at 5% each: Regression (Jan 25 – Feb 19), Classification (Feb 15 – Mar 5), S&P 500 Forecast (Mar 3 – Mar 26, live window Mar 29 – Apr 23). One final submission each. Rank points fall in equal steps from first (all) to last (half). Packages in `_course_case_competition/2027S/`; private host files stay out of this repository. Not created on Kaggle yet.
+- **Class as a lab (Davi):** videos and quiz before class (quiz due 11:59 PM the night before); class is a quick walk-through, questions and team time. Calendar script, schedule, syllabus, notebooks and Brightspace pages updated.
+- **Grading policy:** the syllabus follows the Daniels School policy on Undergraduate Grading (20-3, effective January 1, 2027). Website and Word syllabus agree, including the schedule table inside the Word file.
+- **Surveys:** profile, midterm feedback, reflection and the two peer evaluations are Qualtrics forms, linked from their Brightspace assignments. The peer-evaluation method is written in the Peer Evaluation 2 PDF.
+- **Brightspace:** 55 of 58 assignments, all 19 quizzes, the Poster-to-Product stage pages, a schedule page and a TA/office-hours page with placeholders. Everything is hidden and the course is inactive.
+- **Checks:** CV-first audit PASS, voice checks clean, milestone sources match the calendar, Brightspace read-back matches the specs.
+- **Later, on the tracker:** Kaggle setup (#10), Poster-to-Product Round 03 (#20) and overview (#21), DataCamp (#22), links still to create (#24), TA team (#7).
+
 ---
 
 ## 2026-12-22 — Colab run-all of all 18 student notebooks (tracker #19)

@@ -17,7 +17,7 @@ box:
 
 The Final Project is your group's capstone. You take a real prediction problem, build and evaluate models on real data, choose the one your stakeholder should use, and present the work as a research poster at Purdue's **Spring Undergraduate Research Conference** on Tuesday, April 13, with Professor Moreira as your faculty mentor. It runs as milestones M00 to M13 (no gaps in the numbering), plus a peer review, the conference and two peer evaluations.
 
-The project must use **real data**: observations collected from actual people, organizations, transactions, markets, public records, surveys, experiments, devices or other real processes. Synthetic, simulated, artificially generated and AI-generated datasets are not eligible, and the Course Case Competition's S&P 500 forecasting task cannot double as your Final Project.
+The project must use **real data**: observations collected from actual people, organizations, transactions, markets, public records, surveys, experiments, devices or other real processes. Synthetic, simulated, artificially generated and AI-generated datasets are not eligible, and the data and tasks of the three Course Case Competitions cannot double as your Final Project.
 
 For inspiration, see award-winning posters from earlier editions of this course: <https://davi-moreira.github.io/applied_projects.html>. Conference information: <https://www.purdue.edu/undergrad-research/conferences/index.php>.
 

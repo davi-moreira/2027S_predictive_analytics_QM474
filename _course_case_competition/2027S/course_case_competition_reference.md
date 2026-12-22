@@ -1,14 +1,15 @@
-# Course Case Competition — Reference (Spring 2027, S&P 500 Forecast)
+# Course Case Competition 3: S&P 500 Forecast. Reference (Spring 2027)
 
-**Course:** QM47400 — Predictive Analytics · **Term:** Spring 2027 (sections 001 and 002, one shared competition)
+**Course:** QM47400 Predictive Analytics · **Term:** Spring 2027 (sections 001 and 002, one shared competition)
 **Instructor:** Professor Davi Moreira
-**Competition title:** Spring 2027 QM47400 Case Competition — S&P 500 Forecast
-**Weight:** 15% of the course grade; peer evaluation is 20% of the competition.
+**Kaggle title:** Spring 2027 QM47400 Case Competition 3: S&P 500 Forecast
+**Weight:** 5% of the course grade. It is the last of three competitions, 5% each (1 Regression, 2 Classification, 3 S&P 500 Forecast).
+**100 points:** rank 40 · method notebook 40 · peer evaluation 20.
 
-> **This file is the canonical reference for the Spring 2027 competition.** The syllabus, the schedule
-> (`scripts/build_2027S_calendar.py`), the Brightspace assignment text, nb16, nb18 and the student
-> instructions (`course_case_competition_instructions.md`) must agree with it. Change this file first.
-> Built 2026-11-24 by the `sp500-competition` session (Claude, with a partial Codex partner run).
+> **This file is the canonical reference for Competition 3.** The syllabus, the schedule
+> (`scripts/build_2027S_calendar.py`), the Brightspace text, nb16, nb18 and the student instructions
+> (`course_case_competition_instructions.md`) must agree with it. Change this file first.
+> Built 2026-11-24; revised 2026-12-22 for the three-competition rules (Decision 22).
 
 ---
 
@@ -18,26 +19,31 @@
   forecasting competition on the S&P 500 with current data**, run with/after the time-series topic, with
   a new nb18. Teams = final-project groups, Kaggle team name `Group NN`. Calendar: nb16 Mon Mar 1,
   nb18 Wed Mar 3 (kickoff), nb19 Mon Mar 8, Wed Mar 10 and Fri Mar 12 virtual work sessions.
-- **This design (2026-11-24, for Davi to confirm):** quantile forecasts of the cumulative log return at
+- **The design (2026-11-24, unchanged):** quantile forecasts of the cumulative log return at
   five horizons; scaled pinball loss; random-walk benchmark; an **ungraded Kaggle practice round** on
   past Thursdays; a **host-scored live round** (Kaggle cannot rescore a community competition after
-  the solution is known — §5); grade weights that put 5 of 100 points on rank (§7).
+  the solution is known, §5).
+- **2026-12-22 (Davi, Decision 22):** three competitions instead of one, 5% of the course grade each, one final
+  submission per competition, and a stricter grade by position in the ranking. For Competition 3: rank 40 +
+  notebook 40 + peer evaluation 20; the forecast memo became a short **champion statement** inside the notebook;
+  the Brightspace submission has two files; the Kaggle team name `Group NN` carries over from Competition 1.
+  This settles the old open item on the rank weight: 40 points by the shared formula (§7).
 
 ## 2. Calendar (all times Eastern)
 
 | Date | Event | Notes |
 |---|---|---|
-| Wed Mar 3 | Kickoff (nb18); Kaggle practice round opens | Davi launches the practice competition before class |
-| Sun Mar 7, 11:59 PM | Kaggle team setup due; Kaggle **team-merger deadline** | Same day: midpoint peer evaluation (formative) |
+| Sat Feb 27 – Tue Mar 2 | Launch build of the practice files (§8) | Needs the close of Fri Feb 26 |
+| Wed Mar 3 | Kickoff (nb18); Kaggle practice round opens | Davi launches the practice competition before class. Teams join and form the same `Group NN` team again: Kaggle does not carry teams over from one competition to the next. (The graded Kaggle team setup was Competition 1's, due Sun Jan 31.) |
 | Wed Mar 10, Fri Mar 12 | Virtual work sessions | Competition + final project |
 | Mar 15–20 | Spring break | |
-| Thu Mar 25, 11:59 PM | Practice round closes | See §6 on Kaggle deadline times |
+| Thu Mar 25, 11:59 PM | Practice round closes; team merges close too | 2027-03-26 03:59 UTC (EDT is UTC−4) |
 | Thu Mar 25, close | **Live origin** $T$ | Last information a forecast may use |
-| Fri Mar 26, 11:59 PM | **Live forecast + code + memo due (Brightspace)** | NYSE closed (Good Friday) — verified, §4 |
+| Fri Mar 26, 11:59 PM | **Live forecast and method notebook due (Brightspace, one submission, two files)** | NYSE closed (Good Friday), verified |
 | Mon Mar 29 – Fri Apr 23 | Live window, 20 trading days | No NYSE holiday inside (verified) |
 | Sat Apr 24 – Sun Apr 25 | Host scores the live round (§8) | Yahoo has Friday's close the same evening |
 | **Sun Apr 25** | Standings posted on Brightspace | If the data source lags, post Mon Apr 26 |
-| Fri Apr 30 | Final peer evaluation | Carries the 20% peer share |
+| Fri Apr 30 | Final peer evaluation | Carries the 20 peer points |
 
 ## 3. The task — exact definitions
 
@@ -90,10 +96,12 @@ observations — so the competition scores 5 horizons, not 20. A score expressed
 walk on one month ranges from 0.54 to 1.98 (1st–99th percentile) for two near-identical methods — so the
 ranking uses the scaled loss, and skill is only reported.
 
-**Consequences:** quantiles + pinball loss (not a point metric); five horizons; scale by $s_T\sqrt h$; an
-ungraded multi-origin practice round to teach the method; rank carries 5 of 100 points.
+**Re-run 2026-12-22** with current data: both tables above reproduce to the last digit.
 
-## 5. Kaggle platform facts (verified 2026-11-24)
+**Consequences:** quantiles + pinball loss (not a point metric); five horizons; scale by $s_T\sqrt h$; an
+ungraded multi-origin practice round to teach the method; rank carries 40 points here and 70 in Competitions 1 and 2 (§7).
+
+## 5. Kaggle platform facts (verified 2026-11-24; the freeze after launch re-verified 2026-12-22)
 
 | Fact | Source |
 |---|---|
@@ -111,80 +119,116 @@ standings are posted on Brightspace. Optional upside: Davi may ask in the Compet
 Kaggle Support whether they would rescore a live competition after a solution upload; the course does not
 depend on it.
 
-## 6. Data source and licensing (verified 2026-11-24)
+## 6. Data source and licensing (checked 2026-11-24, again 2026-12-22)
 
 | Source | What its terms say (short quotes) | Course use |
 |---|---|---|
 | **FRED `SP500`** ([series](https://fred.stlouisfed.org/series/SP500), [legal](https://fred.stlouisfed.org/legal/)) | Series notice: S&P Dow Jones Indices copyright; "Reproduction of S&P 500 in any form is prohibited except with the prior written permission"; tagged "Copyrighted: Pre-Approval Required" (non-commercial educational or personal use only). Legal page, prohibitions that apply to **"all use … including non-commercial, educational, and personal use"**: using FRED content "in connection with the development or training of any software program or system or machine learning". 10 years of daily history only. | **Not used** for modelling (nb16/nb18 do not touch FRED). |
 | **Yahoo Finance via `yfinance`** ([terms](https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html)) | Content may not be reproduced or distributed; automated collection is restricted without permission; Yahoo displays content it does not own. `yfinance` is an unofficial library, preinstalled in Colab. | **Default student pull** (each student downloads for their own coursework; nothing redistributed). Residual terms risk — see the decision below. |
 | **Stooq** | Downloads sit behind a JavaScript bot check (tested 2026-11-24) | Not usable from Colab. |
-| **S&P Dow Jones Indices** (owner) | Its terms page returned 404/403 to automated reading — **UNVERIFIED**. FRED lists `index_services@spdji.com` for permission requests. | Permission route. |
+| **S&P Dow Jones Indices** (owner) | Its terms pages refuse automated reading (403 on 2026-11-24 and again on 2026-12-22): **UNVERIFIED**. FRED lists `index_services@spdji.com` for permission requests. | Permission route. |
 
 **What the course publishes:** forecasts, code and scores only. The builder writes the practice answer key
-(derived log returns, hidden from participants) to the gitignored `_adm/kaggle_sp500_2027S/`; it is
+(derived log returns, hidden from participants) to the gitignored `_adm/_competitions/2027S/c3_sp500/build/`; it is
 uploaded **only** to the private Kaggle competition as the hidden solution.
 
-`[[PENDING sp500-data-license: Davi decides (a) accept the residual risk — students pull Yahoo data for
-their own coursework; the hidden Kaggle answer key holds derived returns only; or (b) email
-index_services@spdji.com for written classroom permission (draft in kaggle_host_setup_guide.md §0); or (c) ask
-Purdue Libraries' business librarian for a licensed daily S&P 500 source usable in class. Until decided,
-the materials follow (a).]]`
+**Second check, 2026-12-22.** No change that alters the design:
 
-## 7. Grading (of 100 competition points)
+- **Yahoo** (terms page reads as updated 11 December 2026, date not confirmed word for word): still no reproduction or
+  distribution without written permission, and no automated collection "without our express, prior permission". It has
+  no exception for teaching and no clause on machine learning. So the `yfinance` pull is still a residual risk.
+- **`yfinance` README:** "the Yahoo! finance API is intended for personal use only"; the tool is "intended for research
+  and educational purposes"; rights to the data itself are left to Yahoo's terms.
+- **FRED:** still prohibits use for "the development or training of any software program or system or machine learning",
+  for all users including educational. Still not used.
+- **Nobody's terms that we could read say anything about derived returns** in a hidden answer key.
 
-| Component | Points | Of course | Depends on the market? |
+`[[PENDING sp500-data-license: still open, and only Davi can close it: (a) accept the residual risk (teams pull Yahoo
+data for their own coursework; the hidden Kaggle answer key holds derived returns only); or (b) email
+index_services@spdji.com for written classroom permission (draft in kaggle_host_setup_guide.md §0), which needs to go
+out in January to be answered before the launch build; or (c) ask Purdue Libraries' business librarian for a licensed
+daily S&P 500 source usable in class. Also open: S&P's own terms page has to be read by a person in a browser. Until
+decided, the materials follow (a).]]`
+
+## 7. Grading (100 competition points = 5% of the course grade)
+
+| Component | Points | Of the course grade | Depends on the market? |
 |---|---:|---:|---|
-| Live forecast — valid, on time, reproduced by the notebook | 10 | 2.0% | No |
-| Live forecast — rank | 5 | 1.0% | Yes |
-| Walk-forward method notebook | 45 | 9.0% | No |
-| Forecast memo | 20 | 4.0% | No |
-| Peer evaluation (final, Apr 30) | 20 | 4.0% | No |
+| Rank in the live round | 40 | 2.0% | Yes; the luck spread is 20 points = 1.0% |
+| Method notebook, champion statement included | 40 | 2.0% | No |
+| Peer evaluation (final, Fri Apr 30, individual) | 20 | 1.0% | No |
 
-- **Rank points** = 5 × (N − rank) / (N − 1), ties share the average rank; invalid or late files are not ranked
-  (0 rank points, and the 10 validity points are lost). Max luck spread: 1 point of the course grade.
-  Codex's partial run argued for an even smaller rank share (rank effect capped at 0.4 course points); this
-  design keeps 1.0 so the live month still matters. `[[PENDING sp500-rank-weight: Davi may lower the rank
-  share to 2 points and move 3 to the method notebook.]]`
-- **Rubrics:** the student instructions hold the full method (45) and memo (20) rubrics. Grading anchors:
-  *Reproducible* — the host or TA re-runs the notebook with `DATA_END = "2027-03-25"` and compares the
-  regenerated file with the submitted one (tolerance 0.001 per quantile; Yahoo history can shift by
-  rounding). *Honest comparison* — full marks require the paired description and a champion rule stated
-  before the backtest; a memo claiming an edge the backtest does not show loses the champion-statement
-  points even if the live rank is good. *Expectation* — the memo's predicted score range is graded for being
-  stated and derived from the backtest, not for being right.
-- **Penalties (−10 each):** `NN_` filename convention; Kaggle team name not `Group NN` at the practice
-  deadline. Non-reproducing notebook: the 15 live-forecast points are forfeited.
-- **Peer evaluation:** midpoint (Sun Mar 7) formative, completion credit, flags trigger a team check-in; final
-  (Fri Apr 30) carries the 20 points, collected with the Final Project peer evaluation.
+**Rank points = 40 × [0.5 + 0.5 × (N − rank) / (N − 1)]**, the formula of all three competitions (70 in Competitions
+1 and 2), with N = teams with a valid, on-time file. First place 40, last place 20, equal steps (0.8 with 26 teams).
+
+- Full-precision score; only an exact tie shares the average rank; no adjustment afterwards. Two teams that submit the
+  unchanged benchmark, rounded the same way, tie exactly.
+- Missing, invalid or late file: 0 and not counted in N. Notebook does not reproduce the file (more than 0.001 on
+  any quantile): 0, and the other teams keep their ranks.
+- The "no better than the benchmark earns half" rule of Competitions 1 and 2 does **not** apply here.
+
+**Why 40 and not 70.** One live month is mostly luck (§4): between two reasonable ranges the better one wins about
+half to two thirds of single months. With 40 points, the whole distance from first to last place is 20 of 100 points,
+one point of the course grade. The other half of the group's grade is evidence the team controls.
+
+**Notebook rubric (40).** The student instructions carry the full wording.
+
+| Criterion | Points |
+|---|---:|
+| Reproducible, no look-ahead | 8 |
+| Walk-forward backtest (52 or more weekly Thursday origins, five horizons, same origins for every model) | 8 |
+| Honest comparison with the random walk (two challengers, paired gains described, rule written first) | 8 |
+| Calibration check (50% and 80% bands at every horizon) | 5 |
+| Champion statement (about 200 words, written before the month starts) | 6 |
+| Valid practice entry as `Group NN` by Thu Mar 25 | 3 |
+| Readable code and AI-use note | 2 |
+
+Grading anchors. *Reproducible:* re-run the notebook with `DATA_END = "2027-03-25"` and compare the regenerated file
+with the submitted one (tolerance 0.001 per quantile; Yahoo history can shift by rounding). *Honest comparison:* full marks
+require the paired description and a champion rule stated before the backtest. *Champion statement:* an edge the backtest
+does not show loses the points even if the live rank is good; the expected score range is graded for being stated and
+derived from the backtest, not for being right.
+
+**Deductions (−10 each):** a file not named `NN_c3_live_forecast.csv` / `NN_c3_notebook.ipynb`; Kaggle team name not
+`Group NN` when the practice round closes.
 
 ## 8. Host procedures
 
-**Before Mar 3 (practice round):** run the builder on or after **Mon Mar 1, 2027** and follow
-`kaggle_host_setup_guide.md`:
+**Launch build of the practice round: Sat Feb 27 to Tue Mar 2, 2027.** The most recent Thursday that can be an origin when
+the round opens is **Thu Jan 28, 2027**: its 20th trading day is Fri Feb 26 (the next Thursday, Feb 4, needs Fri Mar 5).
+Then follow `kaggle_host_setup_guide.md`:
 
 ```bash
-python _course_case_competition/2027S/scripts/build_competition_files.py
+~/.venvs/sp500comp/bin/python _course_case_competition/2027S/scripts/build_competition_files.py --last-practice-origin 2027-01-28
 ```
 
-Defaults: 26 Thursday origins ending at the latest Thursday whose 20-day outcome is known; the earliest 13
-public, the latest 13 private; output in `_adm/kaggle_sp500_2027S/` (gitignored). Test run 2026-11-24:
-origins 2026-04-30 → 2026-10-22, 130 rows, benchmark 0.2288 (public 0.2463, private 0.2112).
+It builds 26 Thursday origins, 2026-07-30 to 2027-01-28 (Thanksgiving is skipped); the earliest 13 public, the latest 13
+private; output in `_adm/_competitions/2027S/c3_sp500/build/` (gitignored). Run too early, it stops and says so. A bar
+dated today is dropped until 5 PM New York time: on 2026-12-22 at 10:23 AM Yahoo returned a price in progress as that
+day's "close".
 
-**Live round (Sat Apr 24 or Sun Apr 25):** download the Brightspace submissions into one folder, then
+Test build 2026-12-22 with the data of that day: origins 2026-05-28 to 2026-11-19, 130 rows, benchmark 0.2687 (public
+0.2402, private 0.2972); a perfect file scores 0; nb18's `make_practice_file` with the benchmark scores 0.2687 on it too.
+
+**Live round (Sat Apr 24 or Sun Apr 25):** download the Brightspace submissions into one folder (subfolders are fine), then
 
 ```bash
-python _course_case_competition/2027S/scripts/score_live_round.py --submissions <folder>
+~/.venvs/sp500comp/bin/python _course_case_competition/2027S/scripts/score_live_round.py --submissions <folder> --groups 26
 ```
 
-It prints the truth for the five horizons, validates every file with the Kaggle rules, scores the valid
-ones, ranks them, computes rank points and each team's skill against the random walk, and writes
-`standings.csv` and `per_row_losses.csv` to `_adm/kaggle_sp500_2027S/live_results/`. Dry run 2026-11-24 on
-a past origin with five fake files: ranking, tie handling, a misnamed file and a crossing-quantile file
-(rejected with its reason) all behaved as intended. Post the standings (group, score, skill, rank) on
-Brightspace; do not post index values.
+Add `--late NN` for files after the deadline and `--not-reproduced NN` after the integrity check. It prints the truth for
+the five horizons, validates every file with the Kaggle rules, ranks the valid ones, computes the rank points and each
+team's skill against the random walk, and writes `standings.csv` (for grading), `standings_to_post.csv` (group, score,
+skill, rank: the one to post) and `per_row_losses.csv` to `_adm/_competitions/2027S/c3_sp500/live_results/`. Do not
+post index values.
 
-**Integrity check (before grading the notebooks):** re-run each `NN_competition_code.ipynb` with
-`DATA_END = "2027-03-25"`; confirm the last close used is 2027-03-25 and the regenerated file matches.
+Rehearsed 2026-12-22 on Thu 2026-11-19 as if it were live, with 26 made-up groups: 22 ranked, first place 40 points and
+last 20, two identical files shared rank 3.5, and a late file, crossed quantiles, a wrong origin date, a wrong file name
+and a missing file were each handled as the rules say. nb18 run with `DATA_END = "2026-11-19"` wrote the same file as the
+independent script. `--self-test` checks the formula, the ties and these cases on simulated prices.
+
+**Integrity check (before posting):** re-run each `NN_c3_notebook.ipynb` with `DATA_END = "2027-03-25"`; confirm the
+last close used is 2027-03-25 and the regenerated file matches. Rank points depend on it.
 
 ## 9. Risk register
 
@@ -192,11 +236,12 @@ Brightspace; do not post index values.
 |---|---|
 | Yahoo/yfinance blocked or rate-limited in Colab | `load_sp500(csv_path=...)` with a self-downloaded CSV; groups keep their own CSV from an earlier successful pull (never shared). |
 | Kaggle cannot score the live round | Designed out: host-scored live round (§5). |
-| Kaggle deadline granularity (UTC) | Set the practice deadline to 2027-03-26 03:59 UTC (= Thu Mar 25, 11:59 PM EDT) if the form accepts a time; otherwise 23:59 UTC Mar 25 (7:59 PM EDT) and say so on Brightspace. `[[PENDING kaggle-deadline-time: confirm in the Kaggle host form]]` |
+| A team runs the live forecast before the close | nb18's loader stops with a message until 5 PM ET; the instructions say to run it after 5 PM on Thu Mar 25. |
+| Kaggle deadline time zone | Thu Mar 25, 11:59 PM EDT = 2027-03-26 03:59 UTC. `[[PENDING kaggle-deadline-time: read the saved value back in the Kaggle form]]`. If the form only takes 23:59 UTC, use 2027-03-25 23:59 UTC (7:59 PM EDT) and say so on Brightspace. |
 | Unscheduled NYSE closure in the window | Horizons follow trading days; standings move later by the same number of days. |
-| Extreme market move | Scaling by $s_T\sqrt h$ is fixed before the window; a crash inflates every team's loss, which leaves ranks meaningful; the grade depends on rank for only 5 points. |
-| Ties | Average rank. |
-| Late live forecast | Not ranked (information advantage); notebook and memo follow the late policy. |
+| Extreme market move | Scaling by $s_T\sqrt h$ is fixed before the window; a crash inflates every team's loss, which leaves ranks meaningful; the distance between first and last place is 20 points. |
+| Ties | Average rank, exact ties only. |
+| Late live forecast | Not ranked (information advantage): 0 rank points. |
 | Data revisions between Mar 26 and Apr 25 | The host scores with the data as downloaded on scoring day; reproduction tolerance 0.001. |
 | Group data sharing or uploading index data | Instructions forbid it; graded as an integrity issue. |
 
@@ -204,12 +249,14 @@ Brightspace; do not post index values.
 
 | File | Purpose |
 |---|---|
-| `course_case_competition_instructions.md` | Student-facing rules, dates, rubric (Brightspace text) |
+| `course_case_competition_instructions.md` | Student-facing rules, dates, rubric (source of the PDF) |
+| `course_case_competition_instructions.pdf` | What Brightspace attaches; rebuild with `python3 _course_case_competition/2027S/scripts/build_instructions_pdf.py` |
 | `course_case_competition_reference.md` | This file |
 | `kaggle_host_setup_guide.md` | Step-by-step Kaggle setup for Davi |
 | `scripts/sp500_scoring.py` | The metric (Kaggle custom-metric code), benchmark, helpers, self-test |
 | `scripts/build_competition_files.py` | Practice answer key, sample submission, origins list, live template/calendar |
-| `scripts/score_live_round.py` | Host scoring of the live round |
+| `scripts/score_live_round.py` | Host scoring of the live round, rank points, `--self-test` |
+| `scripts/build_instructions_pdf.py` | Checks the dates and builds the student PDF |
 | `scripts/luck_analysis.py` | The §4 evidence |
 | Teaching notebooks | `notebooks/nb16_time_series_forecasting_*.ipynb`, `notebooks/nb18_competition_workflow_*.ipynb` |
 
@@ -217,4 +264,5 @@ Brightspace; do not post index values.
 
 | Date | Change | Authored by |
 |---|---|---|
-| 2026-11-24 | Initial Spring 2027 S&P 500 design: quantile/pinball target and metric, practice round on Kaggle, host-scored live round, 10/5/45/20/20 grade, scripts, verified Kaggle/NYSE/licensing facts. Codex partner run (gpt-6.1-sol, max, read-only) stopped early on credits; its independent design (Kaggle practice + Brightspace-frozen live forecast + published scorer; q10–q90 wide format; small rank weight) and its GARCH simulation were verified and merged. | Davi Moreira (with Claude assistance) |
+| 2026-11-24 | Initial Spring 2027 S&P 500 design: quantile/pinball target and metric, practice round on Kaggle, host-scored live round, an earlier point split (replaced 2026-12-22), scripts, verified Kaggle/NYSE/licensing facts. Codex partner run (gpt-6.1-sol, max, read-only) stopped early on credits; its independent design (Kaggle practice + Brightspace-frozen live forecast + published scorer; q10–q90 wide format; small rank weight) and its GARCH simulation were verified and merged. | Davi Moreira (with Claude assistance) |
+| 2026-12-22 | Three-competition rules (Decision 22): Competition 3 of three, 5% of the course grade; rank 40 (shared formula) + notebook 40 + peer evaluation 20; memo replaced by a champion statement in the notebook; two files, `NN_c3_live_forecast.csv` and `NN_c3_notebook.ipynb`; no separate team-setup step; one final submission. In-class work table. Scorer: shared rank formula with tests, late and not-reproduced options, Brightspace subfolders. Loaders refuse an unfinished trading day. Launch build pinned to the Jan 28 origin. Data terms checked again. The metric file meets the constraints of Kaggle's current metric template. | Davi Moreira (with Claude assistance) |

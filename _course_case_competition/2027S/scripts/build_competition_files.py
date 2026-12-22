@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """Build the Kaggle practice-round files and the live-round template for the S&P 500 competition.
 
-Nothing here is uploaded anywhere: the files land in a GITIGNORED folder (default
-`_adm/kaggle_sp500_2027S/` at the repo root) and Davi uploads them to Kaggle by hand, following
+Course Case Competition 3 (S&P 500 Forecast). Nothing here is uploaded anywhere: the files land in a
+GITIGNORED folder (default `_adm/_competitions/2027S/c3_sp500/build/`) and Davi uploads them to Kaggle, following
 `kaggle_host_setup_guide.md`. The S&P 500 values themselves are never written to a tracked path:
 index data belong to S&P Dow Jones Indices, so the course does not republish them.
 
 Usage (from the repo root):
     python _course_case_competition/2027S/scripts/build_competition_files.py            # Yahoo via yfinance
     python _course_case_competition/2027S/scripts/build_competition_files.py --csv my_closes.csv
-    python ... --n-practice 26 --last-practice-origin 2027-01-28
+    python ... --last-practice-origin 2027-01-28      # THE LAUNCH BUILD: run Sat Feb 27 - Tue Mar 2, 2027
+
+The launch build needs the close of Fri Feb 26, 2027 (20 trading days after Thu Jan 28); run earlier, it stops
+and says so. A bar dated today is dropped until 5 PM New York time, because before the close Yahoo returns a
+price in progress.
 
 Outputs (in --out):
     practice/solution.csv           hidden answer key for Kaggle (id, y, h, scale, origin, target_date, Usage)
@@ -32,9 +36,19 @@ sys.path.insert(0, str(Path(__file__).parent))
 import sp500_scoring as sc  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[3]
+PRIVATE = REPO / "_adm" / "_competitions" / "2027S" / "c3_sp500"      # gitignored
 LIVE_ORIGIN = pd.Timestamp("2027-03-25")          # Thu; Fri Mar 26, 2027 is Good Friday (NYSE closed)
 # NYSE holidays Jan-May 2027, from https://www.nyse.com/trade/hours-calendars (checked 2026-11-24)
 NYSE_HOLIDAYS_2027 = pd.to_datetime(["2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31"])
+
+
+def drop_unfinished_day(close: pd.Series, now: pd.Timestamp | None = None) -> pd.Series:
+    """Drop a bar dated today until 5 PM New York time: before that it is a price in progress, not a close."""
+    now = pd.Timestamp.now(tz="America/New_York") if now is None else now
+    if len(close) and close.index[-1].date() == now.date() and now.hour < 17:
+        print(f"note: dropped {close.index[-1]:%Y-%m-%d}, today's close is not final yet")
+        return close.iloc[:-1]
+    return close
 
 
 def load_close(csv_path: str | None, start: str = "2015-01-01") -> pd.Series:
@@ -50,7 +64,7 @@ def load_close(csv_path: str | None, start: str = "2015-01-01") -> pd.Series:
         s.index = pd.to_datetime(s.index)
         if s.index.tz is not None:
             s.index = s.index.tz_localize(None)
-    return s.dropna().astype(float).sort_index()
+    return drop_unfinished_day(s.dropna().astype(float).sort_index())
 
 
 def weekly_origins(close: pd.Series, n: int, last: str | None) -> list[pd.Timestamp]:
@@ -59,6 +73,9 @@ def weekly_origins(close: pd.Series, n: int, last: str | None) -> list[pd.Timest
     usable = dates[: len(dates) - max(sc.HORIZONS)]
     thursdays = [d for d in usable if d.weekday() == 3]
     if last:
+        if pd.Timestamp(last) not in thursdays:
+            raise SystemExit(f"{last} is not a usable origin yet: it must be a Thursday the NYSE was open, and its "
+                             f"{max(sc.HORIZONS)}th trading day must be in the data (last close {dates[-1]:%Y-%m-%d})")
         thursdays = [d for d in thursdays if d <= pd.Timestamp(last)]
     if len(thursdays) < n:
         raise SystemExit(f"Only {len(thursdays)} usable Thursdays; asked for {n}")
@@ -80,7 +97,7 @@ def main() -> None:
     ap.add_argument("--last-practice-origin", default=None, help="YYYY-MM-DD; default: latest usable Thursday")
     ap.add_argument("--public-share", type=float, default=0.5,
                     help="share of the EARLIEST practice origins on the public leaderboard")
-    ap.add_argument("--out", default=str(REPO / "_adm" / "kaggle_sp500_2027S"))
+    ap.add_argument("--out", default=str(PRIVATE / "build"))
     a = ap.parse_args()
 
     out = Path(a.out)

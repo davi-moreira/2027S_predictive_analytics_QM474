@@ -338,3 +338,13 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **Dates:** Sun Jan 31 is now the day each student has joined Kaggle; the Kaggle team setup moves to Sun Feb 21, for Competition 2.
 - **Groups:** provisional until Mon Jan 25, final with the Group Contract (Sun Feb 7); the syllabus says what happens when a teammate leaves.
 - **Updated:** calendar script and its outputs, website and Word syllabus, README, the three competition instructions, the Competition 1 starter notebook, Final Project overview, Milestone 00 and Peer Evaluation 2 PDFs, nb00, nb05 and nb18 (one or two sentences each), announcements drafts, CLAUDE.md.
+
+---
+
+## 2026-12-25 (evening) — Competition 1 asks only for what class has presented (Decision 23, item 9)
+
+- **Rule (Davi):** students are not required to do anything that class has not had the chance to present.
+- **Competition 1 starter notebook:** now in two steps. Step 1, from Jan 25, checks models on a validation split (nb03 to nb05). Step 2, from Feb 8, repeats the comparison on five folds with `compare_paired` (nb08); its supplied cell says so. The grading does not change.
+- **Instructions:** "Everything graded is presented in class by Wednesday, February 10." Trees, random forests and boosting are marked optional. The log-of-the-target tool left the starter (Davi): no class presents it. The experiment log has an example in the starter and is shown in class on Jan 25.
+- **Competition 3 instructions:** the peer evaluation covers Competitions 2 and 3, not all three (one sentence missed earlier today).
+- **Checks:** instructor and student copies of the starter ran top to bottom; the grading script passes its self-test. Competition 2 needs nothing taught after it opens in class. Competition 3 had one item that nb18 names but does not compute, the range of the weekly backtest scores; Davi dropped it from the instructions and from nb18.

@@ -69,6 +69,8 @@ Did you join the course after January 25? Your code appears in Grades within a f
 | **Rank** | 70 | Your position on the private leaderboard, both sections together |
 | **Notebook** | 30 | Three parts, below |
 
+**Everything graded is presented in class by Wednesday, February 10.** In the starter notebook, Step 1 works from January 25; Step 2 is for February 8 (nb08) and later.
+
 **Rank points** $= 70 \times \left[\, 0.5 + 0.5 \times \dfrac{N - \text{rank}}{N - 1} \,\right]$, where $N$ is the number of people with a valid final submission. First place earns 70, last place earns 35, and every place in between is worth the same step, however close the scores are.
 
 *Example with 100 people:*
@@ -102,27 +104,27 @@ Watch the videos and submit the quiz the night before. Class starts with a quick
 
 | Session | Notebook | What you can finish today |
 |-------------|-------------|--------------------------------------------------------------------------|
-| Mon Jan 25 | nb04 | Join Kaggle, set your code as the team name, run the starter notebook and upload the benchmark. List the features you would want if you priced freight |
+| Mon Jan 25 | nb04 | Join Kaggle, set your code as the team name, run the starter notebook and upload the benchmark. Write the first line of your experiment log. List the features you would want |
 | Wed Jan 27 | nb05 | Use every column, turn the two dates into numbers, and fit Ridge and Lasso |
 | Fri Jan 29 | group work | Final Project first. Then check that your code is your Kaggle team name |
 | Mon Feb 1 | nb06 | Put every step in one pipeline: gaps, scaling, one-hot encoding. Upload an entry that beats the benchmark |
 | Wed Feb 3 | nb07 | Plot your errors against distance, equipment and region. Write down where you miss most |
 | Fri Feb 5 | group work | Final Project first. Then build one ratio or product that those errors suggest |
-| Mon Feb 8 | nb08 | Compare your two best models with `compare_paired` on the same five folds |
+| Mon Feb 8 | nb08 | Step 2 of the starter: compare your best model with the benchmark on the same five folds, with `compare_paired` |
 | Wed Feb 10 | nb09 | Tune the penalty with a grid search, and move your features into the pipeline |
 | Fri Feb 12 | midterm | No competition work |
-| Mon Feb 15 | nb11 | Fit a tree and read its first splits: do they point to a feature you missed? |
-| Wed Feb 17 | nb12 | Try a random forest and its permutation importance. Choose your champion and write its statement |
+| Mon Feb 15 | nb11 | Choose your champion and write its statement. Optional: fit a tree and read its first splits |
+| Wed Feb 17 | nb12 | Finish the statement and the experiment log. Optional: try a random forest |
 | Fri Feb 19 | group work | Restart, Run all, upload, select the entry, submit on Brightspace |
 
-Boosting (nb13) is taught on Mon Feb 22, after this competition closes. You may read ahead and use it, and you do not need it to do well here.
+**Optional, never required:** trees (nb11), random forests (nb12) and boosting (nb13, taught after this competition closes). No notebook point depends on them.
 
 ## Pitfalls
 
-- **Chasing the public leaderboard.** It uses 5,400 loads and shows one number. Your five-fold MAE uses all 12,000 training loads. Trust the folds.
-- **Preparing the data outside the pipeline.** Medians, scaling and encodings must be learned inside each fold, or your score will look better than it is.
+- **Chasing the public leaderboard.** It uses 5,400 loads and shows one number. From nb08 on, your five-fold MAE uses all 12,000 training loads. Trust the folds.
+- **Preparing the data outside the pipeline.** Medians, scaling and encodings must be learned inside the pipeline, or your score will look better than it is.
 - **Using `id` as a feature.** The ids were shuffled.
 - **Uploading a file you cannot rebuild.** Set `random_state=474` everywhere and run the notebook from a fresh session before you select the entry.
 - **Leaving it for the last night.** Entries are capped at 5 a day, and a late entry is not ranked.
-- **Sharing code.** Talk about ideas with anyone in the class, your group included. Do not share code, files or entries: the notebook is your own work, and you may be asked to explain any part of it.
+- **Sharing code.** Talk about ideas with anyone in the class. Do not share code, files or entries: the notebook is your own work, and you may be asked to explain any part of it.
 - **AI tools** are welcome under the course policy. Say in the notebook which one you used and for what.

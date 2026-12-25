@@ -130,14 +130,13 @@ First place earns 40, last place earns 20, and every place in between is worth t
 1. which model you submit;
 2. the evidence, on the same origins as the random walk;
 3. the checks: calibration, and whether a smaller or larger margin changes the choice;
-4. what would change your mind;
-5. what you expect from the live month: the range that holds the middle 80% of your weekly backtest scores, and how often you beat the random walk in a single week.
+4. what would change your mind.
 
 "We could not beat the random walk, so we submit it" is a good statement if your backtest says so. Claiming an edge that your backtest does not show loses these points, even if you finish first.
 
 ### Peer evaluation: 20 points
 
-This part is individual. It comes from the final peer evaluation (Fri Apr 30), which covers the Final Project, the three competitions and Poster-to-Product.
+This part is individual. It comes from the final peer evaluation (Fri Apr 30), which covers the Final Project, Competitions 2 and 3, and Poster-to-Product.
 
 ### Deductions
 

@@ -533,4 +533,9 @@ competitions at 5% each, the same dates, one final submission, rank points in eq
 7. **Working together in Competition 1:** ideas may be shared, code and files may not. A student may be asked to explain
    any part of the notebook.
 8. **Peer Evaluation 2** covers the Final Project, Competitions 2 and 3, and Poster-to-Product.
+9. **Nothing is required before class has presented it.** Everything graded in Competition 1 is presented in class by
+   Wednesday, February 10. The starter notebook has two steps: a validation split from January 25 (nb03 to nb05), and five
+   folds with `compare_paired` from February 8 (nb08). Trees, random forests and boosting are optional, and the starter no
+   longer names `TransformedTargetRegressor`, which no notebook presents. In Competition 3, the champion statement no longer
+   asks for the range of the weekly backtest scores, which nb18 never computes. The experiment log is shown in class on January 25, because no notebook presents it.
 

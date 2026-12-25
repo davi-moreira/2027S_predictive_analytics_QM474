@@ -4,7 +4,7 @@ title: "Classification: Which Pets Will Have a Large Claim?"
 fontsize: "10pt"
 box:
   - {label: Due, value: "**Friday, March 5, 2027, 11:59 PM ET**: one selected entry on Kaggle and one Brightspace submission per team"}
-  - {label: Opens, value: "Monday, February 15, 2027"}
+  - {label: Opens, value: "Monday, February 15, 2027. Kaggle team setup is due Sunday, February 21, 11:59 PM"}
   - {label: Submit, value: "On Brightspace, two files: `NN_c2_notebook.ipynb` and `NN_c2_submission.csv` (group 03: `03_c2_notebook.ipynb`)"}
   - {label: Grading, value: "5% of the course grade: rank 70, notebook 10, peer evaluation 20"}
 ---
@@ -45,20 +45,23 @@ Kaggle scores 30% of the test policies during the competition (the **public** le
 
 | Date | What |
 |------------------------|----------------------------------------------------------------------------|
-| **Mon Feb 15** | The competition opens in class. Join and name your team today |
-| Fri Feb 26, 11:59 PM | Last moment to join, or to add or merge teammates on Kaggle |
+| **Mon Feb 15** | The competition opens in class |
+| **Sun Feb 21, 11:59 PM** | Kaggle team setup due: everyone joined, team named `Group NN` |
+| Fri Feb 26, 11:59 PM | Last moment to add or merge teammates on Kaggle |
 | **Fri Mar 5, 11:59 PM** | Kaggle closes, and the Brightspace submission is due |
 | Fri Mar 12 | Results posted by this day |
 | Fri Apr 30 | Final peer evaluation |
 
 ## Join and name your team
 
-Kaggle builds teams **per competition**, so your Competition 1 team does not carry over.
+Competition 1 was individual. **From here on you compete as a team**: your Final Project group. Your `QM474-NNN` code belongs to Competition 1 only.
 
 1. Open the **Competition 2 invitation link** on Brightspace, click **Join**, and read and accept the rules. Each person does this with their own account.
 2. One person opens the **Team** tab, sets the team name to **`Group NN`** with the leading zero (`Group 03`), and invites the others by Kaggle username. The others accept on the same tab.
 
-Do this **before anyone uploads a file**: merging teams that have already submitted adds up their entries for the day. Your team is your Final Project group.
+Do this **before anyone uploads a file**: merging teams that have already submitted adds up their entries for the day.
+
+**If a teammate leaves the course,** your team goes on with the members it has. If only one or two of you remain, tell Professor Moreira, who may merge you with another team before team changes close on February 26.
 
 ## One final submission
 
@@ -99,9 +102,9 @@ Watch the videos and submit the quiz the night before. Class starts with a quick
 
 | Session | Notebook | What your team can finish today |
 |-------------|-------------|--------------------------------------------------------------------------|
-| Mon Feb 15 | nb11 | Join Kaggle, name the team, run the starter notebook and upload the benchmark. Then fit a shallow tree and read its first splits |
+| Mon Feb 15 | nb11 | Join, form your team, run the starter notebook and upload the benchmark. Then fit a shallow tree and read its first splits |
 | Wed Feb 17 | nb12 | Use every column in one pipeline and try a random forest. Upload an entry that beats the benchmark |
-| Fri Feb 19 | group work | Competition 1 is due tonight, so finish it first |
+| Fri Feb 19 | group work | Competition 1 is due tonight, so finish it first. Then check that all of you are on the Kaggle team (due Sunday) |
 | Mon Feb 22 | nb13 | Fit a boosting model and compare it with your forest on the same five folds, with `compare_paired` |
 | Wed Feb 24 | nb14 | Build two or three features from pairs of columns, inside the pipeline. Keep the ones the folds support |
 | Fri Feb 26 | group work | Final Project first. Then start a randomized search. Kaggle team changes close tonight |

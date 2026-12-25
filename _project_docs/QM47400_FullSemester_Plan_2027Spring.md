@@ -32,7 +32,7 @@ own repo until Dec 11, 2026.
 | Milestone instructions | **PDFs** (as in HONR 464), one per milestone, in simple narrative and plain wording — not long Brightspace pages. Brightspace carries the PDF as an attachment and **nothing in the assignment body** (Davi, 2026-11-24); external forms are link attachments. |
 
 Weights (changed 2026-12-22, Decisions 21 and 22): **Attendance 3%** · Participation 5% · **Quizzes 7%** · Midterm 20% · three
-Course Case Competitions, 5% each (peer evaluation 20% of each) · Final Project 35% (peer evaluation 20% of it) · Poster-to-Product 15%.
+Course Case Competitions, 5% each (Competition 1 individual, Competitions 2 and 3 in teams with peer evaluation 20% of each; Decision 23) · Final Project 35% (peer evaluation 20% of it) · Poster-to-Product 15%.
 (Fall, Decision 13: Attendance 1%, Quizzes 15%.)
 
 ## 2. Calendar (Purdue Registrar, verified 2026-10-27)
@@ -181,4 +181,5 @@ Decision 16); M06/M08/M09 placeholders D4, D3/R1, R12, R7 resolved with the defa
 | 2 | **Three Kaggle competitions instead of one, 5% each:** Regression (Jan 25 – Feb 19), Classification (Feb 15 – Mar 5), S&P 500 Forecast (Mar 3 – Mar 26); one final submission per competition; rank-based grading in equal steps | Decision 22; `COMPETITIONS` in `scripts/build_2027S_calendar.py`; `_course_case_competition/2027S/` |
 | 3 | **Class is a lab:** videos and quiz before class (quiz due 11:59 PM the night before), quick walk-through, team time on the open competition | `quiz_due()` and `lab_line()` in the calendar script; syllabus section "How Class Works" |
 | 4 | **The new DSB grading policy (20-3, effective Jan 1, 2027), exactly as approved:** mean GPA 3.3 expected, standard letter scale, no curving down | Syllabus section "Grading Policy" |
+| 2b | **Competition 1 is individual** (2026-12-25): rank 70, notebook 30, private leaderboard codes; teams start in Competition 2, Kaggle team setup Sun Feb 21; project groups provisional until Jan 25 | Decision 23; `TEAM_SETUP` in the calendar script; `_course_case_competition/2027S/c1_regression/` |
 | 5 | Course surveys and peer evaluations run in Qualtrics | `_adm/_brightspace/2027S/qualtrics/`, `_participation/2027S/` |

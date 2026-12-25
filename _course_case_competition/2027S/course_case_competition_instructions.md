@@ -18,7 +18,7 @@ box:
 
 Your team forecasts the **S&P 500** from the close of Thursday, March 25, for the next trading day and for one, two, three and four weeks ahead. You submit a **range**, not one number: five quantiles for each horizon. Then the real market scores you, from Monday, March 29 to Friday, April 23, 2027.
 
-This is the last of the three competitions, each worth 5% of the course grade. Your team is the same as in the Final Project and in Competitions 1 and 2. There are two rounds:
+This is the last of the three competitions, each worth 5% of the course grade. Your team is your Final Project group, the same as in Competition 2. There are two rounds:
 
 - **Practice round (Kaggle, not graded by score).** You forecast 26 past Thursdays to test your code and your file format.
 - **Live round (Brightspace, graded).** Your team makes **one final submission**. Kaggle cannot score a month that has not happened yet, so I score it with the same published code.
@@ -82,7 +82,7 @@ If the market closes unexpectedly, the later dates move by the same number of tr
 ## Practice round on Kaggle
 
 1. Open the invitation link on Brightspace, choose **Join**, and accept the rules. Every member of the team does this.
-2. **Form the same team again.** Kaggle does not carry teams over from Competitions 1 and 2. Do it before anyone uploads: one member opens the **Team** tab, sets the name to `Group NN` with the leading zero (for example `Group 03`), and invites the others, who accept there.
+2. **Form the same team again.** Kaggle does not carry teams over from Competition 2. Do it before anyone uploads: one member opens the **Team** tab, sets the name to `Group NN` with the leading zero (for example `Group 03`), and invites the others, who accept there.
 3. Get `practice_origins.csv` and `sample_submission.csv` from the **Data** tab. Forecast each origin only from prices up to that origin's close. nb18's `make_practice_file` writes the file.
 4. Upload it. Your team can make up to 5 practice entries a day. You need **at least one valid entry by Thu Mar 25, 11:59 PM**.
 

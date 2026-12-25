@@ -135,7 +135,7 @@ team-setup date: teams form `Group NN` again in class on Mar 3.
 > This is the practice round of Course Case Competition 3 in QM 47400, Spring 2027. The score here is not part of your
 > grade: use it to test your walk-forward code and your file format. The graded live forecast, from the close of
 > Thu Mar 25, 2027, is one submission per team on Brightspace. Your team is your Final Project group, with the same name
-> as in Competitions 1 and 2: `Group NN`.
+> as in Competition 2: `Group NN`.
 
 **Overview: Evaluation**
 

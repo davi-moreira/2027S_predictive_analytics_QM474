@@ -74,6 +74,8 @@ As in the course from notebook 08 on: one 80/20 train/test split; all modeling o
 
 ## Good to know
 
+- **Your group is provisional until Monday, January 25,** because people still join and leave the course until then. It becomes final with the Group Contract (M00, Sunday, February 7). If a teammate leaves later, your group goes on with the members it has, and Professor Moreira may merge a group of one or two with another group.
+- **The same group is your team in Course Case Competitions 2 and 3.** Competition 1 is individual.
 - **The conference may not fall at our class time:** tell your other instructors early about any conflict. No class on Wednesday, April 14.
 - **No poster draft, no conference:** a group that does not submit the poster first draft (M09, Sunday, March 28) is not allowed to present at the conference and earns no credit for the conference presentation.
 - **Two peer evaluations:** the midpoint one (Sunday, March 7) counts for completion and exists to catch team problems early; Professor Moreira meets with any team whose evaluations raise a concern. The final one (Friday, April 30) is graded.

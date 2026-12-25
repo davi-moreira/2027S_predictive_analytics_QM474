@@ -17,7 +17,7 @@ box:
 
 This milestone gets your group working as a team before the technical work starts, and it has two parts.
 
-The first is your **group contract**. Predictive analytics projects fail more often because a team stops communicating than because the code breaks. Writing down how you will communicate, split the work, make decisions and handle a teammate who goes quiet takes twenty minutes now and can save the project later. It is also the document Professor Moreira refers back to if a dispute about contributions comes up, so the version you submit is the one that counts.
+The first is your **group contract**. Predictive analytics projects fail more often because a team stops communicating than because the code breaks. Writing down how you will communicate, split the work, make decisions and handle a teammate who goes quiet takes twenty minutes now and can save the project later. It is also the document Professor Moreira refers back to if a dispute about contributions comes up, so the version you submit is the one that counts. The groups are provisional until Monday, January 25, while people still join and leave the course; **this contract makes your group final**. If a teammate leaves the course later, your group goes on with the members it has, and Professor Moreira may merge a group of one or two with another group.
 
 The second is asking for your **Round 01 meetings**, one with the TA and one with Professor Moreira. These meetings test your prediction problem, your data and your modeling plan early, while changing direction is still cheap.
 

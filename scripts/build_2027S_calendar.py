@@ -36,6 +36,10 @@ How the calendar was built (plan: _project_docs/QM47400_FullSemester_Plan_2027Sp
     Class meetings run as a lab: the videos are watched and the notebook's quiz is submitted BEFORE class
     (quiz due 11:59 PM the night before the class; it opens a week before, never before Jan 6). This replaces
     Fall's quiz rule above. The Kaggle team setup moves to Sun Jan 31.
+  * Davi, 2026-12-25 (Decision 23): Competition 1 is individual (rank 70, notebook 30, no peer evaluation; leaderboard
+    name = a private code, QM474-NNN). Sun Jan 31 becomes the day to join Kaggle, alone; the Kaggle team setup
+    (`Group NN`) belongs to Competition 2 and is due Sun Feb 21. Project groups are provisional until Mon Jan 25 and
+    final with the Group Contract (M00). The final peer evaluation covers Competitions 2 and 3 only.
 Usage:  python3 scripts/build_2027S_calendar.py
 """
 from __future__ import annotations
@@ -80,8 +84,10 @@ COMPETITIONS = [
     (2, "Classification", D(2027, 2, 15), D(2027, 3, 5), "final submission: notebook and submission file"),
     (3, "S&P 500 Forecast", D(2027, 3, 3), D(2027, 3, 26), "live forecast and method notebook"),
 ]
-COMP_GRADING = {1: "5%: rank 70 · notebook 10 · peer evaluation 20", 2: "5%: rank 70 · notebook 10 · peer evaluation 20",
+COMP_GRADING = {1: "5%: rank 70 · notebook 30 (individual)", 2: "5%: rank 70 · notebook 10 · peer evaluation 20",
                 3: "5%: rank 40 · method notebook 40 · peer evaluation 20"}
+
+TEAM_SETUP = D(2027, 2, 21)                # Competition 2: Kaggle teams formed and named (Decision 23)
 
 
 def open_competitions(d):
@@ -103,7 +109,7 @@ def lab_line(d):
         return ""
     if not open_:
         return "<br>*Lab: quick walk-through, your questions, exercises in teams.*"
-    return (f"<br>*Lab: quick walk-through, your questions, team time on Competition{'s' if len(open_) > 1 else ''} "
+    return (f"<br>*Lab: quick walk-through, your questions, work time on Competition{'s' if len(open_) > 1 else ''} "
             f"{' and '.join(map(str, open_))}.*")
 
 
@@ -174,7 +180,7 @@ for d, topic, nb, kind in SESSIONS:
 add("Participation", "Final Project and Course Competition [Group Check-in]", D(2027, 1, 13), D(2027, 1, 15), T, "completion")
 add("Participation", "Syllabus Quiz", D(2027, 1, 11), D(2027, 1, 17), T, "completion")
 add("Participation", "Students Profile Survey", D(2027, 1, 11), D(2027, 1, 17), T, "completion")
-add("Participation", "Course Case Competitions: Kaggle Team Setup (`Group NN`)", D(2027, 1, 25), D(2027, 1, 31), T, "completion")
+add("Participation", "Course Case Competition 1: Join Kaggle with Your Code (individual)", D(2027, 1, 25), D(2027, 1, 31), T, "completion")
 add("Participation", "Midterm Feedback", D(2027, 2, 15), D(2027, 2, 17), T, "completion")
 add("Participation", "Reflection Survey", D(2027, 4, 26), D(2027, 4, 30), T, "completion")
 
@@ -200,7 +206,7 @@ for code, title, o, due, g in MS:
 add("Final Project", "Peer Review Submission", D(2027, 4, 4), D(2027, 4, 11), T, "10% of the project")
 add("Final Project", "Conference Poster Presentation — Spring Undergraduate Research Conference (required)", D(2027, 4, 13), D(2027, 4, 13), "in person", "20% of the project")
 add("Peer Evaluation", "Peer Evaluation 1 (midpoint, formative): Final Project team", D(2027, 3, 1), D(2027, 3, 7), T, "completion (formative)")
-add("Peer Evaluation", "Peer Evaluation 2 (final): Final Project, Course Case Competitions and Poster-to-Product", D(2027, 4, 26), D(2027, 4, 30), T, "20% of each")
+add("Peer Evaluation", "Peer Evaluation 2 (final): Final Project, Competitions 2 and 3, and Poster-to-Product", D(2027, 4, 26), D(2027, 4, 30), T, "20% of each")
 add("Attendance", "Attendance — iClicker check-in at every in-person class meeting (synced to Brightspace)", D(2027, 1, 11), D(2027, 4, 30), "in class", "3%, all or nothing at an 85% rate")
 add("Midterm", "Midterm Exam — in class, on paper, closed book, no AI tools; covers NB00–NB09", D(2027, 2, 12), D(2027, 2, 12), "in class", "20%")
 for n, name, o, due, what in COMPETITIONS:
@@ -229,8 +235,10 @@ KEY = [  # dated facts that are not gradebook items: (date, text)
     (D(2027, 1, 24), "Honors contract: H1 honors question memo due (11:59 PM); check-in with Professor Moreira the week of Jan 25."),
     (D(2027, 2, 1), "Honors: John Martinson Honors College scholarly-project proposals due (spring deadline)."),
     (D(2027, 2, 5), "Midterm accommodations: book your Purdue Testing Services seat by today (7 days ahead)."),
-    (D(2027, 1, 25), "Course Case Competition 1 (Regression, Kaggle, teams) opens."),
+    (D(2027, 1, 25), "Course Case Competition 1 (Regression, Kaggle, individual) opens."),
+    (D(2027, 1, 25), "Final Project groups are provisional until today; they become final with the Group Contract (Milestone 00)."),
     (D(2027, 2, 15), "Course Case Competition 2 (Classification, Kaggle, teams) opens."),
+    (TEAM_SETUP, "Course Case Competition 2: Kaggle team setup (`Group NN`) — Due."),
     (D(2027, 3, 3), "Course Case Competition 3 (S&P 500 Forecast, Kaggle, teams) opens in class with nb18."),
     (D(2027, 3, 10), "Virtual work session — no in-person meeting (Mar 10 and Mar 12)."),
     (D(2027, 3, 25), "Course Case Competition 3: the Kaggle practice round closes (11:59 PM); your live forecast uses data through today's close."),
@@ -291,6 +299,8 @@ def schedule_rows():
                 notes.append(f"**COMPETITION {n} ({name.upper()}) OPENS**")
         if kind == "virtual":
             notes.append("**VIRTUAL**")
+        if d <= TEAM_SETUP < nxt:
+            notes.append(f"Competition 2: Kaggle team setup (`Group NN`) — due {FMT(TEAM_SETUP)}")
         notes += due_between(d, nxt)
         date_txt = f"**{FMT(d)}**" if kind == "conf" else FMT(d)
         rows.append(f"| {week(d)} | {date_txt} | {topic_txt} | {nb_txt} | {'<br>'.join(notes)} |")

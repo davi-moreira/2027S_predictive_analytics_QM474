@@ -26,7 +26,7 @@
 - **2026-12-22 (Davi, Decision 22):** three competitions instead of one, 5% of the course grade each, one final
   submission per competition, and a stricter grade by position in the ranking. For Competition 3: rank 40 +
   notebook 40 + peer evaluation 20; the forecast memo became a short **champion statement** inside the notebook;
-  the Brightspace submission has two files; the Kaggle team name `Group NN` carries over from Competition 1.
+  the Brightspace submission has two files; the Kaggle team name `Group NN` is the same as in Competition 2.
   This settles the old open item on the rank weight: 40 points by the shared formula (§7).
 
 ## 2. Calendar (all times Eastern)
@@ -34,7 +34,7 @@
 | Date | Event | Notes |
 |---|---|---|
 | Sat Feb 27 – Tue Mar 2 | Launch build of the practice files (§8) | Needs the close of Fri Feb 26 |
-| Wed Mar 3 | Kickoff (nb18); Kaggle practice round opens | Davi launches the practice competition before class. Teams join and form the same `Group NN` team again: Kaggle does not carry teams over from one competition to the next. (The graded Kaggle team setup was Competition 1's, due Sun Jan 31.) |
+| Wed Mar 3 | Kickoff (nb18); Kaggle practice round opens | Davi launches the practice competition before class. Teams join and form the same `Group NN` team again: Kaggle does not carry teams over from one competition to the next. (Teams start in Competition 2, with setup due Sun Feb 21; Competition 1 is individual, Decision 23.) |
 | Wed Mar 10, Fri Mar 12 | Virtual work sessions | Competition + final project |
 | Mar 15–20 | Spring break | |
 | Thu Mar 25, 11:59 PM | Practice round closes; team merges close too | 2027-03-26 03:59 UTC (EDT is UTC−4) |

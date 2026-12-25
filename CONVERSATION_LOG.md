@@ -329,3 +329,12 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **Left:** nb18's code is being revised for the three competitions; run the new version in Colab after it is published.
 
 - **2026-12-22 (evening), tracker #19 closed:** with the three-competition update published (c704cf8, 8d7d721), the new nb18 and the Competition 1 and 2 starter notebooks ran in Colab with 0 errors (20 s, 13 s, about 20 s). Davi decided to keep nb12 at 19 minutes.
+
+---
+
+## 2026-12-25 — Competition 1 becomes individual (Decision 23)
+
+- **Decision 23 (Davi):** Course Case Competition 1 (Regression) is individual: rank 70, notebook 30 (clean 12, evidence 12, decision 6), no peer evaluation, private leaderboard codes (`QM474-NNN`). Competitions 2 and 3 stay team competitions with the same grading. Dates and weights do not change.
+- **Dates:** Sun Jan 31 is now the day each student has joined Kaggle; the Kaggle team setup moves to Sun Feb 21, for Competition 2.
+- **Groups:** provisional until Mon Jan 25, final with the Group Contract (Sun Feb 7); the syllabus says what happens when a teammate leaves.
+- **Updated:** calendar script and its outputs, website and Word syllabus, README, the three competition instructions, the Competition 1 starter notebook, Final Project overview, Milestone 00 and Peer Evaluation 2 PDFs, nb00, nb05 and nb18 (one or two sentences each), announcements drafts, CLAUDE.md.

@@ -8,9 +8,9 @@ box:
   - label: Opens
     value: "Monday, April 26, 2027"
   - label: Submit
-    value: "The form linked on this assignment, individually, signed in with your Purdue login (no file). One submission covers the Final Project, the three Course Case Competitions and Poster-to-Product"
+    value: "The form linked on this assignment, individually, signed in with your Purdue login (no file). One submission covers the Final Project, the two team competitions (Competitions 2 and 3) and Poster-to-Product"
   - label: Grading
-    value: "20% of your Final Project grade, 20% of the grade of each Course Case Competition, and 20% of your Poster-to-Product grade"
+    value: "20% of your Final Project grade, 20% of your grade in Competition 2 and in Competition 3, and 20% of your Poster-to-Product grade"
 ---
 
 ## What this milestone is for
@@ -21,11 +21,11 @@ Peer *evaluation* is not peer *review*. Peer review (due Sunday, April 11) was y
 
 ## What to do
 
-Open the form from the link attached to this assignment and evaluate **every other member of your group**. Have each teammate's full name and Purdue email ready (your group page on Brightspace shows them). There is no self-evaluation. For each teammate, write two short comments, then give five ratings from 1 to 5 for **each of the three pieces of work**: the Final Project, the Course Case Competitions, and Poster-to-Product.
+Open the form from the link attached to this assignment and evaluate **every other member of your group**. Have each teammate's full name and Purdue email ready (your group page on Brightspace shows them). There is no self-evaluation. For each teammate, write two short comments, then give five ratings from 1 to 5 for **each of the three pieces of work**: the Final Project, the two team competitions (Competitions 2 and 3), and Poster-to-Product. Competition 1 was individual, so it is not part of this evaluation.
 
 | Dimension | What it measures |
 |---|---|
-| Commitment | Showed up, engaged with the work, and stayed involved through the project, the competitions and the sprint, not only at deadlines. |
+| Commitment | Showed up, engaged with the work, and stayed involved through the project, the team competitions and the sprint, not only at deadlines. |
 | Technical contribution | Contributed real substance to the analysis: data work, modeling, evaluation, or the technical writing that depends on them. |
 | Communication | Replied within the group's agreed time, kept others informed, and raised problems early rather than silently. |
 | Dependability | Delivered what they committed to, by when they committed to it. |

@@ -67,7 +67,7 @@ By the conclusion of this course, students will be able to:
 Class time is for working, not for listening to a lecture. Every notebook session follows the same three steps.
 
 1.  **Before class:** watch the notebook's lecture videos and submit its quiz by **11:59 PM the night before**. Each quiz opens about a week earlier.
-2.  **In class:** we walk through the main ideas quickly, you ask your questions, and your team works on the exercises and on the open competition while your instructor and the TAs go from team to team. Bring a laptop.
+2.  **In class:** we walk through the main ideas quickly, you ask your questions, and you work on the exercises with your team and on the open competition while your instructor and the TAs go from team to team. Bring a laptop.
 3.  **After class:** submit the notebook's PAUSE-AND-DO exercises by 11:59 PM that day.
 
 Group-work sessions are for the final project and the open competition. If you have not watched the videos, you cannot use the class time well, and your team will feel it.
@@ -81,7 +81,7 @@ This course follows the Daniels School of Business policy on **Undergraduate Gra
 -   **What your grade means.** Your letter grade reflects your demonstrated achievement of the learning outcomes stated in this syllabus.
 -   **Expected class average.** The School expects a mean GPA of 3.0 in its core courses and **3.3 in all other undergraduate courses**. QM 47400 is not one of the core courses, so 3.3 applies here. In the words of the policy, "there is no forced curve, and the grade distribution is flexible."
 -   **Letter grades.** Your final percentage is the weighted average of the table below plus any extra credit described in this syllabus, and it sets your letter: **A (90–100), B (80–89), C (70–79), D (60–69), F (below 60)**. Plus and minus grades fall inside these ranges. Your grade will **not be curved down** below this scale to reach a target average.
--   **Rigor comes from the work itself.** The policy asks for assessments demanding enough to show real differences in performance. That is why the competitions are graded by your team's position in the ranking, and why scores are not adjusted at the end.
+-   **Rigor comes from the work itself.** The policy asks for assessments demanding enough to show real differences in performance. That is why the competitions are graded by position in the ranking, and why scores are not adjusted at the end.
 -   **Graded feedback.** You receive graded feedback at least twice during the semester: once by Week 9 and again at least one week before final exams begin. Your running grade is on Brightspace.
 
 ### Assessment Weights
@@ -131,35 +131,40 @@ Only under exceptional circumstances, when legitimate and verifiable reasons are
 
 ### Course Case Competitions — Kaggle (15%: three competitions, 5% each)
 
-Your team competes three times on Kaggle, once for each kind of prediction problem in the course. Teams are the Final Project groups, both sections compete on the same leaderboard, and your Kaggle team name is always `Group NN` (for example, `Group 03`). The Kaggle team setup is due **Sunday, January 31**.
+You compete three times on Kaggle, once for each kind of prediction problem in the course. **Competition 1 is individual**, so that you do every step of the work yourself once. **Competitions 2 and 3 are team competitions**, and your team is your Final Project group. Both sections compete on the same leaderboard.
 
-| Competition | You predict | Opens | Final submission (11:59 PM ET) | Weight |
-|-------------|-------------|-------|--------------------------------|-------:|
-| **1. Regression** | a number | Mon, January 25 | **Fri, February 19** | 5% |
-| **2. Classification** | a yes/no outcome | Mon, February 15 | **Fri, March 5** | 5% |
-| **3. S&P 500 Forecast** | the range of the index over the next four weeks | Wed, March 3 | **Fri, March 26** | 5% |
+-   **Competition 1:** join on Kaggle by **Sunday, January 31**. Your name on the leaderboard is a code that you receive privately on Brightspace (for example, `QM474-017`), so the leaderboard shows codes, not names.
+-   **Competitions 2 and 3:** your Kaggle team name is `Group NN` (for example, `Group 03`). The team setup for Competition 2 is due **Sunday, February 21**.
 
-**One submission per competition.** During a competition your team can upload up to five practice entries a day to see where you stand. Before the deadline you select **one** final entry, and only that one is ranked. On Brightspace your team makes one submission: the notebook that produced the final entry, and the entry itself. In Competition 3 the Kaggle leaderboard is a practice round on past weeks, and your one submission is the live forecast: five quantiles of the S&P 500 return at five horizons, made from the close of Thursday, March 25 and scored on the real market from March 29 to April 23.
+| Competition | You predict | Who | Opens | Final submission (11:59 PM ET) | Weight |
+|-------------|-------------|------|-------|--------------------------------|-------:|
+| **1. Regression** | a number | individual | Mon, January 25 | **Fri, February 19** | 5% |
+| **2. Classification** | a yes/no outcome | team | Mon, February 15 | **Fri, March 5** | 5% |
+| **3. S&P 500 Forecast** | the range of the index over the next four weeks | team | Wed, March 3 | **Fri, March 26** | 5% |
+
+**One submission per competition.** During a competition you can upload up to five practice entries a day (five per team in Competitions 2 and 3) to see where you stand. Before the deadline you select **one** final entry, and only that one is ranked. On Brightspace you make one submission, or one per team in Competitions 2 and 3: the notebook that produced the final entry, and the entry itself. In Competition 3 the Kaggle leaderboard is a practice round on past weeks, and your one submission is the live forecast: five quantiles of the S&P 500 return at five horizons, made from the close of Thursday, March 25 and scored on the real market from March 29 to April 23.
 
 **How each competition is graded (100 points).**
 
-| Part | Competitions 1 and 2 | Competition 3 |
-|------|---------------------:|--------------:|
-| Your team's position in the final ranking | 70 | 40 |
-| Notebook | 10 | 40 |
-| Peer evaluation (final peer evaluation, individual) | 20 | 20 |
+| Part | Competition 1 (individual) | Competition 2 (team) | Competition 3 (team) |
+|------|------------:|------------:|------------:|
+| Position in the final ranking | 70 | 70 | 40 |
+| Notebook | 30 | 10 | 40 |
+| Peer evaluation (your teammates' ratings, from the final peer evaluation) | none | 20 | 20 |
 
 **Your position decides the ranking points, even when scores are close.** First place earns all the ranking points, last place earns half of them, and every position in between is worth the same step:
 
-> ranking points = maximum points × [0.5 + 0.5 × (N − position) / (N − 1)], where N is the number of ranked teams.
+> ranking points = maximum points × [0.5 + 0.5 × (N − position) / (N − 1)], where N is the number of people (Competition 1) or teams (Competitions 2 and 3) in the ranking.
 
-For example, with 26 teams and 70 points, first place earns 70, tenth place 57.4, and last place 35.
+For example, with 70 points and 26 teams, first place earns 70, tenth place 57.4, and last place 35. With 100 people, each position is worth about a third of a point.
 
 -   The ranking uses the full-precision score on the private data. Only an exact tie shares a position. There is no adjustment for scores that are almost the same.
--   In Competitions 1 and 2, a team that does not beat the published benchmark earns half of the ranking points, whatever its position.
--   A team with no valid final submission by the deadline earns no ranking points.
+-   In Competitions 1 and 2, an entry that does not beat the published benchmark earns half of the ranking points, whatever its position.
+-   Without a valid final submission by the deadline, there are no ranking points.
 -   Your notebook must reproduce your final entry from a fresh **Run all** in Colab. If it does not, the ranking points are lost.
--   Files not named as instructed: −10 points. Kaggle team name other than `Group NN` at the deadline: −10 points.
+-   Files not named as instructed: −10 points. Kaggle team name other than your code (Competition 1) or `Group NN` (Competitions 2 and 3) at the deadline: −10 points.
+
+**Competition 1 is your own work.** You may talk about ideas with anyone in the class. You may not share code or files, and you may be asked to explain any part of your notebook.
 
 Competition 3 gives fewer points to the ranking because one month of the stock market has a lot of luck in it. There, more of the grade is in your method: a walk-forward backtest, an honest comparison with the random walk, and calibrated ranges. You download the market data yourself and must not redistribute it. Full instructions for each competition are on Brightspace.
 
@@ -168,10 +173,12 @@ Competition 3 gives fewer points to the ranking because one month of the stock m
 In groups, students will complete a practical predictive analytics project culminating in a poster presentation at the Undergraduate Research Conference. This edition presents at the **Spring Undergraduate Research Conference poster session on Tuesday, April 13, 2027 — required for every student**. Each milestone's instructions come as a short PDF on the course Brightspace page. A comprehensive set of project guidelines will be provided, and the assessment structure will adhere to the following criteria:
 
 1.  **Milestone Deliverables (30%):** Students will submit incremental project components on specific due dates. These deliverables allow for early feedback and ensure steady progress throughout the semester. Grades will reflect each milestone's clarity, completeness, and timely submission.
-2.  **Peer Evaluation (20%):** To encourage accountability and productive teamwork, students will evaluate their peers' contributions twice. The **midpoint peer evaluation** (Sunday, March 7) is formative: it counts for completion only, and its purpose is to catch problems early — I meet with any team whose evaluations raise a concern, while there is still time to fix it. The **final peer evaluation** (Friday, April 30) carries this 20%, and also the 20% peer-evaluation share of each Course Case Competition and of Poster-to-Product. These assessments help ensure balanced participation and measure collaborative effectiveness.
+2.  **Peer Evaluation (20%):** To encourage accountability and productive teamwork, students will evaluate their peers' contributions twice. The **midpoint peer evaluation** (Sunday, March 7) is formative: it counts for completion only, and its purpose is to catch problems early — I meet with any team whose evaluations raise a concern, while there is still time to fix it. The **final peer evaluation** (Friday, April 30) carries this 20%, and also the 20% peer-evaluation share of the two team competitions (Competitions 2 and 3) and of Poster-to-Product. These assessments help ensure balanced participation and measure collaborative effectiveness.
 3.  **Peer Review (10%):** Each group will review and provide constructive feedback on other teams' posters. This process encourages engagement, enhances critical analysis skills, and promotes a culture of constructive critique.
 4.  **Poster Presentation at the Purdue Undergraduate Research Conference (20%):** A poster template and assessment rubric will be shared, and you are encouraged to review previous award-winning student posters for inspiration. Your final posters must be submitted by the due date indicated in the syllabus, after which they will be printed and distributed during a dedicated Poster Presentation Preparation class. Additional details on the conference can be found at <https://www.purdue.edu/undergrad-research/conferences/index.php>{target="_blank"}. As the event may not coincide with our regular class time, please communicate with your other course instructors in advance regarding potential scheduling conflicts. If any issues arise, please let me know. We will not hold our usual class immediately following the Poster Presentation, allowing you time to rest and catch up on other coursework. Consult the course schedule for further details.
 5.  **Instructor/TA Evaluation (20%):** After the Undergraduate Research Conference your instructor and the TA will evaluate your final submission based on a rubric that will be shared.
+
+**Your group.** Groups of four are assigned at random. They are **provisional until Monday, January 25**, because people still join and leave the course until then, and they become final with the Group Contract (Milestone 00, due Sunday, February 7). The same group is your team in Competitions 2 and 3. If a teammate leaves the course after that, your group goes on with the members it has. If only one or two of you remain, I may merge you with another group, before the last day to change Kaggle teams when a competition is open.
 
 **Meetings with the instructor and TAs — a presentation every time.** Your group meets with a TA and then with me in two rounds (Round 01 in February, Round 02 in March and early April). **At every meeting, your group presents a short project presentation** — about five slides and five minutes: the stakeholder and the decision, the data, what you did since the last meeting, your current results, and the questions you want help with. Upload the slides to Brightspace before the meeting; the round's confirmation milestone (Milestone 04 for Round 01, Milestone 13 for Round 02) collects them, and a meeting held without a presentation does not count.
 

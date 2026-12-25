@@ -510,3 +510,27 @@ design of Decision 18 (quantiles, scaled pinball loss, random-walk benchmark, li
    exactly: expected mean GPA 3.3 for this course, no forced curve, letter grades on the standard scale with no curving
    down, and graded feedback at least twice in the term. The Fall practice of curving final percentages ends.
 
+## Decision 23: Competition 1 Is Individual; Groups Are Provisional Until January 25 (2026-12-25)
+
+**Decision (Davi, 2026-12-25).** Changes items 1 and 3 of Decision 22. Everything else in Decision 22 stands: three
+competitions at 5% each, the same dates, one final submission, rank points in equal steps.
+
+1. **Competition 1 (Regression) is individual.** Each student does the whole workflow alone once, before the team
+   competitions. It also opens while people still join and leave the course, when teams are least stable.
+2. **Competition 1 grading: rank 70, notebook 30, no peer evaluation.** The 30 notebook points are 12 for a clean notebook
+   (Run all works, every step inside a Pipeline), 12 for evidence (five folds, `compare_paired`, margin declared first)
+   and 6 for the champion statement, the experiment log and the AI-use note. Each part earns full, half or zero, and a
+   script checks what can be checked by running the notebook. N in the rank formula is the number of ranked people.
+3. **Leaderboard names in Competition 1 are private codes** (`QM474-NNN`), assigned at random and sent to each student in
+   the Brightspace gradebook. No real names on the leaderboard. Files are `NNN_c1_notebook.ipynb` and
+   `NNN_c1_submission.csv`. The list that links codes to people never enters this repository.
+4. **Sunday, January 31:** each student has joined Competition 1 on Kaggle (completion item in Participation).
+5. **Teams start in Competition 2.** The Kaggle team setup (`Group NN`) is due Sunday, February 21; the last day to change
+   a Competition 2 team stays Friday, February 26. Competitions 2 and 3 keep their grading (70/10/20 and 40/40/20).
+6. **Final Project groups** are provisional until Monday, January 25, and final with the Group Contract (Milestone 00,
+   Sunday, February 7). If a teammate leaves later, the group goes on with the members it has; a group of one or two may be
+   merged with another before the open competition's last day for Kaggle team changes.
+7. **Working together in Competition 1:** ideas may be shared, code and files may not. A student may be asked to explain
+   any part of the notebook.
+8. **Peer Evaluation 2** covers the Final Project, Competitions 2 and 3, and Poster-to-Product.
+

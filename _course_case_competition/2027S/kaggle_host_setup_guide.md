@@ -5,8 +5,10 @@ rescoring needs Kaggle Support (reference §5), so the live round is scored with
 facts are from [Kaggle's Competitions Setup page](https://www.kaggle.com/docs/competitions-setup) (read again
 2026-12-22); button labels may differ slightly.
 
-**Status of the draft:** not created yet. On 2026-12-22 Chrome was signed out of Kaggle. After you sign in, steps 2, 3, 5 and 6
-can be done any day; steps 1, 4 and 7 wait for the launch build.
+**Status of the draft (2026-12-22): created, private, not launched.**
+[Open the draft](https://www.kaggle.com/competitions/spring-2027-qm-47400-case-competition-3-sp500). Every field below was read
+back in Kaggle after saving, and the launch checklist shows 7 of 10. Steps 2, 3, 5 and 6 are done. The three open items
+(Upload Dataset, Setup Solution, Make Sandbox Submission) need the launch build: steps 1, 4 and 7.
 
 | When | Step |
 |---|---|
@@ -59,53 +61,70 @@ the data are not there yet). It writes to `_adm/_competitions/2027S/c3_sp500/bui
 
 | File | Goes to |
 |---|---|
-| `practice/solution.csv` | Kaggle **Host › Evaluation Metric** (hidden answer key) |
+| `practice/solution.csv` | Kaggle **Settings › Evaluation Metric › Solution File** (hidden answer key) |
 | `practice/sample_submission.csv` | Kaggle **sample submission** (it is the random-walk benchmark) and the Data tab |
 | `practice/practice_origins.csv` | Kaggle **Data** tab (origins, horizons, target dates; no index values) |
 | `live/live_template.csv`, `live/live_calendar.csv` | Brightspace (the live file teams fill) |
 
-## 2. Custom metric notebook
+## 2. Custom metric notebook (done 2026-12-22)
 
-1. Open the metric template, [metric_template](https://www.kaggle.com/code/metric/metric-template), and choose **Copy & Edit**, or create a new metric from **Host › Evaluation Metric**.
-2. Replace the code with the full contents of `_course_case_competition/2027S/scripts/sp500_scoring.py`. The function `score(solution, submission, row_id_column_name)` already has the annotations Kaggle requires, and `ParticipantVisibleError` shows teams what is wrong with their file.
-3. Title: `QM474 S&P 500 scaled pinball loss`. **Save Version** and wait until Kaggle marks it valid (Python only, no internet, 30 minutes per scoring).
+The private metric is [QM474 S&P 500 scaled pinball loss](https://www.kaggle.com/code/davimoreira/qm474-s-p-500-scaled-pinball-loss).
+Version 2 passed Kaggle's validation and is attached to the draft, with **Lower score is better**. If you change
+`scripts/sp500_scoring.py`, or need to build the metric again:
 
-## 3. Create the competition
+1. **Settings › Evaluation Metric › Change Metric › Create a new metric** (or open the metric above and choose Edit). Do not use Copy & Edit on Kaggle's template: that makes an ordinary notebook, which cannot be selected as a metric.
+2. Replace the code with the full contents of `_course_case_competition/2027S/scripts/sp500_scoring.py`, in one cell. **File › Import Notebook** also works, but the `.ipynb` must carry Python `language_info` metadata; without it validation fails with "Did not find metric.py in the output". `_adm/_competitions/2027S/c3_sp500/kaggle_metric_notebook.ipynb` has it.
+3. In the side panel: category Regression, **Higher score is better: off** (Kaggle's default is on), Pass Complete Submission: off. Save.
+4. **Save & Validate.** The run and the validation are two steps. Wait until the notebook page reads *Validation Succeeded (eligible for use as a metric)*, about two minutes.
+5. Back in **Settings › Evaluation Metric**, click **Update** and check that the version number is the new one.
 
-1. Kaggle Community landing page › **Create new competition** › **Machine Learning Competition**.
+## 3. Create the competition (done 2026-12-22)
+
+1. **Create › Competition › Machine Learning Competition**. Kaggle shows its hosting terms at this point; only you can accept them.
 2. **Title:** `Spring 2027 QM47400 Case Competition 3: S&P 500 Forecast`
    **Subtitle:** `Practice round: forecast the range of the S&P 500 from 1 day to 4 weeks ahead`
    **URL:** `spring-2027-qm-47400-case-competition-3-sp500`
-3. **Visibility:** *Private*. **Who can join:** *Only people with a link* (invite only).
+3. **Visibility:** *Private*. **Invite via:** *Invitation link*.
 4. Prizes: none.
 
 ## 4. Scoring and data (needs the launch build)
 
-1. **Host › Evaluation Metric:** choose the metric from step 2.
-2. Upload **`solution.csv`** (`id, y, h, scale, origin, target_date, Usage`; Public for the earliest 13 origins, Private for the latest 13) and **`sample_submission.csv`** (`id, q10, q25, q50, q75, q90`). The id column is first in both.
-3. **Data tab:** upload `sample_submission.csv` and `practice_origins.csv`, with this description:
+1. **Settings › Evaluation Metric:** the metric must read *[Version 2]*, or the newest validated version.
+2. In **Solution File**, upload **`solution.csv`** (`id, y, h, scale, origin, target_date, Usage`; Public for the earliest 13 origins, Private for the latest 13) and **`sample_submission.csv`** (`id, q10, q25, q50, q75, q90`). The id column is first in both.
+3. **Data tab:** upload `sample_submission.csv` and `practice_origins.csv`. The description is already saved:
 
    > There is no S&P 500 data in this competition. Download the daily closes yourself in Colab with nb18's
    > `load_sp500()` and never upload index data anywhere. For every row of `practice_origins.csv`, forecast five
    > quantiles (q10, q25, q50, q75, q90) of y = 100·ln(close on target_date / close on origin), using only data up to
    > the origin close. `sample_submission.csv` is the random-walk benchmark in the exact submission format.
+   >
+   > License: course use only. Use these files only for QM 47400, Spring 2027.
 
-4. **License for the data files:** the most restrictive option offered, or "Other (specified in description)" with "Course use only".
+4. **License for the data files:** *Subject to Competition Rules*, the most restrictive option Kaggle offers (saved).
 
-## 5. Settings
+## 5. Settings (saved and read back 2026-12-22)
 
-| Setting | Value |
+| Kaggle field | Saved value |
 |---|---|
-| Start | Wed Mar 3, 2027 (at launch) |
-| **Final submission deadline** | **Thu Mar 25, 2027, 11:59 PM EDT = 2027-03-26 03:59 UTC** (daylight time starts Mar 14, so ET is UTC−4) |
-| Team merger deadline, entry deadline | the same moment, or the latest the form allows. There is no separate team-setup date in Competition 3; teams form `Group NN` again in class on Mar 3 |
-| Max team size | 4 |
-| Max daily submissions | 5 per team |
-| **Final submissions a team may select** | **1** |
-| Score decimals to display | 4 |
-| Rules acceptance required | Yes |
+| Start date | not set; Kaggle takes it from the launch (Wed Mar 3, 2027) |
+| **End Date** | **03/26/2027 03:59:00 AM UTC = Thu Mar 25, 2027, 11:59 PM EDT** (daylight time starts Mar 14, so ET is UTC−4) |
+| Private Leaderboard Release Date | blank (optional field) |
+| Maximum Daily Submission Limit | 5 |
+| **Scored Private Submissions** (final submissions a team may select) | **1** |
+| Score Decimals to Display | 4 |
+| Maximum Team Size | 4 (Kaggle's default is 10) |
+| Enable Notebooks and Models | on (default) |
+| Ask participants for their email addresses | off (default) |
 
-## 6. Text for the competition pages (paste)
+The form has no team-merger date, no entry deadline and no rules-acceptance switch. Competition 3 has no separate
+team-setup date: teams form `Group NN` again in class on Mar 3.
+
+## 6. Text for the competition pages (saved 2026-12-22)
+
+**Overview: Abstract**
+
+> Forecast the range of the S&P 500 at five horizons, from 1 day to 4 weeks ahead. This is the practice round of Course
+> Case Competition 3 in QM 47400, Spring 2027. The score here is not part of your grade.
 
 **Overview: Description**
 
@@ -127,11 +146,15 @@ the data are not there yet). It writes to `_adm/_competitions/2027S/c3_sp500/bui
 > leaderboard the latest 13. Submission file: `id,q10,q25,q50,q75,q90`, one row per id, quantiles never decreasing.
 > The *Random walk benchmark* (median 0, normal quantiles with one-year volatility) is on the leaderboard.
 
-**Rules (add to Kaggle's standard rules)**
+**Rules.** Kaggle's standard text is kept, with this block at the top of section B:
 
 > Only people enrolled in QM 47400, Spring 2027, may take part, in their assigned group, with the team name `Group NN`.
 > Do not upload or share S&P 500 data. Each forecast must use only information available at its origin close. Each team
 > may make 5 practice entries a day and select 1 final entry.
+
+The blanks in the standard text were filled this way: title and website of this competition; sponsor "the competition
+host"; prizes none; winner license none; data for competition use only; team size 4; one final submission. The sponsor's
+postal address line was removed. **Read section B once before you launch**: these are the rules teams accept, in your name.
 
 ## 7. Test, then launch (Davi)
 

@@ -310,7 +310,7 @@ window.Quarto = {
 <p>Class time is for working, not for listening to a lecture. Every notebook session follows the same three steps.</p>
 <ol type="1">
 <li><strong>Before class:</strong> watch the notebook’s lecture videos and submit its quiz by <strong>11:59 PM the night before</strong>. Each quiz opens about a week earlier.</li>
-<li><strong>In class:</strong> we walk through the main ideas quickly, you ask your questions, and your team works on the exercises and on the open competition while your instructor and the TAs go from team to team. Bring a laptop.</li>
+<li><strong>In class:</strong> we walk through the main ideas quickly, you ask your questions, and you work on the exercises with your team and on the open competition while your instructor and the TAs go from team to team. Bring a laptop.</li>
 <li><strong>After class:</strong> submit the notebook’s PAUSE-AND-DO exercises by 11:59 PM that day.</li>
 </ol>
 <p>Group-work sessions are for the final project and the open competition. If you have not watched the videos, you cannot use the class time well, and your team will feel it.</p>
@@ -324,7 +324,7 @@ window.Quarto = {
 <li><strong>What your grade means.</strong> Your letter grade reflects your demonstrated achievement of the learning outcomes stated in this syllabus.</li>
 <li><strong>Expected class average.</strong> The School expects a mean GPA of 3.0 in its core courses and <strong>3.3 in all other undergraduate courses</strong>. QM 47400 is not one of the core courses, so 3.3 applies here. In the words of the policy, “there is no forced curve, and the grade distribution is flexible.”</li>
 <li><strong>Letter grades.</strong> Your final percentage is the weighted average of the table below plus any extra credit described in this syllabus, and it sets your letter: <strong>A (90–100), B (80–89), C (70–79), D (60–69), F (below 60)</strong>. Plus and minus grades fall inside these ranges. Your grade will <strong>not be curved down</strong> below this scale to reach a target average.</li>
-<li><strong>Rigor comes from the work itself.</strong> The policy asks for assessments demanding enough to show real differences in performance. That is why the competitions are graded by your team’s position in the ranking, and why scores are not adjusted at the end.</li>
+<li><strong>Rigor comes from the work itself.</strong> The policy asks for assessments demanding enough to show real differences in performance. That is why the competitions are graded by position in the ranking, and why scores are not adjusted at the end.</li>
 <li><strong>Graded feedback.</strong> You receive graded feedback at least twice during the semester: once by Week 9 and again at least one week before final exams begin. Your running grade is on Brightspace.</li>
 </ul>
 </section>
@@ -400,19 +400,25 @@ window.Quarto = {
 </section>
 <section id="course-case-competitions-kaggle-15-three-competitions-5-each" class="level3">
 <h3 class="anchored" data-anchor-id="course-case-competitions-kaggle-15-three-competitions-5-each">Course Case Competitions — Kaggle (15%: three competitions, 5% each)</h3>
-<p>Your team competes three times on Kaggle, once for each kind of prediction problem in the course. Teams are the Final Project groups, both sections compete on the same leaderboard, and your Kaggle team name is always <code>Group NN</code> (for example, <code>Group 03</code>). The Kaggle team setup is due <strong>Sunday, January 31</strong>.</p>
+<p>You compete three times on Kaggle, once for each kind of prediction problem in the course. <strong>Competition 1 is individual</strong>, so that you do every step of the work yourself once. <strong>Competitions 2 and 3 are team competitions</strong>, and your team is your Final Project group. Both sections compete on the same leaderboard.</p>
+<ul>
+<li><strong>Competition 1:</strong> join on Kaggle by <strong>Sunday, January 31</strong>. Your name on the leaderboard is a code that you receive privately on Brightspace (for example, <code>QM474-017</code>), so the leaderboard shows codes, not names.</li>
+<li><strong>Competitions 2 and 3:</strong> your Kaggle team name is <code>Group NN</code> (for example, <code>Group 03</code>). The team setup for Competition 2 is due <strong>Sunday, February 21</strong>.</li>
+</ul>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 9%">
-<col style="width: 43%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 7%">
+<col style="width: 8%">
+<col style="width: 40%">
 <col style="width: 10%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Competition</th>
 <th>You predict</th>
+<th>Who</th>
 <th>Opens</th>
 <th>Final submission (11:59 PM ET)</th>
 <th style="text-align: right;">Weight</th>
@@ -422,6 +428,7 @@ window.Quarto = {
 <tr class="odd">
 <td><strong>1. Regression</strong></td>
 <td>a number</td>
+<td>individual</td>
 <td>Mon, January 25</td>
 <td><strong>Fri, February 19</strong></td>
 <td style="text-align: right;">5%</td>
@@ -429,6 +436,7 @@ window.Quarto = {
 <tr class="even">
 <td><strong>2. Classification</strong></td>
 <td>a yes/no outcome</td>
+<td>team</td>
 <td>Mon, February 15</td>
 <td><strong>Fri, March 5</strong></td>
 <td style="text-align: right;">5%</td>
@@ -436,35 +444,46 @@ window.Quarto = {
 <tr class="odd">
 <td><strong>3. S&amp;P 500 Forecast</strong></td>
 <td>the range of the index over the next four weeks</td>
+<td>team</td>
 <td>Wed, March 3</td>
 <td><strong>Fri, March 26</strong></td>
 <td style="text-align: right;">5%</td>
 </tr>
 </tbody>
 </table>
-<p><strong>One submission per competition.</strong> During a competition your team can upload up to five practice entries a day to see where you stand. Before the deadline you select <strong>one</strong> final entry, and only that one is ranked. On Brightspace your team makes one submission: the notebook that produced the final entry, and the entry itself. In Competition 3 the Kaggle leaderboard is a practice round on past weeks, and your one submission is the live forecast: five quantiles of the S&amp;P 500 return at five horizons, made from the close of Thursday, March 25 and scored on the real market from March 29 to April 23.</p>
+<p><strong>One submission per competition.</strong> During a competition you can upload up to five practice entries a day (five per team in Competitions 2 and 3) to see where you stand. Before the deadline you select <strong>one</strong> final entry, and only that one is ranked. On Brightspace you make one submission, or one per team in Competitions 2 and 3: the notebook that produced the final entry, and the entry itself. In Competition 3 the Kaggle leaderboard is a practice round on past weeks, and your one submission is the live forecast: five quantiles of the S&amp;P 500 return at five horizons, made from the close of Thursday, March 25 and scored on the real market from March 29 to April 23.</p>
 <p><strong>How each competition is graded (100 points).</strong></p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 28%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Part</th>
-<th style="text-align: right;">Competitions 1 and 2</th>
-<th style="text-align: right;">Competition 3</th>
+<th style="text-align: right;">Competition 1 (individual)</th>
+<th style="text-align: right;">Competition 2 (team)</th>
+<th style="text-align: right;">Competition 3 (team)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Your team’s position in the final ranking</td>
+<td>Position in the final ranking</td>
+<td style="text-align: right;">70</td>
 <td style="text-align: right;">70</td>
 <td style="text-align: right;">40</td>
 </tr>
 <tr class="even">
 <td>Notebook</td>
+<td style="text-align: right;">30</td>
 <td style="text-align: right;">10</td>
 <td style="text-align: right;">40</td>
 </tr>
 <tr class="odd">
-<td>Peer evaluation (final peer evaluation, individual)</td>
+<td>Peer evaluation (your teammates’ ratings, from the final peer evaluation)</td>
+<td style="text-align: right;">none</td>
 <td style="text-align: right;">20</td>
 <td style="text-align: right;">20</td>
 </tr>
@@ -472,16 +491,17 @@ window.Quarto = {
 </table>
 <p><strong>Your position decides the ranking points, even when scores are close.</strong> First place earns all the ranking points, last place earns half of them, and every position in between is worth the same step:</p>
 <blockquote class="blockquote">
-<p>ranking points = maximum points × [0.5 + 0.5 × (N − position) / (N − 1)], where N is the number of ranked teams.</p>
+<p>ranking points = maximum points × [0.5 + 0.5 × (N − position) / (N − 1)], where N is the number of people (Competition 1) or teams (Competitions 2 and 3) in the ranking.</p>
 </blockquote>
-<p>For example, with 26 teams and 70 points, first place earns 70, tenth place 57.4, and last place 35.</p>
+<p>For example, with 70 points and 26 teams, first place earns 70, tenth place 57.4, and last place 35. With 100 people, each position is worth about a third of a point.</p>
 <ul>
 <li>The ranking uses the full-precision score on the private data. Only an exact tie shares a position. There is no adjustment for scores that are almost the same.</li>
-<li>In Competitions 1 and 2, a team that does not beat the published benchmark earns half of the ranking points, whatever its position.</li>
-<li>A team with no valid final submission by the deadline earns no ranking points.</li>
+<li>In Competitions 1 and 2, an entry that does not beat the published benchmark earns half of the ranking points, whatever its position.</li>
+<li>Without a valid final submission by the deadline, there are no ranking points.</li>
 <li>Your notebook must reproduce your final entry from a fresh <strong>Run all</strong> in Colab. If it does not, the ranking points are lost.</li>
-<li>Files not named as instructed: −10 points. Kaggle team name other than <code>Group NN</code> at the deadline: −10 points.</li>
+<li>Files not named as instructed: −10 points. Kaggle team name other than your code (Competition 1) or <code>Group NN</code> (Competitions 2 and 3) at the deadline: −10 points.</li>
 </ul>
+<p><strong>Competition 1 is your own work.</strong> You may talk about ideas with anyone in the class. You may not share code or files, and you may be asked to explain any part of your notebook.</p>
 <p>Competition 3 gives fewer points to the ranking because one month of the stock market has a lot of luck in it. There, more of the grade is in your method: a walk-forward backtest, an honest comparison with the random walk, and calibrated ranges. You download the market data yourself and must not redistribute it. Full instructions for each competition are on Brightspace.</p>
 </section>
 <section id="final-project-35" class="level3">
@@ -489,11 +509,12 @@ window.Quarto = {
 <p>In groups, students will complete a practical predictive analytics project culminating in a poster presentation at the Undergraduate Research Conference. This edition presents at the <strong>Spring Undergraduate Research Conference poster session on Tuesday, April 13, 2027 — required for every student</strong>. Each milestone’s instructions come as a short PDF on the course Brightspace page. A comprehensive set of project guidelines will be provided, and the assessment structure will adhere to the following criteria:</p>
 <ol type="1">
 <li><strong>Milestone Deliverables (30%):</strong> Students will submit incremental project components on specific due dates. These deliverables allow for early feedback and ensure steady progress throughout the semester. Grades will reflect each milestone’s clarity, completeness, and timely submission.</li>
-<li><strong>Peer Evaluation (20%):</strong> To encourage accountability and productive teamwork, students will evaluate their peers’ contributions twice. The <strong>midpoint peer evaluation</strong> (Sunday, March 7) is formative: it counts for completion only, and its purpose is to catch problems early — I meet with any team whose evaluations raise a concern, while there is still time to fix it. The <strong>final peer evaluation</strong> (Friday, April 30) carries this 20%, and also the 20% peer-evaluation share of each Course Case Competition and of Poster-to-Product. These assessments help ensure balanced participation and measure collaborative effectiveness.</li>
+<li><strong>Peer Evaluation (20%):</strong> To encourage accountability and productive teamwork, students will evaluate their peers’ contributions twice. The <strong>midpoint peer evaluation</strong> (Sunday, March 7) is formative: it counts for completion only, and its purpose is to catch problems early — I meet with any team whose evaluations raise a concern, while there is still time to fix it. The <strong>final peer evaluation</strong> (Friday, April 30) carries this 20%, and also the 20% peer-evaluation share of the two team competitions (Competitions 2 and 3) and of Poster-to-Product. These assessments help ensure balanced participation and measure collaborative effectiveness.</li>
 <li><strong>Peer Review (10%):</strong> Each group will review and provide constructive feedback on other teams’ posters. This process encourages engagement, enhances critical analysis skills, and promotes a culture of constructive critique.</li>
 <li><strong>Poster Presentation at the Purdue Undergraduate Research Conference (20%):</strong> A poster template and assessment rubric will be shared, and you are encouraged to review previous award-winning student posters for inspiration. Your final posters must be submitted by the due date indicated in the syllabus, after which they will be printed and distributed during a dedicated Poster Presentation Preparation class. Additional details on the conference can be found at <a href="https://www.purdue.edu/undergrad-research/conferences/index.php" target="_blank">https://www.purdue.edu/undergrad-research/conferences/index.php</a>. As the event may not coincide with our regular class time, please communicate with your other course instructors in advance regarding potential scheduling conflicts. If any issues arise, please let me know. We will not hold our usual class immediately following the Poster Presentation, allowing you time to rest and catch up on other coursework. Consult the course schedule for further details.</li>
 <li><strong>Instructor/TA Evaluation (20%):</strong> After the Undergraduate Research Conference your instructor and the TA will evaluate your final submission based on a rubric that will be shared.</li>
 </ol>
+<p><strong>Your group.</strong> Groups of four are assigned at random. They are <strong>provisional until Monday, January 25</strong>, because people still join and leave the course until then, and they become final with the Group Contract (Milestone 00, due Sunday, February 7). The same group is your team in Competitions 2 and 3. If a teammate leaves the course after that, your group goes on with the members it has. If only one or two of you remain, I may merge you with another group, before the last day to change Kaggle teams when a competition is open.</p>
 <p><strong>Meetings with the instructor and TAs — a presentation every time.</strong> Your group meets with a TA and then with me in two rounds (Round 01 in February, Round 02 in March and early April). <strong>At every meeting, your group presents a short project presentation</strong> — about five slides and five minutes: the stakeholder and the decision, the data, what you did since the last meeting, your current results, and the questions you want help with. Upload the slides to Brightspace before the meeting; the round’s confirmation milestone (Milestone 04 for Round 01, Milestone 13 for Round 02) collects them, and a meeting held without a presentation does not count.</p>
 <p><strong>The poster first draft is required to present at the conference.</strong> A group that does not submit the poster first draft (Milestone 09, Sunday, March 28) <strong>will not be allowed to present at the Undergraduate Research Conference</strong>, and earns no credit for the conference presentation component.</p>
 </section>

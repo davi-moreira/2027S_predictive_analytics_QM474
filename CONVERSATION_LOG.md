@@ -358,3 +358,11 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **Public video site:** concept videos 6 and 10 of nb18 replaced; they now say "notebook" and "champion statement". Video 10 is 2:39 (was 2:40).
 - **Checks, every clip:** the speech was transcribed and compared with the captions, lip sync measured at five points, frames viewed, and each file read back from Brightspace and matched by hash.
 - **Follows separately (Brightspace session):** the temporary notes that translated "memo", on the NB18 page and under concept videos 6 and 10 in nb18, come out now that the videos say it right.
+
+---
+
+## 2026-12-26 — nb18: the two "memo" notes come out
+
+- **Why:** concept videos 6 and 10 were re-recorded on 2026-12-25 and now say "notebook" and "champion statement", so the notes that translated "memo" under them are no longer needed. Davi approved publishing.
+- **Change:** text cells 16 and 31 of the student notebook (instructor copy first): both notes removed, and the length of video 10 corrected to 2:39. No code cell changed.
+- **Checks:** both live videos and their captions read back without "memo"; the student copy equals the instructor copy minus solutions; the voice check and the CV-first audit pass.

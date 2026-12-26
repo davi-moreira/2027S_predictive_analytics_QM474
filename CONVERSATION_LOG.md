@@ -348,3 +348,13 @@ Davi answered the open setup questions; applied in 490d48a and rendered in 858f1
 - **Instructions:** "Everything graded is presented in class by Wednesday, February 10." Trees, random forests and boosting are marked optional. The log-of-the-target tool left the starter (Davi): no class presents it. The experiment log has an example in the starter and is shown in class on Jan 25.
 - **Competition 3 instructions:** the peer evaluation covers Competitions 2 and 3, not all three (one sentence missed earlier today).
 - **Checks:** instructor and student copies of the starter ran top to bottom; the grading script passes its self-test. Competition 2 needs nothing taught after it opens in class. Competition 3 had one item that nb18 names but does not compute, the range of the weekly backtest scores; Davi dropped it from the instructions and from nb18.
+
+---
+
+## 2026-12-25 (night) — 27 videos redone after the competition and quiz changes
+
+- **Why:** the recordings still described three team competitions, a separate "memo" in nb18, and a quiz due after class. Davi approved the redo ("Record all six", then "Fix all 21").
+- **Brightspace (course still hidden):** 25 clips and their captions replaced under the same names in `videos/`: the three setup videos of nb00, the project clip of nb05, six clips of nb18, and the closing clip of 15 notebooks. Lengths changed by a few seconds at most; no page or guide states a length.
+- **Public video site:** concept videos 6 and 10 of nb18 replaced; they now say "notebook" and "champion statement". Video 10 is 2:39 (was 2:40).
+- **Checks, every clip:** the speech was transcribed and compared with the captions, lip sync measured at five points, frames viewed, and each file read back from Brightspace and matched by hash.
+- **Follows separately (Brightspace session):** the temporary notes that translated "memo", on the NB18 page and under concept videos 6 and 10 in nb18, come out now that the videos say it right.
